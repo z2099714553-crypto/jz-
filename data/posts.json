@@ -1,7 +1,40 @@
 {
-  "generated_at": "2026-11-28T17:33:37Z",
-  "count": 718,
+  "generated_at": "2026-11-28T23:41:28Z",
+  "count": 720,
   "posts": [
+    {
+      "id": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+      "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
+      "link": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+      "published": "2026-11-28T21:00:32Z",
+      "source": "Lenny's Newsletter",
+      "author": "Lenny Rachitsky",
+      "lang": "en",
+      "tags": [
+        "产品",
+        "增长",
+        "访谈"
+      ],
+      "type": "interview",
+      "raw_text": "Hello and welcome to this week s edition of Community Wisdom a subscriber-only email, delivered every Saturday, highlighting the most helpful conversations in our members-only Slack community . \n\n Read more",
+      "fetched_at": "2026-11-28T23:41:18Z"
+    },
+    {
+      "id": "https://marginalrevolution.com/marginalrevolution/2026/11/can-a-language-model-write-like-an-economist.html",
+      "title": "Can a Language Model Write Like an Economist?",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/11/can-a-language-model-write-like-an-economist.html?utm_source=rss&utm_medium=rss&utm_campaign=can-a-language-model-write-like-an-economist",
+      "published": "2026-11-28T19:24:06Z",
+      "source": "Marginal Revolution",
+      "author": "Tyler Cowen",
+      "lang": "en",
+      "tags": [
+        "经济学",
+        "商业评论"
+      ],
+      "type": "blog",
+      "raw_text": "In most comparisons against economists’ prose, outside judges told them apart even with detailed rules and examples. On one rented GPU we fine-tuned an open model without explicit rules on 5,267 pairs of drafts and pre-2023 authors’ paragraphs, then trained it against a co-trained judge providing a length-adjusted authorship reward. This adversarial training improved performance by 21.1 and 20.8 percentage points on 191 records in two runs,with similar gains among paragraphs within 5 per cent of supervised revision length. For 2026 working papers, GPT-6.1 Sol chose the final revisions 70.8 and 68.2 per cent of the time (both higher than chance) while Claude Opus 5.5 chose them 55.8 and 54.4 per cent of the time (well ahead of raw drafts and the guided model). Humans facing trained writers picked out authors’ prose 41.0 per cent of the time (pooled) versus 61.8 per cent for raw drafts. Blind annotators judged the trained writers to alter claims more often than the guided model, so authors have to check the meaning.\n \n That could be better written, you may find part of the conclusion to have more clarity:\n\n Across two runs on our 191 benchmark records, an open 31B Gemma 4 model trained on 5,267 pre-2023 pairs and against a co-trained judge is mistaken much more often for economists’ prose than a frontier language model given our guide to writing and three examples. In particular, the adversarial training raises pooled attribution by about 21 (21.1 and 20.8) points with virtually no increase in length. On 2026 working papers, GPT-6.1 Sol chooses the final revision in 70.8 (63.3 to 77.7) and 68.2 (60.3 to 75.9) per cent of showings, above chance in both runs. By contrast, Claude Opus 5.5 reaches 55.8 and 54.4 per cent, with 50 per cent inside both intervals. On pre-2023 text both judges choose the machine revision less often than chance. Even if we count major content changes as failures, in run 1 our adversarially trained model still scores higher (+14.1 and +19.1 points) than our supervised model.\n \n That is from a recent paper by Fatih Kansoy of Oxford .\n\n The post Can a Language Model Write Like an Economist? appeared first on Marginal REVOLUTION .",
+      "fetched_at": "2026-11-28T23:41:18Z"
+    },
     {
       "id": "https://marginalrevolution.com/marginalrevolution/2026/11/saturday-assorted-links-588.html",
       "title": "Saturday assorted links",
