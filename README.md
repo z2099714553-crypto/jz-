@@ -112,19 +112,28 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-11-29 07:28 UTC*
+*更新于 2026-11-29 17:52 UTC*
 
-**[Can America grow its way out of debt?](https://marginalrevolution.com/marginalrevolution/2026/11/can-america-grow-its-way-out-of-debt.html?utm_source=rss&utm_medium=rss&utm_campaign=can-america-grow-its-way-out-of-debt)**  
+**[Sunday assorted links](https://marginalrevolution.com/marginalrevolution/2026/11/sunday-assorted-links-592.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-592)**  
 `Tyler Cowen` · 1 小时前  
 
+**[Coding is solved—now what do we do? \| Simon Willison](https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do)**  
+`Lenny Rachitsky` · 4 小时前  
+
+**[Mike Love, RIP](https://marginalrevolution.com/marginalrevolution/2026/11/mike-love-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=mike-love-rip)**  
+`Tyler Cowen` · 4 小时前  
+
+**[Can America grow its way out of debt?](https://marginalrevolution.com/marginalrevolution/2026/11/can-america-grow-its-way-out-of-debt.html?utm_source=rss&utm_medium=rss&utm_campaign=can-america-grow-its-way-out-of-debt)**  
+`Tyler Cowen` · 11 小时前  
+
 **[🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more](https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for)**  
-`Lenny Rachitsky` · 10 小时前  
+`Lenny Rachitsky` · 20 小时前  
 
 **[Can a Language Model Write Like an Economist?](https://marginalrevolution.com/marginalrevolution/2026/11/can-a-language-model-write-like-an-economist.html?utm_source=rss&utm_medium=rss&utm_campaign=can-a-language-model-write-like-an-economist)**  
-`Tyler Cowen` · 12 小时前  
+`Tyler Cowen` · 22 小时前  
 
 **[Saturday assorted links](https://marginalrevolution.com/marginalrevolution/2026/11/saturday-assorted-links-588.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-588)**  
-`Tyler Cowen` · 15 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[20VC: Why ARR Per Employee is a BS Metric \| Message-Market Fit vs. Product-Market Fit: Why Founders Should Launch Broken Products \| The Biggest Mistakes Founders Make When Scaling Sales Teams with David Paffenholz, Juicebox](https://thetwentyminutevc.libsyn.com/20vc-why-arr-per-employee-is-a-bs-metric-message-market-fit-vs-product-market-fit-why-founders-should-launch-broken-products-the-biggest-mistakes-founders-make-when-scaling-sales-teams-with-david-paffenholz-juicebox)**  
 `Harry Stebbings` · 1 天前  
@@ -136,27 +145,18 @@ open docs/index.html
 `Dwarkesh Patel` · 1 天前  
 
 **[Friday assorted links](https://marginalrevolution.com/marginalrevolution/2026/11/friday-assorted-links-601.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-601)**  
-`Tyler Cowen` · 1 天前  
-
-**[Weekly Dose of Optimism #221](https://www.notboring.co/p/weekly-dose-of-optimism-221)**  
-`Packy McCormick` · 1 天前  
-
-**[India is on the Move](https://marginalrevolution.com/marginalrevolution/2026/11/india-is-on-the-move.html?utm_source=rss&utm_medium=rss&utm_campaign=india-is-on-the-move)**  
-`Tyler Cowen` · 1 天前  
-
-**[The mental illness theory of politics is modestly underrated](https://marginalrevolution.com/marginalrevolution/2026/11/the-mental-illness-theory-of-politics-is-modestly-underrated.html?utm_source=rss&utm_medium=rss&utm_campaign=the-mental-illness-theory-of-politics-is-modestly-underrated)**  
-`Tyler Cowen` · 1 天前  
-
-**[My podcast with Hasan](https://marginalrevolution.com/marginalrevolution/2026/11/my-podcast-with-hasan.html?utm_source=rss&utm_medium=rss&utm_campaign=my-podcast-with-hasan)**  
 `Tyler Cowen` · 2 天前  
 
-**[科技爱好者周刊（第 421 期）：AI 的疯狂造富](http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html)**  
-`阮一峰` · 2 天前  
+**[Weekly Dose of Optimism #221](https://www.notboring.co/p/weekly-dose-of-optimism-221)**  
+`Packy McCormick` · 2 天前  
 
-**[E261｜表演有效、组团出海，韩国美妆如何抢占美国市场？](https://sv101.fireside.fm/275)**  
-`陈茜` · 2 天前  
+**[India is on the Move](https://marginalrevolution.com/marginalrevolution/2026/11/india-is-on-the-move.html?utm_source=rss&utm_medium=rss&utm_campaign=india-is-on-the-move)**  
+`Tyler Cowen` · 2 天前  
 
-**[HumanFish — Predicting Who Actually Wins a Human Chess Game](https://marginalrevolution.com/marginalrevolution/2026/11/humanfish-predicting-who-actually-wins-a-human-chess-game.html?utm_source=rss&utm_medium=rss&utm_campaign=humanfish-predicting-who-actually-wins-a-human-chess-game)**  
+**[The mental illness theory of politics is modestly underrated](https://marginalrevolution.com/marginalrevolution/2026/11/the-mental-illness-theory-of-politics-is-modestly-underrated.html?utm_source=rss&utm_medium=rss&utm_campaign=the-mental-illness-theory-of-politics-is-modestly-underrated)**  
+`Tyler Cowen` · 2 天前  
+
+**[My podcast with Hasan](https://marginalrevolution.com/marginalrevolution/2026/11/my-podcast-with-hasan.html?utm_source=rss&utm_medium=rss&utm_campaign=my-podcast-with-hasan)**  
 `Tyler Cowen` · 2 天前  
 
 <!-- POSTS:END -->
