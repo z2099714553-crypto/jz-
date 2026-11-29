@@ -1,7 +1,23 @@
 {
-  "generated_at": "2026-11-28T23:41:28Z",
+  "generated_at": "2026-11-29T07:28:51Z",
   "count": 720,
   "posts": [
+    {
+      "id": "https://marginalrevolution.com/marginalrevolution/2026/11/can-america-grow-its-way-out-of-debt.html",
+      "title": "Can America grow its way out of debt?",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/11/can-america-grow-its-way-out-of-debt.html?utm_source=rss&utm_medium=rss&utm_campaign=can-america-grow-its-way-out-of-debt",
+      "published": "2026-11-29T06:05:34Z",
+      "source": "Marginal Revolution",
+      "author": "Tyler Cowen",
+      "lang": "en",
+      "tags": [
+        "经济学",
+        "商业评论"
+      ],
+      "type": "blog",
+      "raw_text": "Justin Wolfers say no and gives some numbers here . Here he extends the basic argument to AI-driven growth , same logic.\n\n I do not agree with these arguments.\n\n The most thorough look at this question, by Dynan, Elmendorf, and Sheiner finds that an additional half percentage point of annual productivity growth brings debt down to 136% of GDP by 2056, or 126% under certain distributional assumptions ( GPT summary and quotation , with the relevant links). That is not a balanced budget, but I think it is eminently sustainble for the world s largest economy, reserve currency, and strongest military power.\n\n Note that Dynan, Elmendorff, and Sheiner are very normie economists, and Elmendorf once ran the CBO, so he is hardly a stranger to these issues. The authors are not arriving at their conclusions through weird or partisan assumptions.\n\n A further GPT analysis indicates this:\n\n The most important difference [between the differing estimates] is that Wolfers effectively holds the primary deficit constant as a percentage of GDP, whereas the two NBER papers allow faster growth to reduce the primary deficit itself. That turns out to matter considerably more than the direct effect of faster growth on the denominator of the debt-to-GDP ratio.\n\n The second major difference concerns the assumed real interest rate. Wolfers uses approximately 3%, considerably higher than the implicit real interest rate in the CBO long-term projections underlying the NBER analyses.\n \n There is much more if you scroll down at that link.\n\n You can side with either approach here, but the first lesson is that growing out of our American fiscal problems is not impossible or even unlikely and thus Wolfers is overstating his case. It does not require six percent yearly growth as Wolfers suggests, but rather can follow from some pretty reasonable assumptions from top-tier normie economists.\n\n I would propose a more general approach to the question, taking other policy instruments into account. To the extent growth is rapid, that creates deflationary pressures. It thus becomes possible to monetize more of the debt without creating serious inflationary pressures. (To be clear, it does not have to be monetization per se, you can find other Modigliani-Miller-inspired equivalents, anyone for swapping USG debt for equity shares in USG corporate tax revenues?). So we can grow more quickly, and monetize more of the debt along the way, while maintaining some version of price stability. Things again will be fine.\n\n You might argue that debt monetization is a tax increase, relative to the baseline of the populace enjoying the gains from deflation . That is a consistent way of defining tax increase, and thus the economy is not merely growing out of its debt. Policymakers are raising taxes too, at least according to the definition mentioned immediately above.\n\n Still, what we really care about here is the will things be fine? question. And the will voters perceive them as fine, rather than hating a noxious and highly visible tax increase? \n\n Yes, and yes. So for the practical question under consideration, yes we can grow our way out of the debt problem with only a modest boost in economic productivity.\n\n Or if you need further persuasion, consider this point. More economic growth boosts net wealth, but (domestically sold) debt increases do not increase net liabilities. Thus net wealth is rising steadily in these scenarios. With higher net wealth, economies simply have more flexibility and more possibilities, monetizing the debt being just one option of many.\n\n Addendum : I am not saying do not worry! There are many reasons you might worry, including a major war, Congress squandering every productivity gain as it comes in the door, overregulation of AI, and many more obstacles you might list. Worry! Still, the point remains that simple economic growth boosts, if we do not screw it up otherwise, can make the U.S. debt problem a manageable one.\n\n The post Can America grow its way out of debt? appeared first on Marginal REVOLUTION .",
+      "fetched_at": "2026-11-29T07:28:38Z"
+    },
     {
       "id": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
       "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
@@ -11588,22 +11604,6 @@
       "raw_text": "Meta's settlement makes sense for all parties, but the entire sage highlights why any solution to regulating technology feels off.",
       "fetched_at": "2026-09-14T16:03:25Z",
       "type": "blog"
-    },
-    {
-      "id": "https://thetwentyminutevc.libsyn.com/20vc-the-ai-bubble-is-wrong-ai-margins-need-to-improve-revenue-concentration-should-be-a-concern-why-people-over-estimate-open-models-but-enterprises-still-fear-frontier-models-with-aaron-katz-clickhouse",
-      "title": "20VC: The AI Bubble Is Wrong | AI Margins Need to Improve | Revenue Concentration Should be a Concern | Why People Over-Estimate Open Models But Enterprises Still Fear Frontier Models with Aaron Katz, ClickHouse",
-      "link": "https://thetwentyminutevc.libsyn.com/20vc-the-ai-bubble-is-wrong-ai-margins-need-to-improve-revenue-concentration-should-be-a-concern-why-people-over-estimate-open-models-but-enterprises-still-fear-frontier-models-with-aaron-katz-clickhouse",
-      "published": "2026-08-31T07:07:00Z",
-      "source": "20VC",
-      "author": "Harry Stebbings",
-      "lang": "en",
-      "tags": [
-        "创投",
-        "深度访谈"
-      ],
-      "type": "interview",
-      "raw_text": "Aaron Katz is the Co-Founder and CEO of ClickHouse, the real-time analytics database powering companies including OpenAI, Anthropic, Tesla and Microsoft. ClickHouse just surpassed $350M in ARR and raised over $1B from investors including Dragoneer, Khosla Ventures, Coatue, 20VC and Benchmark. Previously, Aaron was CRO at Elastic, where he helped scale revenue from approximately $5M to $500M and led the company through its IPO. Before Elastic, he spent 12 years at Salesforce, working alongside Marc Benioff and helping transform it from a 200-person startup into a global software giant.\n AGENDA:\n 4:05 Are we in an AI bubble?\n 13:40 How does software change when agents—not humans—make buying decisions?\n 22:28 Will 90% of tokens flow through open models; can enterprises trust them?\n 31:09 Why did ClickHouse sponsor Fulham; and could sports teams become $20B assets?\n 35:49 When will ClickHouse hit $1B ARR? \n 38:31 Can startups still win elite talent from OpenAI? Biggest remote work mistake?\n 44:54 Is zero-to-$100M ARR now table stakes; or is durable growth what matters?\n 48:51 Is college still worth it; which jobs will survive AI?\n 57:58 When will ClickHouse go public; and why not next year?",
-      "fetched_at": "2026-09-14T16:42:37Z"
     }
   ]
 }
