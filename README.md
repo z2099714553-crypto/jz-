@@ -112,51 +112,51 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-11-30 00:17 UTC*
+*更新于 2026-11-30 13:42 UTC*
 
-**[E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美](https://sv101.fireside.fm/276)**  
-`陈茜` · 1 小时前  
+**[My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5](https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with)**  
+`Lenny Rachitsky` · 刚刚  
 
-**[191: 详解COINS和BIS算力新规：遏制中国前沿科技的三连招](https://podcast.latepost.com/191)**  
-`晚点团队` · 2 小时前  
+**[Will Everything Be Cracked?](https://marginalrevolution.com/marginalrevolution/2026/11/will-everything-be-cracked.html?utm_source=rss&utm_medium=rss&utm_campaign=will-everything-be-cracked)**  
+`Tyler Cowen` · 1 小时前  
 
-**[First blood drawn](https://marginalrevolution.com/marginalrevolution/2026/11/first-blood-drawn.html?utm_source=rss&utm_medium=rss&utm_campaign=first-blood-drawn)**  
-`Tyler Cowen` · 5 小时前  
+**[Agentic Commerce and Cart Construction](https://stratechery.com/2026/agentic-commerce-and-cart-construction/)**  
+`Ben Thompson` · 2 小时前  
 
-**[Sunday assorted links](https://marginalrevolution.com/marginalrevolution/2026/11/sunday-assorted-links-592.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-592)**  
+**[Words of wisdom](https://marginalrevolution.com/marginalrevolution/2026/11/words-of-wisdom-18.html?utm_source=rss&utm_medium=rss&utm_campaign=words-of-wisdom-18)**  
+`Tyler Cowen` · 6 小时前  
+
+**[20VC: Why It's BS to Think You Can Pick Seed Managers \| Why an AI Crash Could Be the Best Thing for VC \| Why All Performance Metrics Under Five Years Are BS \| Why the Mega Platforms Have Won with David Clark @ VenCap](https://thetwentyminutevc.libsyn.com/20vc-why-its-bs-to-think-you-can-pick-seed-managers-why-an-ai-crash-could-be-the-best-thing-for-vc-why-all-performance-metrics-under-five-years-are-bs-why-the-mega-platforms-have-won-with-david-clark-vencap)**  
+`Harry Stebbings` · 6 小时前  
+
+**[What I’ve been reading](https://marginalrevolution.com/marginalrevolution/2026/11/what-ive-been-reading-299.html?utm_source=rss&utm_medium=rss&utm_campaign=what-ive-been-reading-299)**  
 `Tyler Cowen` · 7 小时前  
 
+**[E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美](https://sv101.fireside.fm/276)**  
+`陈茜` · 14 小时前  
+
+**[191: 详解COINS和BIS算力新规：遏制中国前沿科技的三连招](https://podcast.latepost.com/191)**  
+`晚点团队` · 15 小时前  
+
+**[First blood drawn](https://marginalrevolution.com/marginalrevolution/2026/11/first-blood-drawn.html?utm_source=rss&utm_medium=rss&utm_campaign=first-blood-drawn)**  
+`Tyler Cowen` · 19 小时前  
+
+**[Sunday assorted links](https://marginalrevolution.com/marginalrevolution/2026/11/sunday-assorted-links-592.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-592)**  
+`Tyler Cowen` · 21 小时前  
+
 **[Coding is solved—now what do we do? \| Simon Willison](https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do)**  
-`Lenny Rachitsky` · 10 小时前  
+`Lenny Rachitsky` · 1 天前  
 
 **[Mike Love, RIP](https://marginalrevolution.com/marginalrevolution/2026/11/mike-love-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=mike-love-rip)**  
-`Tyler Cowen` · 11 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[Can America grow its way out of debt?](https://marginalrevolution.com/marginalrevolution/2026/11/can-america-grow-its-way-out-of-debt.html?utm_source=rss&utm_medium=rss&utm_campaign=can-america-grow-its-way-out-of-debt)**  
-`Tyler Cowen` · 18 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more](https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for)**  
 `Lenny Rachitsky` · 1 天前  
 
 **[Can a Language Model Write Like an Economist?](https://marginalrevolution.com/marginalrevolution/2026/11/can-a-language-model-write-like-an-economist.html?utm_source=rss&utm_medium=rss&utm_campaign=can-a-language-model-write-like-an-economist)**  
 `Tyler Cowen` · 1 天前  
-
-**[Saturday assorted links](https://marginalrevolution.com/marginalrevolution/2026/11/saturday-assorted-links-588.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-588)**  
-`Tyler Cowen` · 1 天前  
-
-**[20VC: Why ARR Per Employee is a BS Metric \| Message-Market Fit vs. Product-Market Fit: Why Founders Should Launch Broken Products \| The Biggest Mistakes Founders Make When Scaling Sales Teams with David Paffenholz, Juicebox](https://thetwentyminutevc.libsyn.com/20vc-why-arr-per-employee-is-a-bs-metric-message-market-fit-vs-product-market-fit-why-founders-should-launch-broken-products-the-biggest-mistakes-founders-make-when-scaling-sales-teams-with-david-paffenholz-juicebox)**  
-`Harry Stebbings` · 1 天前  
-
-**[Disempowerment vs. net disempowerment](https://marginalrevolution.com/marginalrevolution/2026/11/disempowerment-vs-net-disempowerment.html?utm_source=rss&utm_medium=rss&utm_campaign=disempowerment-vs-net-disempowerment)**  
-`Tyler Cowen` · 1 天前  
-
-**[AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil](https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil)**  
-`Dwarkesh Patel` · 2 天前  
-
-**[Friday assorted links](https://marginalrevolution.com/marginalrevolution/2026/11/friday-assorted-links-601.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-601)**  
-`Tyler Cowen` · 2 天前  
-
-**[Weekly Dose of Optimism #221](https://www.notboring.co/p/weekly-dose-of-optimism-221)**  
-`Packy McCormick` · 2 天前  
 
 <!-- POSTS:END -->
