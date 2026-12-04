@@ -112,51 +112,51 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-03 02:18 UTC*
+*更新于 2026-12-04 04:17 UTC*
 
-**[192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？](https://podcast.latepost.com/192)**  
-`晚点团队` · 4 小时前  
+**[科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html)**  
+`阮一峰` · 4 小时前  
 
-**[Anthropic & OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap)**  
-`Dwarkesh Patel` · 6 小时前  
+**[Massively Surveilling Ourselves](https://www.generalist.com/p/massively-surveilling-ourselves)**  
+`Mario Gabriele` · 10 小时前  
 
-**[AI will help fix some of the problems with the internet](https://marginalrevolution.com/marginalrevolution/2026/12/ai-will-help-fix-some-of-the-problems-with-the-internet.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-will-help-fix-some-of-the-problems-with-the-internet)**  
-`Tyler Cowen` · 7 小时前  
+**[Thursday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-580.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-580)**  
+`Tyler Cowen` · 11 小时前  
 
-**[David George - Building a16z Growth, Investing Across the AI Stack, and Why Markets Misprice Growth - [Invest Like the Best, EP.450]](https://joincolossus.com/episode/inside-a16z-growth/)**  
-`Patrick O'Shaughnessy` · 7 小时前  
+**[20VC: Leopold's $1 Trillion AI Revenue Prediction \| OpenAI Spends $45BN in a Year & Fundraise Hits a Wall \| a16z Targets $20 Billion New Fund \| Why YC is the Rolex of Startups](https://thetwentyminutevc.libsyn.com/20vc-leopolds-1-trillion-ai-revenue-prediction-openai-spends-45bn-in-a-year-fundraise-hits-a-wall-a16z-targets-20-billion-new-fund-why-yc-is-the-rolex-of-startups)**  
+`Harry Stebbings` · 13 小时前  
 
-**[Wednesday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-582.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-582)**  
-`Tyler Cowen` · 9 小时前  
+**[The cryptography rumors?](https://marginalrevolution.com/marginalrevolution/2026/12/the-cryptography-rumors.html?utm_source=rss&utm_medium=rss&utm_campaign=the-cryptography-rumors)**  
+`Tyler Cowen` · 15 小时前  
 
-**[My Essay on Michael Levin in LIFE](https://www.notboring.co/p/my-essay-on-michael-levin-in-life)**  
-`Packy McCormick` · 12 小时前  
+**[Michael Dell - Making Your Own Tailwinds and Reinventing Dell Through Every Tech Cycle - [Invest Like the Best, EP.503]](https://colossus.com/episode/built-to-keep-changing/)**  
+`Patrick O'Shaughnessy` · 15 小时前  
 
-**[The Great Levelling](https://marginalrevolution.com/marginalrevolution/2026/12/the-great-levelling.html?utm_source=rss&utm_medium=rss&utm_campaign=the-great-levelling)**  
-`Tyler Cowen` · 14 小时前  
+**[An Interview With AWS CEO Matt Garman About AWS’s Past and Future](https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/)**  
+`Ben Thompson` · 17 小时前  
 
-**[Bye Bye Buffett](https://www.netinterest.co/p/bye-bye-buffett)**  
-`Marc Rubinstein` · 14 小时前  
-
-**[AWS re:Invent, Structural Security, Containing Agents](https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/)**  
-`Ben Thompson` · 15 小时前  
-
-**[Henry Oliver on AI and writing styles](https://marginalrevolution.com/marginalrevolution/2026/12/henry-oliver-on-ai-and-writing-styles.html?utm_source=rss&utm_medium=rss&utm_campaign=henry-oliver-on-ai-and-writing-styles)**  
+**[Podcast with Shruti Rajagopalan](https://marginalrevolution.com/marginalrevolution/2026/12/podcast-with-shruti-rajagopalan.html?utm_source=rss&utm_medium=rss&utm_campaign=podcast-with-shruti-rajagopalan)**  
 `Tyler Cowen` · 18 小时前  
 
-**[Testing Greg Clark’s views on genetics and social status](https://marginalrevolution.com/marginalrevolution/2026/12/testing-greg-clarks-views-on-genetics-and-social-status.html?utm_source=rss&utm_medium=rss&utm_campaign=testing-greg-clarks-views-on-genetics-and-social-status)**  
+**[Solve for the (Haitian) equilibrium?](https://marginalrevolution.com/marginalrevolution/2026/12/solve-for-the-haitian-equilibrium-2.html?utm_source=rss&utm_medium=rss&utm_campaign=solve-for-the-haitian-equilibrium-2)**  
 `Tyler Cowen` · 20 小时前  
 
-**[E263｜数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉](https://sv101.fireside.fm/277)**  
-`陈茜` · 1 天前  
+**[Emergent Ventures, 61st cohort](https://marginalrevolution.com/marginalrevolution/2026/12/emergent-ventures-61st-cohort.html?utm_source=rss&utm_medium=rss&utm_campaign=emergent-ventures-61st-cohort)**  
+`Tyler Cowen` · 21 小时前  
 
-**[Michael Caine, RIP](https://marginalrevolution.com/marginalrevolution/2026/12/michael-caine-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=michael-caine-rip)**  
+**[How to Build a Software Factory](https://tomtunguz.com/dan-shiebler-office-hours-debrief/)**  
+`Tomasz Tunguz` · 1 天前  
+
+**[192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？](https://podcast.latepost.com/192)**  
+`晚点团队` · 1 天前  
+
+**[Anthropic & OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap)**  
+`Dwarkesh Patel` · 1 天前  
+
+**[AI will help fix some of the problems with the internet](https://marginalrevolution.com/marginalrevolution/2026/12/ai-will-help-fix-some-of-the-problems-with-the-internet.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-will-help-fix-some-of-the-problems-with-the-internet)**  
 `Tyler Cowen` · 1 天前  
 
-**[Tuesday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-597.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-597)**  
-`Tyler Cowen` · 1 天前  
-
-**[Be brief. Be brilliant. Be gone.](https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone)**  
-`Lenny Rachitsky` · 1 天前  
+**[David George - Building a16z Growth, Investing Across the AI Stack, and Why Markets Misprice Growth - [Invest Like the Best, EP.450]](https://joincolossus.com/episode/inside-a16z-growth/)**  
+`Patrick O'Shaughnessy` · 1 天前  
 
 <!-- POSTS:END -->
