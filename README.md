@@ -112,28 +112,43 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-04 14:51 UTC*
+*更新于 2026-12-04 22:30 UTC*
+
+**[AI is making capital & labor interchangeable](https://blog.eladgil.com/p/ai-is-making-capital-and-labor-interchangeable)**  
+`Elad Gil` · 2 小时前  
+
+**[Friday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-602.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-602)**  
+`Tyler Cowen` · 4 小时前  
+
+**[2026.49: Agent Questions](https://stratechery.com/2026/agent-questions/)**  
+`Ben Thompson` · 4 小时前  
+
+**[Zero Balance](https://www.netinterest.co/p/zero-balance)**  
+`Marc Rubinstein` · 5 小时前  
+
+**[High-skilled immigration and wages](https://marginalrevolution.com/marginalrevolution/2026/12/high-skilled-immigration-and-wages.html?utm_source=rss&utm_medium=rss&utm_campaign=high-skilled-immigration-and-wages)**  
+`Tyler Cowen` · 5 小时前  
 
 **[Weekly Dose of Optimism #222](https://www.notboring.co/p/weekly-dose-of-optimism-222)**  
-`Packy McCormick` · 刚刚  
+`Packy McCormick` · 8 小时前  
 
 **[Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns](https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/)**  
-`Ben Thompson` · 3 小时前  
+`Ben Thompson` · 10 小时前  
 
 **[What if the past internet became decryptable?](https://marginalrevolution.com/marginalrevolution/2026/12/what-if-the-past-internet-became-decryptable.html?utm_source=rss&utm_medium=rss&utm_campaign=what-if-the-past-internet-became-decryptable)**  
-`Tyler Cowen` · 6 小时前  
+`Tyler Cowen` · 14 小时前  
 
 **[Giorcelligate and reinstatement](https://marginalrevolution.com/marginalrevolution/2026/12/giorcelligate-and-reinstatement.html?utm_source=rss&utm_medium=rss&utm_campaign=giorcelligate-and-reinstatement)**  
-`Tyler Cowen` · 9 小时前  
+`Tyler Cowen` · 16 小时前  
 
 **[科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html)**  
-`阮一峰` · 14 小时前  
+`阮一峰` · 22 小时前  
 
 **[Massively Surveilling Ourselves](https://www.generalist.com/p/massively-surveilling-ourselves)**  
-`Mario Gabriele` · 21 小时前  
+`Mario Gabriele` · 1 天前  
 
 **[Thursday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-580.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-580)**  
-`Tyler Cowen` · 21 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[20VC: Leopold's $1 Trillion AI Revenue Prediction \| OpenAI Spends $45BN in a Year & Fundraise Hits a Wall \| a16z Targets $20 Billion New Fund \| Why YC is the Rolex of Startups](https://thetwentyminutevc.libsyn.com/20vc-leopolds-1-trillion-ai-revenue-prediction-openai-spends-45bn-in-a-year-fundraise-hits-a-wall-a16z-targets-20-billion-new-fund-why-yc-is-the-rolex-of-startups)**  
 `Harry Stebbings` · 1 天前  
@@ -143,20 +158,5 @@ open docs/index.html
 
 **[Michael Dell - Making Your Own Tailwinds and Reinventing Dell Through Every Tech Cycle - [Invest Like the Best, EP.503]](https://colossus.com/episode/built-to-keep-changing/)**  
 `Patrick O'Shaughnessy` · 1 天前  
-
-**[An Interview With AWS CEO Matt Garman About AWS’s Past and Future](https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/)**  
-`Ben Thompson` · 1 天前  
-
-**[Podcast with Shruti Rajagopalan](https://marginalrevolution.com/marginalrevolution/2026/12/podcast-with-shruti-rajagopalan.html?utm_source=rss&utm_medium=rss&utm_campaign=podcast-with-shruti-rajagopalan)**  
-`Tyler Cowen` · 1 天前  
-
-**[Solve for the (Haitian) equilibrium?](https://marginalrevolution.com/marginalrevolution/2026/12/solve-for-the-haitian-equilibrium-2.html?utm_source=rss&utm_medium=rss&utm_campaign=solve-for-the-haitian-equilibrium-2)**  
-`Tyler Cowen` · 1 天前  
-
-**[Emergent Ventures, 61st cohort](https://marginalrevolution.com/marginalrevolution/2026/12/emergent-ventures-61st-cohort.html?utm_source=rss&utm_medium=rss&utm_campaign=emergent-ventures-61st-cohort)**  
-`Tyler Cowen` · 1 天前  
-
-**[How to Build a Software Factory](https://tomtunguz.com/dan-shiebler-office-hours-debrief/)**  
-`Tomasz Tunguz` · 1 天前  
 
 <!-- POSTS:END -->
