@@ -112,37 +112,40 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-04 22:30 UTC*
+*更新于 2026-12-05 07:47 UTC*
+
+**[Microinsurance sales from Kalshi?](https://marginalrevolution.com/marginalrevolution/2026/12/microinsurance-sales-from-kalshi.html?utm_source=rss&utm_medium=rss&utm_campaign=microinsurance-sales-from-kalshi)**  
+`Tyler Cowen` · 2 小时前  
 
 **[AI is making capital & labor interchangeable](https://blog.eladgil.com/p/ai-is-making-capital-and-labor-interchangeable)**  
-`Elad Gil` · 2 小时前  
+`Elad Gil` · 12 小时前  
 
 **[Friday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-602.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-602)**  
-`Tyler Cowen` · 4 小时前  
+`Tyler Cowen` · 13 小时前  
 
 **[2026.49: Agent Questions](https://stratechery.com/2026/agent-questions/)**  
-`Ben Thompson` · 4 小时前  
+`Ben Thompson` · 13 小时前  
 
 **[Zero Balance](https://www.netinterest.co/p/zero-balance)**  
-`Marc Rubinstein` · 5 小时前  
+`Marc Rubinstein` · 14 小时前  
 
 **[High-skilled immigration and wages](https://marginalrevolution.com/marginalrevolution/2026/12/high-skilled-immigration-and-wages.html?utm_source=rss&utm_medium=rss&utm_campaign=high-skilled-immigration-and-wages)**  
-`Tyler Cowen` · 5 小时前  
-
-**[Weekly Dose of Optimism #222](https://www.notboring.co/p/weekly-dose-of-optimism-222)**  
-`Packy McCormick` · 8 小时前  
-
-**[Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns](https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/)**  
-`Ben Thompson` · 10 小时前  
-
-**[What if the past internet became decryptable?](https://marginalrevolution.com/marginalrevolution/2026/12/what-if-the-past-internet-became-decryptable.html?utm_source=rss&utm_medium=rss&utm_campaign=what-if-the-past-internet-became-decryptable)**  
 `Tyler Cowen` · 14 小时前  
 
+**[Weekly Dose of Optimism #222](https://www.notboring.co/p/weekly-dose-of-optimism-222)**  
+`Packy McCormick` · 17 小时前  
+
+**[Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns](https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/)**  
+`Ben Thompson` · 20 小时前  
+
+**[What if the past internet became decryptable?](https://marginalrevolution.com/marginalrevolution/2026/12/what-if-the-past-internet-became-decryptable.html?utm_source=rss&utm_medium=rss&utm_campaign=what-if-the-past-internet-became-decryptable)**  
+`Tyler Cowen` · 23 小时前  
+
 **[Giorcelligate and reinstatement](https://marginalrevolution.com/marginalrevolution/2026/12/giorcelligate-and-reinstatement.html?utm_source=rss&utm_medium=rss&utm_campaign=giorcelligate-and-reinstatement)**  
-`Tyler Cowen` · 16 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html)**  
-`阮一峰` · 22 小时前  
+`阮一峰` · 1 天前  
 
 **[Massively Surveilling Ourselves](https://www.generalist.com/p/massively-surveilling-ourselves)**  
 `Mario Gabriele` · 1 天前  
@@ -155,8 +158,5 @@ open docs/index.html
 
 **[The cryptography rumors?](https://marginalrevolution.com/marginalrevolution/2026/12/the-cryptography-rumors.html?utm_source=rss&utm_medium=rss&utm_campaign=the-cryptography-rumors)**  
 `Tyler Cowen` · 1 天前  
-
-**[Michael Dell - Making Your Own Tailwinds and Reinventing Dell Through Every Tech Cycle - [Invest Like the Best, EP.503]](https://colossus.com/episode/built-to-keep-changing/)**  
-`Patrick O'Shaughnessy` · 1 天前  
 
 <!-- POSTS:END -->

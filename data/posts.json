@@ -1,7 +1,23 @@
 {
-  "generated_at": "2026-12-04T22:30:39Z",
-  "count": 751,
+  "generated_at": "2026-12-05T07:47:27Z",
+  "count": 752,
   "posts": [
+    {
+      "id": "https://marginalrevolution.com/marginalrevolution/2026/12/microinsurance-sales-from-kalshi.html",
+      "title": "Microinsurance sales from Kalshi?",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/microinsurance-sales-from-kalshi.html?utm_source=rss&utm_medium=rss&utm_campaign=microinsurance-sales-from-kalshi",
+      "published": "2026-12-05T05:25:27Z",
+      "source": "Marginal Revolution",
+      "author": "Tyler Cowen",
+      "lang": "en",
+      "tags": [
+        "经济学",
+        "商业评论"
+      ],
+      "type": "blog",
+      "raw_text": "Kalshi wants small business owners to think of its event contracts as a kind of insurance. Nicolas Hull, the prediction market s director of business development, calls the offering almost a form of microinsurance . He says about 500 businesses have used Kalshi to protect themselves against risks such as commodity price swings, extreme weather and outages.\n\n What stands out is who s buying what the predictions market has to offer. Hull has acknowledged that almost every small business he talks to has never hedged before. These are firms that have never bought a futures contract and may not carry much commercial cover beyond a basic business owner s policy (BOP).\n\n Not So Boring, a New York health-food rice brand, is Kalshi s showcase customer. It faces new tariffs on Indian rice that could cost it more than $60,000. Brokerage start-up Herisson structured a Kalshi contract asking whether the additional duty on Indian-origin rice will exceed a set rate by a set date. The company will pay about $9,000. If the duty hits 30%, it collects $30,000; at 50%, it collects $60,000. If the duty stays low, the $9,000 is gone.\n\n An underwriter would call this a single-peril parametric policy with a binary trigger. On IB s math, it isn t a bargain. The premium is a 15% rate on line at the full $60,000 payout and 30% if only the first trigger is hit. Buyers aren t paying for cheap capacity. They re paying for simplicity: no application, no adjuster, no exclusions to argue over, and cover for a risk that no BOP or BI form will touch.\n\n Chief executive Izzy Sarrafzadeh told the Financial Times that the contract was easier to grasp than rice futures, and that no bank would build a custom hedge for a company her size.\n \n Here is the full story .\n\n The post Microinsurance sales from Kalshi? appeared first on Marginal REVOLUTION .",
+      "fetched_at": "2026-12-05T07:47:08Z"
+    },
     {
       "id": "https://blog.eladgil.com/p/ai-is-making-capital-and-labor-interchangeable",
       "title": "AI is making capital & labor interchangeable",
