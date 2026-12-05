@@ -112,51 +112,51 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-05 07:47 UTC*
+*更新于 2026-12-05 18:00 UTC*
+
+**[🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more](https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy)**  
+`Lenny Rachitsky` · 刚刚  
+
+**[Saturday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-589.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-589)**  
+`Tyler Cowen` · 1 小时前  
+
+**[20VC: Why New Chip Companies are Uninvestable & World Models Are Overrated \| Why Foundation Model Companies Are a Race to the Bottom \| How I Lost Billions Missing Out on Investing in Cursor with Richard Socher @ Recursive](https://thetwentyminutevc.libsyn.com/20vc-why-new-chip-companies-are-uninvestable-world-models-are-overrated-why-foundation-model-companies-are-a-race-to-the-bottom-how-i-lost-billions-missing-out-on-investing-in-cursor-with-rich-socher-recursive)**  
+`Harry Stebbings` · 2 小时前  
+
+**[Charter city for St. Nevis?](https://marginalrevolution.com/marginalrevolution/2026/12/charter-city-for-st-nevis.html?utm_source=rss&utm_medium=rss&utm_campaign=charter-city-for-st-nevis)**  
+`Tyler Cowen` · 9 小时前  
 
 **[Microinsurance sales from Kalshi?](https://marginalrevolution.com/marginalrevolution/2026/12/microinsurance-sales-from-kalshi.html?utm_source=rss&utm_medium=rss&utm_campaign=microinsurance-sales-from-kalshi)**  
-`Tyler Cowen` · 2 小时前  
+`Tyler Cowen` · 12 小时前  
 
 **[AI is making capital & labor interchangeable](https://blog.eladgil.com/p/ai-is-making-capital-and-labor-interchangeable)**  
-`Elad Gil` · 12 小时前  
+`Elad Gil` · 22 小时前  
 
 **[Friday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-602.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-602)**  
-`Tyler Cowen` · 13 小时前  
+`Tyler Cowen` · 23 小时前  
 
 **[2026.49: Agent Questions](https://stratechery.com/2026/agent-questions/)**  
-`Ben Thompson` · 13 小时前  
+`Ben Thompson` · 1 天前  
 
 **[Zero Balance](https://www.netinterest.co/p/zero-balance)**  
-`Marc Rubinstein` · 14 小时前  
+`Marc Rubinstein` · 1 天前  
 
 **[High-skilled immigration and wages](https://marginalrevolution.com/marginalrevolution/2026/12/high-skilled-immigration-and-wages.html?utm_source=rss&utm_medium=rss&utm_campaign=high-skilled-immigration-and-wages)**  
-`Tyler Cowen` · 14 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[Weekly Dose of Optimism #222](https://www.notboring.co/p/weekly-dose-of-optimism-222)**  
-`Packy McCormick` · 17 小时前  
+`Packy McCormick` · 1 天前  
 
 **[Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns](https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/)**  
-`Ben Thompson` · 20 小时前  
+`Ben Thompson` · 1 天前  
 
 **[What if the past internet became decryptable?](https://marginalrevolution.com/marginalrevolution/2026/12/what-if-the-past-internet-became-decryptable.html?utm_source=rss&utm_medium=rss&utm_campaign=what-if-the-past-internet-became-decryptable)**  
-`Tyler Cowen` · 23 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[Giorcelligate and reinstatement](https://marginalrevolution.com/marginalrevolution/2026/12/giorcelligate-and-reinstatement.html?utm_source=rss&utm_medium=rss&utm_campaign=giorcelligate-and-reinstatement)**  
 `Tyler Cowen` · 1 天前  
 
 **[科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html)**  
 `阮一峰` · 1 天前  
-
-**[Massively Surveilling Ourselves](https://www.generalist.com/p/massively-surveilling-ourselves)**  
-`Mario Gabriele` · 1 天前  
-
-**[Thursday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-580.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-580)**  
-`Tyler Cowen` · 1 天前  
-
-**[20VC: Leopold's $1 Trillion AI Revenue Prediction \| OpenAI Spends $45BN in a Year & Fundraise Hits a Wall \| a16z Targets $20 Billion New Fund \| Why YC is the Rolex of Startups](https://thetwentyminutevc.libsyn.com/20vc-leopolds-1-trillion-ai-revenue-prediction-openai-spends-45bn-in-a-year-fundraise-hits-a-wall-a16z-targets-20-billion-new-fund-why-yc-is-the-rolex-of-startups)**  
-`Harry Stebbings` · 1 天前  
-
-**[The cryptography rumors?](https://marginalrevolution.com/marginalrevolution/2026/12/the-cryptography-rumors.html?utm_source=rss&utm_medium=rss&utm_campaign=the-cryptography-rumors)**  
-`Tyler Cowen` · 1 天前  
 
 <!-- POSTS:END -->

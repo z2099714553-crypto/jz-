@@ -1,7 +1,72 @@
 {
-  "generated_at": "2026-12-05T07:47:27Z",
-  "count": 752,
+  "generated_at": "2026-12-05T18:00:13Z",
+  "count": 755,
   "posts": [
+    {
+      "id": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
+      "title": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
+      "link": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
+      "published": "2026-12-05T17:02:08Z",
+      "source": "Lenny's Newsletter",
+      "author": "Lenny Rachitsky",
+      "lang": "en",
+      "tags": [
+        "产品",
+        "增长",
+        "访谈"
+      ],
+      "type": "interview",
+      "raw_text": "Hello and welcome to this week s edition of Community Wisdom a subscriber-only email, delivered every Saturday, highlighting the most helpful conversations in our members-only Slack community . \n\n Read more",
+      "fetched_at": "2026-12-05T18:00:03Z"
+    },
+    {
+      "id": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-589.html",
+      "title": "Saturday assorted links",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-589.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-589",
+      "published": "2026-12-05T16:43:51Z",
+      "source": "Marginal Revolution",
+      "author": "Tyler Cowen",
+      "lang": "en",
+      "tags": [
+        "经济学",
+        "商业评论"
+      ],
+      "type": "blog",
+      "raw_text": "1. Has the redevelopment of downtown Buffalo stalled? \n\n 2. Dwarkesh s regulatory proposal : Anthropic and OpenAI should commit to publicly deploy any new model before using it for RSI. \n\n 3. One-person companies in China .\n\n 4. Rutger Bregman profile (New Yorker regional thinker!).\n\n 5. Assay, a monthly review of AI for science .\n\n 6. AI and surveillance worries .\n\n 7. The history of export bans is a mixed one .\n\n 8. Why Levent deserves a Fields medal .\n\n 9. New Seb Krier paper .\n\n 10. Cancer detection progress, using AI .\n\n The post Saturday assorted links appeared first on Marginal REVOLUTION .",
+      "fetched_at": "2026-12-05T18:00:02Z"
+    },
+    {
+      "id": "https://thetwentyminutevc.libsyn.com/20vc-why-new-chip-companies-are-uninvestable-world-models-are-overrated-why-foundation-model-companies-are-a-race-to-the-bottom-how-i-lost-billions-missing-out-on-investing-in-cursor-with-rich-socher-recursive",
+      "title": "20VC: Why New Chip Companies are Uninvestable & World Models Are Overrated | Why Foundation Model Companies Are a Race to the Bottom | How I Lost Billions Missing Out on Investing in Cursor with Richard Socher @ Recursive",
+      "link": "https://thetwentyminutevc.libsyn.com/20vc-why-new-chip-companies-are-uninvestable-world-models-are-overrated-why-foundation-model-companies-are-a-race-to-the-bottom-how-i-lost-billions-missing-out-on-investing-in-cursor-with-rich-socher-recursive",
+      "published": "2026-12-05T15:24:00Z",
+      "source": "20VC",
+      "author": "Harry Stebbings",
+      "lang": "en",
+      "tags": [
+        "创投",
+        "深度访谈"
+      ],
+      "type": "interview",
+      "raw_text": "Richard Socher is the Co-Founder and CEO of Recursive Superintelligence, building AI that improves itself, with $650M raised from GV, NVIDIA and AMD. He previously co-founded You.com, which raised approximately $200M from Salesforce and NVIDIA, reaching a $1.5BN valuation. Before that, he served as Chief Scientist at Salesforce. Alongside building companies, he is an investor with standout early investments including Hugging Face and Perplexity.\n AGENDA: \n 00:00 How RSI Is Coming Next Year\n 04:00 Why OpenAI Might Lose the Race to Self-Improving AI\n 11:00 Is the Foundation Model Space a Race to the Bottom?\n 14:00 How China Took the Lead in Open-Source AI\n 19:00 Why We're Nowhere Near Having Enough Compute\n 23:00 Could AI Agents Kill Amazon's Golden Goose?\n 28:00 Is Proprietary Data Really the Moat Everyone Thinks It Is?\n 33:00 Claude Code vs Codex vs Cursor: Is Customer Loyalty Dead?\n 37:00 Why We Spend More on AI Agents Than People\n 40:00 Why I Won't Invest in Nvidia's Competitors\n 42:00 How I Lost Billions Not Investing in Cursor\n 48:00 Why World Models Are the Most Overhyped Category in AI\n 51:00 Why Curing Cancer With AI Isn't Bullshit\n 20VC:",
+      "fetched_at": "2026-12-05T18:00:13Z"
+    },
+    {
+      "id": "https://marginalrevolution.com/marginalrevolution/2026/12/charter-city-for-st-nevis.html",
+      "title": "Charter city for St. Nevis?",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/charter-city-for-st-nevis.html?utm_source=rss&utm_medium=rss&utm_campaign=charter-city-for-st-nevis",
+      "published": "2026-12-05T08:06:57Z",
+      "source": "Marginal Revolution",
+      "author": "Tyler Cowen",
+      "lang": "en",
+      "tags": [
+        "经济学",
+        "商业评论"
+      ],
+      "type": "blog",
+      "raw_text": "A libertarian Caribbean enclave proposed by a bitcoin investor will receive sweeping powers, including its own court system and exemption from tax and environmental laws, according to a new government bill.\n\n The island of Nevis has published a bill that would allow a court in “Destiny”, the project from Olivier Janssens’s company, South Nevis Ltd, to pass custodial sentences of up to life imprisonment. Private “corrections agents” will be able to enforce laws.\n\n Banks would be banned, except those “engaged primarily or exclusively in cryptofinance”, and few “government charges” (ie taxes) or restrictions on “financial privacy” would be allowed. The combined rules are called the “Code of Destiny” in the agreement.\n \n Here is more from Josh Spero at the FT , note the bill has not yet passed.\n\n The post Charter city for St. Nevis? appeared first on Marginal REVOLUTION .",
+      "fetched_at": "2026-12-05T18:00:02Z"
+    },
     {
       "id": "https://marginalrevolution.com/marginalrevolution/2026/12/microinsurance-sales-from-kalshi.html",
       "title": "Microinsurance sales from Kalshi?",
@@ -12104,22 +12169,6 @@
       "raw_text": "On February 6, 2026, agents on OpenRouter consumed more tokens than humans did. They have not given the lead back 1 .\n\n AI consumption is not a smooth curve anyone can extrapolate : it arrives in three waves, each orders of magnitude larger than the last. The second one has already broken. The third is on the horizon.\n\n Wave one is chat : a person asks, the model answers once, done. Roughly 1m tokens per active user per day, by our estimate.\n\n But chat is already the minority of enterprise output : by June 2026, chat accounted for a little more than a third of enterprise use, & Codex for the other 64% 2 .\n\n Wave two is a single agent vibe coding a family weekend sports scheduling app to coordinate carpools, or researching trends in the ten-year bond & the macroeconomic implications. Roughly 100m to 200m tokens a day, again an estimate. The token intensity gap between waves is two zeros of power 3 .\n\n Wave three stacks a meta-harness on top : one AI dispatching many agents in parallel, each spawning its own tool calls & sub-agents. Another order of magnitude, & the numbers hit the billions.\n\n Consumption does not grow because generation gets quicker. It grows because parallelization compounds.\n\n Here&rsquo;s another way of building a meta-harness. Amass a spreadsheet not of numbers in each cell, but of AI answers. Imagine a list of YCombinator startups 200 long with 30 columns each : summary of founder backgrounds, history of the company, value proposition. Each column represents tens of AI tool calls.\n\n The run costs tens of millions of tokens before anyone notices.\n\n That is the shape of the shift : agent volume on OpenRouter rose from 0.51t to 7.3t tokens in six months, a 14x increase, while human volume managed 2.8x 1 .\n\n The demand implied by these waves is already showing up at the macro level. Goldman Sachs projects consumer & enterprise agents will consume 120 quadrillion tokens a month by 2030, 24 times the 2026 level 4 .\n\n The waves do not replace each other, they stack. Chat keeps growing, agents grow faster, meta-harnesses will dwarf both. Anyone sizing compute off a smooth extrapolation is planning for the wrong curve.\n\n OpenRouter data compiled by Peter Walker, circulated in a16z&rsquo;s Charts of the Week, August 2026 : agent token consumption rose from 0.51t to 7.3t tokens, a 14x increase, against 2.8x for human usage; 6 February 2026 was likely the last day humans consumed more tokens than agents. Agents consume nearly 5x more tokens per task than humans on the same models. Two caveats : the large majority of agent token burn is cached prompts billed at lower rates, & OpenRouter&rsquo;s mix skews toward open-weight models. \n\n OpenAI : Enterprise Signals , report released 13 August 2026 : Codex accounted for 64% of combined Codex & ChatGPT output tokens among enterprise customers in June 2026, leaving ChatGPT at 36%. The report tracks January to June 2026; frontier firms used 8.3x more tokens than typical companies by June, up from 2.6x in January. \n\n Chat runs about 1m tokens per active user per day against 100m to 200m for a single agent, roughly two orders of magnitude. Measured per task rather than per day the gap is wider still : Yu et al., How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks finds agentic tasks consume roughly 1,000x more tokens than code reasoning & code chat. Input tokens drive the total, because an agent re-reads its own context on every step. \n\n Goldman Sachs Research : AI Agents Forecast to Boost Tech Cash Flow as Usage Soars , May 2026 : token consumption rises 24x to 120 quadrillion tokens a month by 2030 across consumer & enterprise agents.",
       "fetched_at": "2026-09-14T16:03:25Z",
       "type": "blog"
-    },
-    {
-      "id": "https://www.lennysnewsletter.com/p/why-companies-are-becoming-a-series",
-      "title": "Why companies are becoming a series of loops | Anish Acharya (a16z)",
-      "link": "https://www.lennysnewsletter.com/p/why-companies-are-becoming-a-series",
-      "published": "2026-09-06T12:32:00Z",
-      "source": "Lenny's Newsletter",
-      "author": "Lenny Rachitsky",
-      "lang": "en",
-      "tags": [
-        "产品",
-        "增长"
-      ],
-      "raw_text": "Anish Acharya is a General Partner at Andreessen Horowitz (a16z), where he has focused on consumer investing. Anish is one of the most insightful, thought-provoking, and in-the-weeds product investors I ve met, and this conversation will get your mind buzzing. Before joining a16z, Anish was a serial founder and operator: he founded SocialDeck, which he sold to Google, then led multiple efforts inside Google before founding Snowball, which he sold to Credit Karma. At Credit Karma he rose to VP of Product and then GM of the consumer product and the broader credit card business.\n Listen on YouTube , Spotify , and Apple Podcasts \n\n In our in-depth conversation, we discuss: Why you don t have to worry about becoming part of the permanent underclass \n\n Why company building will now involve creating a series of loops\n\n What s happening in consumer right now\n\n Why the biggest opportunity in consumer is /loop, make me happier \n\n Why moats are discovered, not designed\n\n The rising importance of distribution as a moat\n\n Being a model sommelier\n\n Brought to you by: \n\n WorkOS Make your app enterprise-ready, with SSO, SCIM, RBAC, and more\n Mercury Radically different banking, now with Command\n\n Where to find Anish Acharya: Andreessen Horowitz: https://a16z.com/author/anish-acharya/ \n LinkedIn: https://www.linkedin.com/in/anishacharya/ \n X: https://x.com/illscience \n SoundCloud: https://soundcloud.com/illscience \n \n Referenced: Claude Code: https://claude.com/product/claude-code \n Codex: https://chatgpt.com/codex \n Lovable: https://lovable.dev \n Replit: https://replit.com \n Wabi: https://wabi.ai \n Hugging Face: https://huggingface.co \n Airbnb: https://www.airbnb.com \n Credit Karma: https://www.creditkarma.com \n Dilbert: https://dilbert.com \n Kavak: https://www.kavak.com \n Sundar Pichai on LinkedIn: https://www.linkedin.com/in/sundarpichai \n Claire Vo on LinkedIn: https://www.linkedin.com/in/clairevo \n How I AI podcast: https://www.youtube.com/@howiaipodcast \n Claire Vo s post on X: https://x.com/clairevo/status/2083981963371938295 \n Alejandro Maza on LinkedIn: https://www.linkedin.com/in/mazaalejandro \n Pareto efficiency: https://en.wikipedia.org/wiki/Pareto_efficiency \n Qwen3.8-Max: A New Bar for Coding and Cowork: https://qwen.ai/blog?id=qwen3.8 \n Tatooine: https://en.wikipedia.org/wiki/Tatooine \n Bespin: https://en.wikipedia.org/wiki/List_of_Star_Wars_planets_and_moons#Bespin \n MiniMax H3 on fal: https://fal.ai/minimax-h3 \n ElevenLabs: https://elevenlabs.io \n GLM-5.2: https://www.together.ai/models/glm-52 \n Giggle Gauge: https://gigglegauge.com/ \n Limitless: https://www.limitless.ai \n Kimi K3: https://www.together.ai/models/kimi-k3 \n Eugenia Kuyda on LinkedIn: https://www.linkedin.com/in/eugenia-kuyda-638a8a1b \n Marc Andreessen: The real AI boom hasn t even started yet: https://www.lennysnewsletter.com/p/marc-andreessen-the-real-ai-boom \n Dario Amodei on X: https://x.com/DarioAmodei \n How Anthropic s product team moves faster than anyone else | Cat Wu (Head of Product, Claude Code): https://www.lennysnewsletter.com/p/how-anthropics-product-team-moves \n Anthropic s CPO on what comes next | Mike Krieger (co-founder of Instagram): https://www.lennysnewsletter.com/p/anthropics-cpo-heres-what-comes-next \n Anthropic s first technical PM on token maxing, the jagged edge, and living in the future | Dianne Penn: https://www.lennysnewsletter.com/p/anthropics-first-technical-pm-on \n OpenAI s Head of Design: This is the best time in history to be a designer | Ian Silber: https://www.lennysnewsletter.com/p/openais-head-of-design-this-is-the \n Engineers are becoming sorcerers | The future of software development with OpenAI s Sherwin Wu: https://www.lennysnewsletter.com/p/engineers-are-becoming-sorcerers \n He saved OpenAI, invented the Like button, and built Google Maps: Bret Taylor on the future of careers, coding, agents, and more: https://www.lennysnewsletter.com/p/he-saved-openai-bret-taylor \n Grok Bot: https://x.ai/news/introducing-grok-bot \n ChatGPT Work: https://chatgpt.com/work \n Instinct: https://instinct.co \n Tara Seshan on LinkedIn: linkedin.com/in/tarstarr \n OpenClaw: https://openclaw.ai \n Listen: OpenClaw: A power user s guide to the most powerful personal AI tool since ChatGPT: https://www.lennysnewsletter.com/p/listen-openclaw-a-power-users-guide \n Moltbook: https://www.moltbook.com \n Hermes: https://hermes-agent.nousresearch.com \n Suno: https://suno.com \n Jesse Zhang on LinkedIn: https://www.linkedin.com/in/thejessezhang \n Cursor: https://cursor.com \n Business strategy with Hamilton Helmer (author of 7 Powers ): https://www.lennysnewsletter.com/p/business-strategy-with-hamilton-helmer \n Town: https://www.producthunt.com/products/town \n Granola: https://www.granola.ai \n Chris Dixon on LinkedIn: linkedin.com/in/chris-dixon-9599b127b \n Seth Godin s best tactics for building remarkable products, strategies, brands and more: https://www.lennysnewsletter.com/p/seth-godins-tactics-for-building-remarkable-products \n Gemini: https://gemini.google.com/app \n MSCHF: https://mschf.com \n Ev Williams on LinkedIn: https://www.linkedin.com/in/evanwilliams \n Kevin Rose on LinkedIn: https://www.linkedin.com/in/kevinrose \n Card V Card: https://cardvcard.com \n Atoms: https://atoms.co \n $46B of hard truths from Ben Horowitz: Why founders fail and why you need to run toward fear (a16z co-founder): https://www.lennysnewsletter.com/p/46b-of-hard-truths-from-ben-horowitz \n Ron Conway on X: https://x.com/RonConway \n Brook Byers on LinkedIn: linkedin.com/in/brook-byers-56963a139 \n Tom Perkins: https://en.wikipedia.org/wiki/Thomas_Perkins_(businessman) \n House of the Dragon on HBO Max: https://www.hbomax.com/show/c68e69d7-9317-428a-a615-cdf8fe5a2e06 \n The Odyssey : https://www.imdb.com/title/tt33764258/ \n The new AI growth playbook for 2026: How Lovable hit $200M ARR in one year | Elena Verna (Head of Growth): https://www.lennysnewsletter.com/p/the-new-ai-growth-playbook-for-2026-elena-verna \n Why half of product managers are in trouble | Nikhyl Singhal (Meta, Google): https://www.lennysnewsletter.com/p/why-half-of-product-managers-are-in-trouble \n \n Recommended books: 7 Powers: The Foundations of Business Strategy : https://www.amazon.com/7-Powers-Foundations-Business-Strategy/dp/0998116319 \n High Output Management : https://www.amazon.com/High-Output-Management-Andrew-Grove/dp/0679762884 \n The Hard Thing About Hard Things: Building a Business When There Are No Easy Answers Straight Talk on the Challenges of Entrepreneurship : https://www.amazon.com/Hard-Thing-About-Things-Building/dp/0062273205 \n Conquests and Cultures: An International History : https://www.amazon.com/Conquests-Cultures-International-Thomas-Sowell/dp/0465014003 \n Increasing Returns and Path Dependence in the Economy : https://sites.santafe.edu/~wbarthur/increasingreturnsbook.html \n \n Production and marketing by https://penname.co/ . For inquiries about sponsoring the podcast, email podcast@lennyrachitsky.com .\n Lenny may be an investor in the companies discussed. \n \n My biggest takeaways from this conversation: \n\n Read more",
-      "fetched_at": "2026-09-14T16:03:26Z",
-      "type": "interview"
     }
   ]
 }
