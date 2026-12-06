@@ -112,25 +112,37 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-06 07:35 UTC*
+*更新于 2026-12-06 17:53 UTC*
 
-**[To what extent can AI replace economists?](https://marginalrevolution.com/marginalrevolution/2026/12/to-what-extent-can-ai-replace-economists.html?utm_source=rss&utm_medium=rss&utm_campaign=to-what-extent-can-ai-replace-economists)**  
+**[Sunday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-593.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-593)**  
 `Tyler Cowen` · 刚刚  
 
+**[Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers \| Jack Gaul (Founding Deployed SWE @ Serval)](https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role)**  
+`Lenny Rachitsky` · 4 小时前  
+
+**[LaMonte Young, RIP](https://marginalrevolution.com/marginalrevolution/2026/12/lamonte-young-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=lamonte-young-rip)**  
+`Tyler Cowen` · 5 小时前  
+
+**[Tsimerman on the What Riemann Heralds](https://marginalrevolution.com/marginalrevolution/2026/12/tsimerman-on-the-what-riemann-means.html?utm_source=rss&utm_medium=rss&utm_campaign=tsimerman-on-the-what-riemann-means)**  
+`Tyler Cowen` · 5 小时前  
+
+**[To what extent can AI replace economists?](https://marginalrevolution.com/marginalrevolution/2026/12/to-what-extent-can-ai-replace-economists.html?utm_source=rss&utm_medium=rss&utm_campaign=to-what-extent-can-ai-replace-economists)**  
+`Tyler Cowen` · 10 小时前  
+
 **[Incentives matter, installment #1637](https://marginalrevolution.com/marginalrevolution/2026/12/incentives-matter-installment-1637-3.html?utm_source=rss&utm_medium=rss&utm_campaign=incentives-matter-installment-1637-3)**  
-`Tyler Cowen` · 2 小时前  
+`Tyler Cowen` · 12 小时前  
 
 **[🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more](https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy)**  
-`Lenny Rachitsky` · 14 小时前  
+`Lenny Rachitsky` · 1 天前  
 
 **[Saturday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-589.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-589)**  
-`Tyler Cowen` · 14 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[20VC: Why New Chip Companies are Uninvestable & World Models Are Overrated \| Why Foundation Model Companies Are a Race to the Bottom \| How I Lost Billions Missing Out on Investing in Cursor with Richard Socher @ Recursive](https://thetwentyminutevc.libsyn.com/20vc-why-new-chip-companies-are-uninvestable-world-models-are-overrated-why-foundation-model-companies-are-a-race-to-the-bottom-how-i-lost-billions-missing-out-on-investing-in-cursor-with-rich-socher-recursive)**  
-`Harry Stebbings` · 16 小时前  
+`Harry Stebbings` · 1 天前  
 
 **[Charter city for St. Nevis?](https://marginalrevolution.com/marginalrevolution/2026/12/charter-city-for-st-nevis.html?utm_source=rss&utm_medium=rss&utm_campaign=charter-city-for-st-nevis)**  
-`Tyler Cowen` · 23 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[Microinsurance sales from Kalshi?](https://marginalrevolution.com/marginalrevolution/2026/12/microinsurance-sales-from-kalshi.html?utm_source=rss&utm_medium=rss&utm_campaign=microinsurance-sales-from-kalshi)**  
 `Tyler Cowen` · 1 天前  
@@ -145,18 +157,6 @@ open docs/index.html
 `Ben Thompson` · 1 天前  
 
 **[Zero Balance](https://www.netinterest.co/p/zero-balance)**  
-`Marc Rubinstein` · 1 天前  
-
-**[High-skilled immigration and wages](https://marginalrevolution.com/marginalrevolution/2026/12/high-skilled-immigration-and-wages.html?utm_source=rss&utm_medium=rss&utm_campaign=high-skilled-immigration-and-wages)**  
-`Tyler Cowen` · 1 天前  
-
-**[Weekly Dose of Optimism #222](https://www.notboring.co/p/weekly-dose-of-optimism-222)**  
-`Packy McCormick` · 1 天前  
-
-**[Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns](https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/)**  
-`Ben Thompson` · 1 天前  
-
-**[What if the past internet became decryptable?](https://marginalrevolution.com/marginalrevolution/2026/12/what-if-the-past-internet-became-decryptable.html?utm_source=rss&utm_medium=rss&utm_campaign=what-if-the-past-internet-became-decryptable)**  
-`Tyler Cowen` · 1 天前  
+`Marc Rubinstein` · 2 天前  
 
 <!-- POSTS:END -->
