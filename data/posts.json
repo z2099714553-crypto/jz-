@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T18:00:13Z",
-  "count": 755,
+  "generated_at": "2026-12-06T00:06:12Z",
+  "count": 754,
   "posts": [
     {
       "id": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
@@ -12153,22 +12153,6 @@
       "type": "interview",
       "raw_text": "Jean-Denis \"JD\" Grèze is the Co-Founder and CEO of Town, the AI work assistant reportedly in talks to raise funding at a $1BN valuation. Before founding Town, JD spent seven years as CTO of Plaid. Before Plaid, he was Director of Engineering at Dropbox. He is also a prolific angel investor backing companies including Modal, BaseTen, Merge and NexHealth.\n AGENDA:\n 00:00 Why AI Assistants Are Silicon Valley's Hottest Market\n 07:00 How Does Town Compete With Grokbot, Instinct and Big Tech?\n 11:00 Will We Have One AI Agent or Different Agents for Every Part of Our Lives?\n 17:00 How Many Mistakes Can AI Agents Make Before We Stop Trusting Them?\n 20:00 How Does Town Choose the Best Models Without Destroying Its Margins?\n 29:00 Is the AI Assistant Market Already Too Crowded?\n 37:00 Can Apple Win the Agent Race—and Are We Entering a Cybersecurity Nightmare?\n 41:00 What Does a Successful Town User Look Like—and Which Pricing Tier Makes Money?\n 47:00 What Will AI Agents Be Able to Do in Three Years That They Cannot Do Today?\n 54:00 Is the Skepticism Around Billion-Dollar AI Assistant Companies Justified?\n 58:00 What Needs to Happen for Town to Become a $100BN Company?\n 1:02:00 How Has AI Changed Hiring—and Why Does Town Spend $75K Per Engineer on AI Tools?\n 1:06:00 What Is JD Most Excited About Over the Next Decade?",
       "fetched_at": "2026-09-14T16:42:37Z"
-    },
-    {
-      "id": "https://tomtunguz.com/three-waves-of-ai-consumption",
-      "title": "The Three Waves of AI Consumption",
-      "link": "https://tomtunguz.com/three-waves-of-ai-consumption/",
-      "published": "2026-09-07T00:00:00Z",
-      "source": "Tomasz Tunguz",
-      "author": "Tomasz Tunguz",
-      "lang": "en",
-      "tags": [
-        "SaaS",
-        "数据分析"
-      ],
-      "raw_text": "On February 6, 2026, agents on OpenRouter consumed more tokens than humans did. They have not given the lead back 1 .\n\n AI consumption is not a smooth curve anyone can extrapolate : it arrives in three waves, each orders of magnitude larger than the last. The second one has already broken. The third is on the horizon.\n\n Wave one is chat : a person asks, the model answers once, done. Roughly 1m tokens per active user per day, by our estimate.\n\n But chat is already the minority of enterprise output : by June 2026, chat accounted for a little more than a third of enterprise use, & Codex for the other 64% 2 .\n\n Wave two is a single agent vibe coding a family weekend sports scheduling app to coordinate carpools, or researching trends in the ten-year bond & the macroeconomic implications. Roughly 100m to 200m tokens a day, again an estimate. The token intensity gap between waves is two zeros of power 3 .\n\n Wave three stacks a meta-harness on top : one AI dispatching many agents in parallel, each spawning its own tool calls & sub-agents. Another order of magnitude, & the numbers hit the billions.\n\n Consumption does not grow because generation gets quicker. It grows because parallelization compounds.\n\n Here&rsquo;s another way of building a meta-harness. Amass a spreadsheet not of numbers in each cell, but of AI answers. Imagine a list of YCombinator startups 200 long with 30 columns each : summary of founder backgrounds, history of the company, value proposition. Each column represents tens of AI tool calls.\n\n The run costs tens of millions of tokens before anyone notices.\n\n That is the shape of the shift : agent volume on OpenRouter rose from 0.51t to 7.3t tokens in six months, a 14x increase, while human volume managed 2.8x 1 .\n\n The demand implied by these waves is already showing up at the macro level. Goldman Sachs projects consumer & enterprise agents will consume 120 quadrillion tokens a month by 2030, 24 times the 2026 level 4 .\n\n The waves do not replace each other, they stack. Chat keeps growing, agents grow faster, meta-harnesses will dwarf both. Anyone sizing compute off a smooth extrapolation is planning for the wrong curve.\n\n OpenRouter data compiled by Peter Walker, circulated in a16z&rsquo;s Charts of the Week, August 2026 : agent token consumption rose from 0.51t to 7.3t tokens, a 14x increase, against 2.8x for human usage; 6 February 2026 was likely the last day humans consumed more tokens than agents. Agents consume nearly 5x more tokens per task than humans on the same models. Two caveats : the large majority of agent token burn is cached prompts billed at lower rates, & OpenRouter&rsquo;s mix skews toward open-weight models. \n\n OpenAI : Enterprise Signals , report released 13 August 2026 : Codex accounted for 64% of combined Codex & ChatGPT output tokens among enterprise customers in June 2026, leaving ChatGPT at 36%. The report tracks January to June 2026; frontier firms used 8.3x more tokens than typical companies by June, up from 2.6x in January. \n\n Chat runs about 1m tokens per active user per day against 100m to 200m for a single agent, roughly two orders of magnitude. Measured per task rather than per day the gap is wider still : Yu et al., How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks finds agentic tasks consume roughly 1,000x more tokens than code reasoning & code chat. Input tokens drive the total, because an agent re-reads its own context on every step. \n\n Goldman Sachs Research : AI Agents Forecast to Boost Tech Cash Flow as Usage Soars , May 2026 : token consumption rises 24x to 120 quadrillion tokens a month by 2030 across consumer & enterprise agents.",
-      "fetched_at": "2026-09-14T16:03:25Z",
-      "type": "blog"
     }
   ]
 }

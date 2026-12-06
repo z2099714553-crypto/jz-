@@ -112,28 +112,28 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-05 18:00 UTC*
+*更新于 2026-12-06 00:06 UTC*
 
 **[🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more](https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy)**  
-`Lenny Rachitsky` · 刚刚  
+`Lenny Rachitsky` · 7 小时前  
 
 **[Saturday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-589.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-589)**  
-`Tyler Cowen` · 1 小时前  
+`Tyler Cowen` · 7 小时前  
 
 **[20VC: Why New Chip Companies are Uninvestable & World Models Are Overrated \| Why Foundation Model Companies Are a Race to the Bottom \| How I Lost Billions Missing Out on Investing in Cursor with Richard Socher @ Recursive](https://thetwentyminutevc.libsyn.com/20vc-why-new-chip-companies-are-uninvestable-world-models-are-overrated-why-foundation-model-companies-are-a-race-to-the-bottom-how-i-lost-billions-missing-out-on-investing-in-cursor-with-rich-socher-recursive)**  
-`Harry Stebbings` · 2 小时前  
+`Harry Stebbings` · 8 小时前  
 
 **[Charter city for St. Nevis?](https://marginalrevolution.com/marginalrevolution/2026/12/charter-city-for-st-nevis.html?utm_source=rss&utm_medium=rss&utm_campaign=charter-city-for-st-nevis)**  
-`Tyler Cowen` · 9 小时前  
+`Tyler Cowen` · 15 小时前  
 
 **[Microinsurance sales from Kalshi?](https://marginalrevolution.com/marginalrevolution/2026/12/microinsurance-sales-from-kalshi.html?utm_source=rss&utm_medium=rss&utm_campaign=microinsurance-sales-from-kalshi)**  
-`Tyler Cowen` · 12 小时前  
+`Tyler Cowen` · 18 小时前  
 
 **[AI is making capital & labor interchangeable](https://blog.eladgil.com/p/ai-is-making-capital-and-labor-interchangeable)**  
-`Elad Gil` · 22 小时前  
+`Elad Gil` · 1 天前  
 
 **[Friday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-602.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-602)**  
-`Tyler Cowen` · 23 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[2026.49: Agent Questions](https://stratechery.com/2026/agent-questions/)**  
 `Ben Thompson` · 1 天前  
