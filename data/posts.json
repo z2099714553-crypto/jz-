@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-06T00:06:12Z",
-  "count": 754,
+  "generated_at": "2026-12-06T07:35:09Z",
+  "count": 755,
   "posts": [
+    {
+      "id": "https://marginalrevolution.com/marginalrevolution/2026/12/to-what-extent-can-ai-replace-economists.html",
+      "title": "To what extent can AI replace economists?",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/to-what-extent-can-ai-replace-economists.html?utm_source=rss&utm_medium=rss&utm_campaign=to-what-extent-can-ai-replace-economists",
+      "published": "2026-12-06T07:21:36Z",
+      "source": "Marginal Revolution",
+      "author": "Tyler Cowen",
+      "lang": "en",
+      "tags": [
+        "经济学",
+        "商业评论"
+      ],
+      "type": "blog",
+      "raw_text": "Clare Lombardelli, the Bank of England deputy governor for monetary policy, acknowledged at a conference last month that AI would “totally transform the profession” — hinting the BoE might employ fewer economists, albeit with “more interesting” jobs as their role might be to advise more than analyse.\n\n “In five or 10 years’ time, I imagine working at the Bank [of England] as a junior researcher will be a totally different proposition in terms of the tools available to you and what you spend your time doing,” she said.\n\n “Does it mean fewer people or much better analysis . . .? There is going to be a balance between the two.”\n \n Here is much more from Delphine Strauss at the FT .\n\n The post To what extent can AI replace economists? appeared first on Marginal REVOLUTION .",
+      "fetched_at": "2026-12-06T07:34:50Z"
+    },
+    {
+      "id": "https://marginalrevolution.com/marginalrevolution/2026/12/incentives-matter-installment-1637-3.html",
+      "title": "Incentives matter, installment #1637",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/incentives-matter-installment-1637-3.html?utm_source=rss&utm_medium=rss&utm_campaign=incentives-matter-installment-1637-3",
+      "published": "2026-12-06T05:24:49Z",
+      "source": "Marginal Revolution",
+      "author": "Tyler Cowen",
+      "lang": "en",
+      "tags": [
+        "经济学",
+        "商业评论"
+      ],
+      "type": "blog",
+      "raw_text": "This paper examines the association between judges’ financial holdings and the outcome of legal cases. Using novel data on financial disclosures of judges and the civil case information of public firms across district courts in the United States between 2000 and 2021, we document multiple instances in which judges fail to recuse themselves from cases where they hold common stock in one of the parties. We find evidence that judges appear to rule more favorably when deciding over conflicted cases than when deciding over unconflicted ones. We also find that investors are positively surprised by these outcomes, as reflected by stock returns to case outcomes. The 2017 electronic disclosure reform, which made judicial financial holdings more accessible, significantly increases judges’ recusals and attenuates investor surprise. Collectively, our results provide the first large-scale evidence of the relation between judges’ financial holdings and case outcomes.\n \n That is from a recent paper by Tuhin Narit, Sunil Parupati, Jedson Pinto, and Gil Sadka. Via the excellent Kevin Lewis .\n\n The post Incentives matter, installment #1637 appeared first on Marginal REVOLUTION .",
+      "fetched_at": "2026-12-06T07:34:50Z"
+    },
     {
       "id": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
       "title": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
@@ -12137,22 +12169,6 @@
       "raw_text": "Sharadh Krishnamurthy is an engineering manager at Stripe, where he helped build Kai, the company s internal AI agent used by more than 10,000 employees every week. He s worked across several of Stripe s core infrastructure teams, including data and developer experience, which gives him a grounded, systems-level perspective on what it actually takes to make AI work at enterprise scale. He s currently focused on the governance, skills, and infrastructure layers that let every Stripe employee use AI safely and effectively, regardless of their technical background. \n Listen or watch on YouTube , Spotify , or Apple Podcasts \n\n What you ll learn: Why Stripe built Kai from scratch instead of buying, and what tipped the decision \n\n What Kai knows about you by default and what you actually control \n\n Why projects at Stripe are a governance mechanism, not just a folder \n\n How Stripe structured its data layer so agents can query safely at scale \n\n Why the infrastructure Stripe built for human developers turned out to be exactly what agents needed \n\n How Kai s skills platform lets any employee package a workflow, and what happens when you have 2,000 of them \n\n What Sharadh learned the hard way when agents nearly took down production systems \n\n Brought to you by: \n\n DX Engineering intelligence for the AI era\n Hyperagent Deploy fleets of agents that handle real work\n \n In this episode, we cover: ( 00:00 ) Introducing Sharadh\n ( 02:46 ) Why Stripe built an AI agent (Kai) instead of buying tools\n ( 05:18 ) What Kai knows about you (and what you can turn off)\n ( 06:51 ) Projects as a governance layer\n ( 10:04 ) Live demo: Kai builds a dashboard\n ( 12:18 ) Tools, skills, and the secure sandbox\n ( 17:22 ) Why Stripe has benefited so much from AI\n ( 19:20 ) Agentic identity, load shedding, and rogue agents\n ( 20:41 ) Iterating on the dashboard\n ( 25:01 ) How they rolled out Kai across the team\n ( 29:07 ) How projects work\n ( 34:18 ) Bespoke agents for bespoke use cases\n ( 35:58 ) The skill builder workflow\n ( 40:40 ) Skill quality, evals, and telemetry\n ( 43:01 ) Recap\n ( 45:13 ) Lightning round\n \n Tools referenced: Trino: https://trino.io/ \n Anthropic: https://www.anthropic.com/ \n Gemini: https://gemini.google.com/ \n Cursor: https://www.cursor.com/ \n \n Where to find Sharadh Krishnamurthy: LinkedIn: https://www.linkedin.com/in/sharadhk \n \n Where to find Claire Vo: ChatPRD: https://www.chatprd.ai/ \n Website: https://clairevo.com/ \n LinkedIn: https://www.linkedin.com/in/clairevo/ \n X: https://x.com/clairevo \n \n Production and marketing by https://penname.co/ . For inquiries about sponsoring the podcast, email jordan@penname.co.",
       "fetched_at": "2026-09-14T16:03:26Z",
       "type": "interview"
-    },
-    {
-      "id": "https://thetwentyminutevc.libsyn.com/20vc-the-100-billion-ai-assistant-race-town-vs-instinct-vs-grokbot-we-spend-75k-per-engineer-on-ai-tools-why-the-ai-assistant-market-is-not-a-bubble-ai-assistants-will-replace-every-app-on-your-phone-with-jd-founder-of-town",
-      "title": "20VC: The $100 Billion AI Assistant Race: Town vs Instinct vs GrokBot | We Spend $75K Per Engineer on AI Tools | Why the AI Assistant Market Is Not a Bubble & AI Assistants Will Replace Every App on Your Phone with JD, Founder of Town",
-      "link": "https://thetwentyminutevc.libsyn.com/20vc-the-100-billion-ai-assistant-race-town-vs-instinct-vs-grokbot-we-spend-75k-per-engineer-on-ai-tools-why-the-ai-assistant-market-is-not-a-bubble-ai-assistants-will-replace-every-app-on-your-phone-with-jd-founder-of-town",
-      "published": "2026-09-07T07:07:00Z",
-      "source": "20VC",
-      "author": "Harry Stebbings",
-      "lang": "en",
-      "tags": [
-        "创投",
-        "深度访谈"
-      ],
-      "type": "interview",
-      "raw_text": "Jean-Denis \"JD\" Grèze is the Co-Founder and CEO of Town, the AI work assistant reportedly in talks to raise funding at a $1BN valuation. Before founding Town, JD spent seven years as CTO of Plaid. Before Plaid, he was Director of Engineering at Dropbox. He is also a prolific angel investor backing companies including Modal, BaseTen, Merge and NexHealth.\n AGENDA:\n 00:00 Why AI Assistants Are Silicon Valley's Hottest Market\n 07:00 How Does Town Compete With Grokbot, Instinct and Big Tech?\n 11:00 Will We Have One AI Agent or Different Agents for Every Part of Our Lives?\n 17:00 How Many Mistakes Can AI Agents Make Before We Stop Trusting Them?\n 20:00 How Does Town Choose the Best Models Without Destroying Its Margins?\n 29:00 Is the AI Assistant Market Already Too Crowded?\n 37:00 Can Apple Win the Agent Race—and Are We Entering a Cybersecurity Nightmare?\n 41:00 What Does a Successful Town User Look Like—and Which Pricing Tier Makes Money?\n 47:00 What Will AI Agents Be Able to Do in Three Years That They Cannot Do Today?\n 54:00 Is the Skepticism Around Billion-Dollar AI Assistant Companies Justified?\n 58:00 What Needs to Happen for Town to Become a $100BN Company?\n 1:02:00 How Has AI Changed Hiring—and Why Does Town Spend $75K Per Engineer on AI Tools?\n 1:06:00 What Is JD Most Excited About Over the Next Decade?",
-      "fetched_at": "2026-09-14T16:42:37Z"
     }
   ]
 }
