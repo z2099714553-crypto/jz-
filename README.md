@@ -112,28 +112,37 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-07 00:14 UTC*
+*更新于 2026-12-07 08:21 UTC*
+
+**[20VC: Why OpenAI May Not Survive \| Why No Good Engineer Wants to Work at SpaceX \| The Elon Musk No One Gets to See \| Bull Case & Bear Case for Data Centres in Space \| Tesla Underpriced or Waymo Over-Priced with Steve Jurvetson](https://thetwentyminutevc.libsyn.com/20vc-why-openai-may-not-survive-why-no-good-engineer-wants-to-work-at-spacex-the-elon-musk-no-one-gets-to-see-bull-case-bear-case-for-data-centres-in-space-tesla-underpriced-or-waymo-over-priced-with-steve-jurvetson)**  
+`Harry Stebbings` · 1 小时前  
+
+**[Ideas that were surprisingly early, or late](https://marginalrevolution.com/marginalrevolution/2026/12/ideas-that-were-surprisingly-early-or-late.html?utm_source=rss&utm_medium=rss&utm_campaign=ideas-that-were-surprisingly-early-or-late)**  
+`Tyler Cowen` · 2 小时前  
+
+**[LEGO](https://www.acquired.fm/episodes/lego)**  
+`Ben Gilbert & David Rosenthal` · 5 小时前  
 
 **[The show so far](https://marginalrevolution.com/marginalrevolution/2026/12/the-show-so-far-2.html?utm_source=rss&utm_medium=rss&utm_campaign=the-show-so-far-2)**  
-`Tyler Cowen` · 1 小时前  
+`Tyler Cowen` · 9 小时前  
 
 **[Sunday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-593.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-593)**  
-`Tyler Cowen` · 6 小时前  
+`Tyler Cowen` · 15 小时前  
 
 **[Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers \| Jack Gaul (Founding Deployed SWE @ Serval)](https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role)**  
-`Lenny Rachitsky` · 10 小时前  
+`Lenny Rachitsky` · 18 小时前  
 
 **[LaMonte Young, RIP](https://marginalrevolution.com/marginalrevolution/2026/12/lamonte-young-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=lamonte-young-rip)**  
-`Tyler Cowen` · 11 小时前  
+`Tyler Cowen` · 19 小时前  
 
 **[Tsimerman on the What Riemann Heralds](https://marginalrevolution.com/marginalrevolution/2026/12/tsimerman-on-the-what-riemann-means.html?utm_source=rss&utm_medium=rss&utm_campaign=tsimerman-on-the-what-riemann-means)**  
-`Tyler Cowen` · 12 小时前  
+`Tyler Cowen` · 20 小时前  
 
 **[To what extent can AI replace economists?](https://marginalrevolution.com/marginalrevolution/2026/12/to-what-extent-can-ai-replace-economists.html?utm_source=rss&utm_medium=rss&utm_campaign=to-what-extent-can-ai-replace-economists)**  
-`Tyler Cowen` · 16 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[Incentives matter, installment #1637](https://marginalrevolution.com/marginalrevolution/2026/12/incentives-matter-installment-1637-3.html?utm_source=rss&utm_medium=rss&utm_campaign=incentives-matter-installment-1637-3)**  
-`Tyler Cowen` · 18 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more](https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy)**  
 `Lenny Rachitsky` · 1 天前  
@@ -145,18 +154,9 @@ open docs/index.html
 `Harry Stebbings` · 1 天前  
 
 **[Charter city for St. Nevis?](https://marginalrevolution.com/marginalrevolution/2026/12/charter-city-for-st-nevis.html?utm_source=rss&utm_medium=rss&utm_campaign=charter-city-for-st-nevis)**  
-`Tyler Cowen` · 1 天前  
-
-**[Microinsurance sales from Kalshi?](https://marginalrevolution.com/marginalrevolution/2026/12/microinsurance-sales-from-kalshi.html?utm_source=rss&utm_medium=rss&utm_campaign=microinsurance-sales-from-kalshi)**  
-`Tyler Cowen` · 1 天前  
-
-**[AI is making capital & labor interchangeable](https://blog.eladgil.com/p/ai-is-making-capital-and-labor-interchangeable)**  
-`Elad Gil` · 2 天前  
-
-**[Friday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-602.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-602)**  
 `Tyler Cowen` · 2 天前  
 
-**[2026.49: Agent Questions](https://stratechery.com/2026/agent-questions/)**  
-`Ben Thompson` · 2 天前  
+**[Microinsurance sales from Kalshi?](https://marginalrevolution.com/marginalrevolution/2026/12/microinsurance-sales-from-kalshi.html?utm_source=rss&utm_medium=rss&utm_campaign=microinsurance-sales-from-kalshi)**  
+`Tyler Cowen` · 2 天前  
 
 <!-- POSTS:END -->
