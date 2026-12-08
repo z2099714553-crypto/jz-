@@ -112,51 +112,51 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-08 10:56 UTC*
+*更新于 2026-12-08 23:34 UTC*
+
+**[Tuesday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-598.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-598)**  
+`Tyler Cowen` · 6 小时前  
+
+**[Not the worst news](https://marginalrevolution.com/marginalrevolution/2026/12/not-the-worst-news-2.html?utm_source=rss&utm_medium=rss&utm_campaign=not-the-worst-news-2)**  
+`Tyler Cowen` · 8 小时前  
+
+**[The management training you never got](https://www.lennysnewsletter.com/p/the-management-training-you-never)**  
+`Lenny Rachitsky` · 9 小时前  
+
+**[GMU assistant professor of economics advertisement](https://marginalrevolution.com/marginalrevolution/2026/12/gmu-assistant-professor-of-economics-advertisement.html?utm_source=rss&utm_medium=rss&utm_campaign=gmu-assistant-professor-of-economics-advertisement)**  
+`Tyler Cowen` · 9 小时前  
+
+**[The Shape of Cars to Come](https://www.notboring.co/p/the-shape-of-cars-to-come)**  
+`Packy McCormick` · 9 小时前  
+
+**[How Halter moves cattle with sound](https://www.generalist.com/p/how-halter-moves-cattle-with-sound)**  
+`Mario Gabriele` · 10 小时前  
+
+**[Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd](https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/)**  
+`Ben Thompson` · 12 小时前  
+
+**[Building the Apple Store with Steve Jobs \| Ron Johnson](https://fs.blog/knowledge-project-podcast/ron-johnson/)**  
+`Shane Parrish` · 12 小时前  
 
 **[Questions that are rarely asked](https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-rarely-asked-23.html?utm_source=rss&utm_medium=rss&utm_campaign=questions-that-are-rarely-asked-23)**  
-`Tyler Cowen` · 3 小时前  
+`Tyler Cowen` · 15 小时前  
 
 **[Classical music listening in 2026](https://marginalrevolution.com/marginalrevolution/2026/12/classical-music-listening-in-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=classical-music-listening-in-2026)**  
-`Tyler Cowen` · 5 小时前  
+`Tyler Cowen` · 17 小时前  
+
+**[The Neapolitan AI Harness : Three Flavors for Optimum Performance](https://tomtunguz.com/the-three-models-every-ai-harness-needs/)**  
+`Tomasz Tunguz` · 23 小时前  
 
 **[E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来](https://sv101.fireside.fm/278)**  
-`陈茜` · 11 小时前  
+`陈茜` · 1 天前  
 
 **[Monday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-589.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-589)**  
-`Tyler Cowen` · 18 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice](https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches)**  
-`Lenny Rachitsky` · 18 小时前  
+`Lenny Rachitsky` · 1 天前  
 
 **[How two basketball coaches built an AI assistant coach with Claude Code \| Bill Dettering and Mike Murphy (Hoopsalytics)](https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built)**  
-`Lenny Rachitsky` · 21 小时前  
-
-**[The Economics of Trinity: Who Really Benefits from a Giant Gas Discovery?](https://marginalrevolution.com/marginalrevolution/2026/12/the-economics-of-trinity-who-really-benefits-from-a-giant-gas-discovery.html?utm_source=rss&utm_medium=rss&utm_campaign=the-economics-of-trinity-who-really-benefits-from-a-giant-gas-discovery)**  
-`Tyler Cowen` · 22 小时前  
-
-**[Structural Macroeconomics with AI Agents](https://marginalrevolution.com/marginalrevolution/2026/12/structural-macroeconomics-with-ai-agents.html?utm_source=rss&utm_medium=rss&utm_campaign=structural-macroeconomics-with-ai-agents)**  
-`Tyler Cowen` · 22 小时前  
-
-**[Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization](https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/)**  
-`Ben Thompson` · 23 小时前  
-
-**[20VC: Why OpenAI May Not Survive \| Why No Good Engineer Wants to Work at Meta \| The Elon Musk No One Gets to See \| Bull Case & Bear Case for Data Centres in Space \| Tesla Underpriced or Waymo Over-Priced with Steve Jurvetson](https://thetwentyminutevc.libsyn.com/20vc-why-openai-may-not-survive-why-no-good-engineer-wants-to-work-at-spacex-the-elon-musk-no-one-gets-to-see-bull-case-bear-case-for-data-centres-in-space-tesla-underpriced-or-waymo-over-priced-with-steve-jurvetson)**  
-`Harry Stebbings` · 1 天前  
-
-**[Ideas that were surprisingly early, or late](https://marginalrevolution.com/marginalrevolution/2026/12/ideas-that-were-surprisingly-early-or-late.html?utm_source=rss&utm_medium=rss&utm_campaign=ideas-that-were-surprisingly-early-or-late)**  
-`Tyler Cowen` · 1 天前  
-
-**[LEGO](https://www.acquired.fm/episodes/lego)**  
-`Ben Gilbert & David Rosenthal` · 1 天前  
-
-**[How Prices Change with User Sophistication in AI](https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai/)**  
-`Tomasz Tunguz` · 1 天前  
-
-**[The show so far](https://marginalrevolution.com/marginalrevolution/2026/12/the-show-so-far-2.html?utm_source=rss&utm_medium=rss&utm_campaign=the-show-so-far-2)**  
-`Tyler Cowen` · 1 天前  
-
-**[Sunday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-593.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-593)**  
-`Tyler Cowen` · 1 天前  
+`Lenny Rachitsky` · 1 天前  
 
 <!-- POSTS:END -->
