@@ -112,51 +112,51 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-07 22:52 UTC*
+*更新于 2026-12-08 10:56 UTC*
 
-**[Monday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-589.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-589)**  
+**[Questions that are rarely asked](https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-rarely-asked-23.html?utm_source=rss&utm_medium=rss&utm_campaign=questions-that-are-rarely-asked-23)**  
+`Tyler Cowen` · 3 小时前  
+
+**[Classical music listening in 2026](https://marginalrevolution.com/marginalrevolution/2026/12/classical-music-listening-in-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=classical-music-listening-in-2026)**  
 `Tyler Cowen` · 5 小时前  
 
+**[E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来](https://sv101.fireside.fm/278)**  
+`陈茜` · 11 小时前  
+
+**[Monday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-589.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-589)**  
+`Tyler Cowen` · 18 小时前  
+
 **[🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice](https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches)**  
-`Lenny Rachitsky` · 6 小时前  
+`Lenny Rachitsky` · 18 小时前  
 
 **[How two basketball coaches built an AI assistant coach with Claude Code \| Bill Dettering and Mike Murphy (Hoopsalytics)](https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built)**  
-`Lenny Rachitsky` · 9 小时前  
+`Lenny Rachitsky` · 21 小时前  
 
 **[The Economics of Trinity: Who Really Benefits from a Giant Gas Discovery?](https://marginalrevolution.com/marginalrevolution/2026/12/the-economics-of-trinity-who-really-benefits-from-a-giant-gas-discovery.html?utm_source=rss&utm_medium=rss&utm_campaign=the-economics-of-trinity-who-really-benefits-from-a-giant-gas-discovery)**  
-`Tyler Cowen` · 10 小时前  
+`Tyler Cowen` · 22 小时前  
 
 **[Structural Macroeconomics with AI Agents](https://marginalrevolution.com/marginalrevolution/2026/12/structural-macroeconomics-with-ai-agents.html?utm_source=rss&utm_medium=rss&utm_campaign=structural-macroeconomics-with-ai-agents)**  
-`Tyler Cowen` · 10 小时前  
+`Tyler Cowen` · 22 小时前  
 
 **[Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization](https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/)**  
-`Ben Thompson` · 11 小时前  
+`Ben Thompson` · 23 小时前  
 
 **[20VC: Why OpenAI May Not Survive \| Why No Good Engineer Wants to Work at Meta \| The Elon Musk No One Gets to See \| Bull Case & Bear Case for Data Centres in Space \| Tesla Underpriced or Waymo Over-Priced with Steve Jurvetson](https://thetwentyminutevc.libsyn.com/20vc-why-openai-may-not-survive-why-no-good-engineer-wants-to-work-at-spacex-the-elon-musk-no-one-gets-to-see-bull-case-bear-case-for-data-centres-in-space-tesla-underpriced-or-waymo-over-priced-with-steve-jurvetson)**  
-`Harry Stebbings` · 15 小时前  
+`Harry Stebbings` · 1 天前  
 
 **[Ideas that were surprisingly early, or late](https://marginalrevolution.com/marginalrevolution/2026/12/ideas-that-were-surprisingly-early-or-late.html?utm_source=rss&utm_medium=rss&utm_campaign=ideas-that-were-surprisingly-early-or-late)**  
-`Tyler Cowen` · 16 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[LEGO](https://www.acquired.fm/episodes/lego)**  
-`Ben Gilbert & David Rosenthal` · 19 小时前  
+`Ben Gilbert & David Rosenthal` · 1 天前  
 
 **[How Prices Change with User Sophistication in AI](https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai/)**  
-`Tomasz Tunguz` · 22 小时前  
+`Tomasz Tunguz` · 1 天前  
 
 **[The show so far](https://marginalrevolution.com/marginalrevolution/2026/12/the-show-so-far-2.html?utm_source=rss&utm_medium=rss&utm_campaign=the-show-so-far-2)**  
 `Tyler Cowen` · 1 天前  
 
 **[Sunday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-593.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-593)**  
-`Tyler Cowen` · 1 天前  
-
-**[Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers \| Jack Gaul (Founding Deployed SWE @ Serval)](https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role)**  
-`Lenny Rachitsky` · 1 天前  
-
-**[LaMonte Young, RIP](https://marginalrevolution.com/marginalrevolution/2026/12/lamonte-young-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=lamonte-young-rip)**  
-`Tyler Cowen` · 1 天前  
-
-**[Tsimerman on the What Riemann Heralds](https://marginalrevolution.com/marginalrevolution/2026/12/tsimerman-on-the-what-riemann-means.html?utm_source=rss&utm_medium=rss&utm_campaign=tsimerman-on-the-what-riemann-means)**  
 `Tyler Cowen` · 1 天前  
 
 <!-- POSTS:END -->
