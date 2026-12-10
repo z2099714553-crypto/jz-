@@ -112,51 +112,51 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-10 03:02 UTC*
+*更新于 2026-12-10 18:12 UTC*
+
+**[Thursday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-581.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-581)**  
+`Tyler Cowen` · 1 小时前  
+
+**[The Next Generational Companies](https://www.generalist.com/p/generational-25-2026)**  
+`Mario Gabriele` · 3 小时前  
+
+**[Ben & Asher Spector - Inside the AI Lab Teaching Models to Learn Like Humans - [Invest Like the Best, EP.504]](https://colossus.com/episode/the-efficiency-frontier/)**  
+`Patrick O'Shaughnessy` · 5 小时前  
+
+**[Berger on Kidneys](https://marginalrevolution.com/marginalrevolution/2026/12/berger-on-kidneys.html?utm_source=rss&utm_medium=rss&utm_campaign=berger-on-kidneys)**  
+`Tyler Cowen` · 5 小时前  
+
+**[An Interview With Mark Gurman About Covering Apple’s Past and Future](https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/)**  
+`Ben Thompson` · 7 小时前  
+
+**[Department of Uh Oh](https://marginalrevolution.com/marginalrevolution/2026/12/department-of-uh-oh-5.html?utm_source=rss&utm_medium=rss&utm_campaign=department-of-uh-oh-5)**  
+`Tyler Cowen` · 8 小时前  
+
+**[20VC: Jensen Huang Grilled By Senate: Can He Come Back? \| OpenAI Spends $45BN with Flat Revenue \| Cognition Raises $3BN at $78BN \| Tesla–SpaceX Merger Reportedly Off \| Cyber Chaos Causes Bitcoin Meltdown](https://thetwentyminutevc.libsyn.com/20vc-jensen-huang-grilled-by-senate-can-he-come-back-openai-spends-45bn-with-flat-revenue-cognition-raises-3bn-at-78bn-teslaspacex-merger-reportedly-off-cyber-chaos-causes-bitcoin-meltdown)**  
+`Harry Stebbings` · 11 小时前  
+
+**[My excellent Conversation with Kevin Roose](https://marginalrevolution.com/marginalrevolution/2026/12/my-excellent-conversation-with-kevin-roose.html?utm_source=rss&utm_medium=rss&utm_campaign=my-excellent-conversation-with-kevin-roose)**  
+`Tyler Cowen` · 12 小时前  
 
 **[What should I ask Karl Ove Knausgaard?](https://marginalrevolution.com/marginalrevolution/2026/12/what-should-i-ask-karl-ove-knausgaard-2.html?utm_source=rss&utm_medium=rss&utm_campaign=what-should-i-ask-karl-ove-knausgaard-2)**  
-`Tyler Cowen` · 7 小时前  
+`Tyler Cowen` · 22 小时前  
 
 **[Wednesday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-583.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-583)**  
-`Tyler Cowen` · 10 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[How Metaview hit 90% AI adoption company-wide \| Nick Mayhew (CTO, Metaview)](https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company)**  
-`Lenny Rachitsky` · 13 小时前  
-
-**[The Inferiority of Non-Inferiority Drug Approval](https://marginalrevolution.com/marginalrevolution/2026/12/the-inferiority-of-non-inferiority-drug-approval.html?utm_source=rss&utm_medium=rss&utm_campaign=the-inferiority-of-non-inferiority-drug-approval)**  
-`Tyler Cowen` · 14 小时前  
-
-**[Kevin Roose on AI Lab Rivalries, the Doomers, and the Future of Work](https://cowenconvos.libsyn.com/kevin-roose-on-ai-lab-rivalries-the-doomers-and-the-future-of-work)**  
-`Tyler Cowen` · 15 小时前  
-
-**[iOS and AI, The App Inversion, AI Abstraction](https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/)**  
-`Ben Thompson` · 16 小时前  
-
-**[How consistent is the body of U.S. law anyway?](https://marginalrevolution.com/marginalrevolution/2026/12/how-consistent-is-the-body-of-u-s-law-anyway.html?utm_source=rss&utm_medium=rss&utm_campaign=how-consistent-is-the-body-of-u-s-law-anyway)**  
-`Tyler Cowen` · 18 小时前  
-
-**[Adversarial Hiring](https://marginalrevolution.com/marginalrevolution/2026/12/adversarial-hiring.html?utm_source=rss&utm_medium=rss&utm_campaign=adversarial-hiring)**  
-`Tyler Cowen` · 20 小时前  
-
-**[Tuesday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-598.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-598)**  
-`Tyler Cowen` · 1 天前  
-
-**[Not the worst news](https://marginalrevolution.com/marginalrevolution/2026/12/not-the-worst-news-2.html?utm_source=rss&utm_medium=rss&utm_campaign=not-the-worst-news-2)**  
-`Tyler Cowen` · 1 天前  
-
-**[The management training you never got](https://www.lennysnewsletter.com/p/the-management-training-you-never)**  
 `Lenny Rachitsky` · 1 天前  
 
-**[GMU assistant professor of economics advertisement](https://marginalrevolution.com/marginalrevolution/2026/12/gmu-assistant-professor-of-economics-advertisement.html?utm_source=rss&utm_medium=rss&utm_campaign=gmu-assistant-professor-of-economics-advertisement)**  
+**[The Inferiority of Non-Inferiority Drug Approval](https://marginalrevolution.com/marginalrevolution/2026/12/the-inferiority-of-non-inferiority-drug-approval.html?utm_source=rss&utm_medium=rss&utm_campaign=the-inferiority-of-non-inferiority-drug-approval)**  
 `Tyler Cowen` · 1 天前  
 
-**[The Shape of Cars to Come](https://www.notboring.co/p/the-shape-of-cars-to-come)**  
-`Packy McCormick` · 1 天前  
+**[Kevin Roose on AI Lab Rivalries, the Doomers, and the Future of Work](https://cowenconvos.libsyn.com/kevin-roose-on-ai-lab-rivalries-the-doomers-and-the-future-of-work)**  
+`Tyler Cowen` · 1 天前  
 
-**[How Halter moves cattle with sound](https://www.generalist.com/p/how-halter-moves-cattle-with-sound)**  
-`Mario Gabriele` · 1 天前  
-
-**[Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd](https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/)**  
+**[iOS and AI, The App Inversion, AI Abstraction](https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/)**  
 `Ben Thompson` · 1 天前  
+
+**[How consistent is the body of U.S. law anyway?](https://marginalrevolution.com/marginalrevolution/2026/12/how-consistent-is-the-body-of-u-s-law-anyway.html?utm_source=rss&utm_medium=rss&utm_campaign=how-consistent-is-the-body-of-u-s-law-anyway)**  
+`Tyler Cowen` · 1 天前  
 
 <!-- POSTS:END -->
