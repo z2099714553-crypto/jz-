@@ -112,51 +112,51 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-09 11:24 UTC*
+*更新于 2026-12-10 03:02 UTC*
+
+**[What should I ask Karl Ove Knausgaard?](https://marginalrevolution.com/marginalrevolution/2026/12/what-should-i-ask-karl-ove-knausgaard-2.html?utm_source=rss&utm_medium=rss&utm_campaign=what-should-i-ask-karl-ove-knausgaard-2)**  
+`Tyler Cowen` · 7 小时前  
+
+**[Wednesday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-583.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-583)**  
+`Tyler Cowen` · 10 小时前  
+
+**[How Metaview hit 90% AI adoption company-wide \| Nick Mayhew (CTO, Metaview)](https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company)**  
+`Lenny Rachitsky` · 13 小时前  
+
+**[The Inferiority of Non-Inferiority Drug Approval](https://marginalrevolution.com/marginalrevolution/2026/12/the-inferiority-of-non-inferiority-drug-approval.html?utm_source=rss&utm_medium=rss&utm_campaign=the-inferiority-of-non-inferiority-drug-approval)**  
+`Tyler Cowen` · 14 小时前  
+
+**[Kevin Roose on AI Lab Rivalries, the Doomers, and the Future of Work](https://cowenconvos.libsyn.com/kevin-roose-on-ai-lab-rivalries-the-doomers-and-the-future-of-work)**  
+`Tyler Cowen` · 15 小时前  
 
 **[iOS and AI, The App Inversion, AI Abstraction](https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/)**  
-`Ben Thompson` · 刚刚  
+`Ben Thompson` · 16 小时前  
 
 **[How consistent is the body of U.S. law anyway?](https://marginalrevolution.com/marginalrevolution/2026/12/how-consistent-is-the-body-of-u-s-law-anyway.html?utm_source=rss&utm_medium=rss&utm_campaign=how-consistent-is-the-body-of-u-s-law-anyway)**  
-`Tyler Cowen` · 2 小时前  
-
-**[Adversarial Hiring](https://marginalrevolution.com/marginalrevolution/2026/12/adversarial-hiring.html?utm_source=rss&utm_medium=rss&utm_campaign=adversarial-hiring)**  
-`Tyler Cowen` · 5 小时前  
-
-**[Tuesday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-598.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-598)**  
 `Tyler Cowen` · 18 小时前  
 
-**[Not the worst news](https://marginalrevolution.com/marginalrevolution/2026/12/not-the-worst-news-2.html?utm_source=rss&utm_medium=rss&utm_campaign=not-the-worst-news-2)**  
+**[Adversarial Hiring](https://marginalrevolution.com/marginalrevolution/2026/12/adversarial-hiring.html?utm_source=rss&utm_medium=rss&utm_campaign=adversarial-hiring)**  
 `Tyler Cowen` · 20 小时前  
 
+**[Tuesday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-598.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-598)**  
+`Tyler Cowen` · 1 天前  
+
+**[Not the worst news](https://marginalrevolution.com/marginalrevolution/2026/12/not-the-worst-news-2.html?utm_source=rss&utm_medium=rss&utm_campaign=not-the-worst-news-2)**  
+`Tyler Cowen` · 1 天前  
+
 **[The management training you never got](https://www.lennysnewsletter.com/p/the-management-training-you-never)**  
-`Lenny Rachitsky` · 20 小时前  
+`Lenny Rachitsky` · 1 天前  
 
 **[GMU assistant professor of economics advertisement](https://marginalrevolution.com/marginalrevolution/2026/12/gmu-assistant-professor-of-economics-advertisement.html?utm_source=rss&utm_medium=rss&utm_campaign=gmu-assistant-professor-of-economics-advertisement)**  
-`Tyler Cowen` · 21 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[The Shape of Cars to Come](https://www.notboring.co/p/the-shape-of-cars-to-come)**  
-`Packy McCormick` · 21 小时前  
+`Packy McCormick` · 1 天前  
 
 **[How Halter moves cattle with sound](https://www.generalist.com/p/how-halter-moves-cattle-with-sound)**  
-`Mario Gabriele` · 22 小时前  
+`Mario Gabriele` · 1 天前  
 
 **[Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd](https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/)**  
 `Ben Thompson` · 1 天前  
-
-**[Building the Apple Store with Steve Jobs \| Ron Johnson](https://fs.blog/knowledge-project-podcast/ron-johnson/)**  
-`Shane Parrish` · 1 天前  
-
-**[Questions that are rarely asked](https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-rarely-asked-23.html?utm_source=rss&utm_medium=rss&utm_campaign=questions-that-are-rarely-asked-23)**  
-`Tyler Cowen` · 1 天前  
-
-**[Classical music listening in 2026](https://marginalrevolution.com/marginalrevolution/2026/12/classical-music-listening-in-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=classical-music-listening-in-2026)**  
-`Tyler Cowen` · 1 天前  
-
-**[The Neapolitan AI Harness : Three Flavors for Optimum Performance](https://tomtunguz.com/the-three-models-every-ai-harness-needs/)**  
-`Tomasz Tunguz` · 1 天前  
-
-**[E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来](https://sv101.fireside.fm/278)**  
-`陈茜` · 1 天前  
 
 <!-- POSTS:END -->
