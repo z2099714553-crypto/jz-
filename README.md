@@ -112,51 +112,51 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-11 09:15 UTC*
+*更新于 2026-12-12 02:32 UTC*
+
+**[I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.](https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed)**  
+`Lenny Rachitsky` · 7 小时前  
+
+**[AI review of local laws (from my email)](https://marginalrevolution.com/marginalrevolution/2026/12/ai-review-of-local-laws-from-my-email.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-review-of-local-laws-from-my-email)**  
+`Tyler Cowen` · 8 小时前  
+
+**[2026.50: Apple, Apps, and AI](https://stratechery.com/2026/apple-apps-and-ai/)**  
+`Ben Thompson` · 8 小时前  
+
+**[Friday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-603.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-603)**  
+`Tyler Cowen` · 9 小时前  
+
+**[Weekly Dose of Optimism #223](https://www.notboring.co/p/weekly-dose-of-optimism-223)**  
+`Packy McCormick` · 13 小时前  
+
+**[What Do We Learn From the Thiel Fellows?](https://marginalrevolution.com/marginalrevolution/2026/12/what-do-we-learn-from-the-thiel-fellows.html?utm_source=rss&utm_medium=rss&utm_campaign=what-do-we-learn-from-the-thiel-fellows)**  
+`Tyler Cowen` · 14 小时前  
+
+**[Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns](https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/)**  
+`Ben Thompson` · 15 小时前  
 
 **[Types of AI-driven disempowerment, good and bad](https://marginalrevolution.com/marginalrevolution/2026/12/types-of-ai-driven-disempowerment-good-and-bad.html?utm_source=rss&utm_medium=rss&utm_campaign=types-of-ai-driven-disempowerment-good-and-bad)**  
-`Tyler Cowen` · 3 小时前  
-
-**[The first big social media ban isn't working](https://www.platformer.news/australia-teen-social-media-ban-report/)**  
-`Casey Newton` · 7 小时前  
-
-**[科技爱好者周刊（第 423 期）：密码学发生了什么事](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html)**  
-`阮一峰` · 9 小时前  
-
-**[The day the music died…Don McLean, RIP](https://marginalrevolution.com/marginalrevolution/2026/12/the-day-the-music-died-don-mclean-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=the-day-the-music-died-don-mclean-rip)**  
-`Tyler Cowen` · 10 小时前  
-
-**[Thursday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-581.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-581)**  
-`Tyler Cowen` · 16 小时前  
-
-**[The Next Generational Companies](https://www.generalist.com/p/generational-25-2026)**  
-`Mario Gabriele` · 18 小时前  
-
-**[Ben & Asher Spector - Inside the AI Lab Teaching Models to Learn Like Humans - [Invest Like the Best, EP.504]](https://colossus.com/episode/the-efficiency-frontier/)**  
-`Patrick O'Shaughnessy` · 20 小时前  
-
-**[Berger on Kidneys](https://marginalrevolution.com/marginalrevolution/2026/12/berger-on-kidneys.html?utm_source=rss&utm_medium=rss&utm_campaign=berger-on-kidneys)**  
 `Tyler Cowen` · 20 小时前  
 
-**[An Interview With Mark Gurman About Covering Apple’s Past and Future](https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/)**  
-`Ben Thompson` · 22 小时前  
+**[The first big social media ban isn't working](https://www.platformer.news/australia-teen-social-media-ban-report/)**  
+`Casey Newton` · 1 天前  
 
-**[Department of Uh Oh](https://marginalrevolution.com/marginalrevolution/2026/12/department-of-uh-oh-5.html?utm_source=rss&utm_medium=rss&utm_campaign=department-of-uh-oh-5)**  
-`Tyler Cowen` · 23 小时前  
-
-**[20VC: Jensen Huang Grilled By Senate: Can He Come Back? \| OpenAI Spends $45BN with Flat Revenue \| Cognition Raises $3BN at $78BN \| Tesla–SpaceX Merger Reportedly Off \| Cyber Chaos Causes Bitcoin Meltdown](https://thetwentyminutevc.libsyn.com/20vc-jensen-huang-grilled-by-senate-can-he-come-back-openai-spends-45bn-with-flat-revenue-cognition-raises-3bn-at-78bn-teslaspacex-merger-reportedly-off-cyber-chaos-causes-bitcoin-meltdown)**  
-`Harry Stebbings` · 1 天前  
-
-**[My excellent Conversation with Kevin Roose](https://marginalrevolution.com/marginalrevolution/2026/12/my-excellent-conversation-with-kevin-roose.html?utm_source=rss&utm_medium=rss&utm_campaign=my-excellent-conversation-with-kevin-roose)**  
-`Tyler Cowen` · 1 天前  
-
-**[Seeing the World Through AI](https://tomtunguz.com/seeing-the-world-through-ai/)**  
+**[An A for Effort](https://tomtunguz.com/state-of-the-art-on-your-laptop/)**  
 `Tomasz Tunguz` · 1 天前  
 
-**[What should I ask Karl Ove Knausgaard?](https://marginalrevolution.com/marginalrevolution/2026/12/what-should-i-ask-karl-ove-knausgaard-2.html?utm_source=rss&utm_medium=rss&utm_campaign=what-should-i-ask-karl-ove-knausgaard-2)**  
+**[科技爱好者周刊（第 423 期）：密码学发生了什么事](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html)**  
+`阮一峰` · 1 天前  
+
+**[The day the music died…Don McLean, RIP](https://marginalrevolution.com/marginalrevolution/2026/12/the-day-the-music-died-don-mclean-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=the-day-the-music-died-don-mclean-rip)**  
 `Tyler Cowen` · 1 天前  
 
-**[Wednesday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-583.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-583)**  
+**[Thursday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-581.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-581)**  
 `Tyler Cowen` · 1 天前  
+
+**[The Next Generational Companies](https://www.generalist.com/p/generational-25-2026)**  
+`Mario Gabriele` · 1 天前  
+
+**[Ben & Asher Spector - Inside the AI Lab Teaching Models to Learn Like Humans - [Invest Like the Best, EP.504]](https://colossus.com/episode/the-efficiency-frontier/)**  
+`Patrick O'Shaughnessy` · 1 天前  
 
 <!-- POSTS:END -->
