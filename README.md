@@ -112,51 +112,51 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-12 02:32 UTC*
+*更新于 2026-12-12 18:15 UTC*
+
+**[Nvidia’s Unwind](https://www.netinterest.co/p/nvidias-unwind)**  
+`Marc Rubinstein` · 刚刚  
+
+**[🧠 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more](https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater)**  
+`Lenny Rachitsky` · 1 小时前  
+
+**[Saturday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-590.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-590)**  
+`Tyler Cowen` · 2 小时前  
+
+**[The internal OpenAI model has studied economics](https://marginalrevolution.com/marginalrevolution/2026/12/the-internal-openai-model-has-studied-economics.html?utm_source=rss&utm_medium=rss&utm_campaign=the-internal-openai-model-has-studied-economics)**  
+`Tyler Cowen` · 10 小时前  
+
+**[20VC: $100M ARR in Under 12 Months: Inside Factory's Enterprise Sales Playbook \| How to Close Bigger Deals & Hire Elite Sales Reps \| The Questions Sales Reps Are Too Scared to Ask But Crucial with Marcello Gallo, CRO @ Factory](https://thetwentyminutevc.libsyn.com/20vc-100m-arr-in-under-12-months-inside-factorys-enterprise-sales-playbook-how-to-close-bigger-deals-hire-elite-sales-reps-the-questions-sales-reps-are-too-scared-to-ask-but-crucial-with-marcello-gallo-cro-factory)**  
+`Harry Stebbings` · 11 小时前  
+
+**[Are multi-agent systems excessively bureaucratic?](https://marginalrevolution.com/marginalrevolution/2026/12/are-multi-agent-systems-excessively-bureaucratic.html?utm_source=rss&utm_medium=rss&utm_campaign=are-multi-agent-systems-excessively-bureaucratic)**  
+`Tyler Cowen` · 12 小时前  
 
 **[I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.](https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed)**  
-`Lenny Rachitsky` · 7 小时前  
+`Lenny Rachitsky` · 22 小时前  
 
 **[AI review of local laws (from my email)](https://marginalrevolution.com/marginalrevolution/2026/12/ai-review-of-local-laws-from-my-email.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-review-of-local-laws-from-my-email)**  
-`Tyler Cowen` · 8 小时前  
+`Tyler Cowen` · 23 小时前  
 
 **[2026.50: Apple, Apps, and AI](https://stratechery.com/2026/apple-apps-and-ai/)**  
-`Ben Thompson` · 8 小时前  
+`Ben Thompson` · 1 天前  
 
 **[Friday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-603.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-603)**  
-`Tyler Cowen` · 9 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[Weekly Dose of Optimism #223](https://www.notboring.co/p/weekly-dose-of-optimism-223)**  
-`Packy McCormick` · 13 小时前  
+`Packy McCormick` · 1 天前  
 
 **[What Do We Learn From the Thiel Fellows?](https://marginalrevolution.com/marginalrevolution/2026/12/what-do-we-learn-from-the-thiel-fellows.html?utm_source=rss&utm_medium=rss&utm_campaign=what-do-we-learn-from-the-thiel-fellows)**  
-`Tyler Cowen` · 14 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns](https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/)**  
-`Ben Thompson` · 15 小时前  
+`Ben Thompson` · 1 天前  
 
 **[Types of AI-driven disempowerment, good and bad](https://marginalrevolution.com/marginalrevolution/2026/12/types-of-ai-driven-disempowerment-good-and-bad.html?utm_source=rss&utm_medium=rss&utm_campaign=types-of-ai-driven-disempowerment-good-and-bad)**  
-`Tyler Cowen` · 20 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[The first big social media ban isn't working](https://www.platformer.news/australia-teen-social-media-ban-report/)**  
 `Casey Newton` · 1 天前  
-
-**[An A for Effort](https://tomtunguz.com/state-of-the-art-on-your-laptop/)**  
-`Tomasz Tunguz` · 1 天前  
-
-**[科技爱好者周刊（第 423 期）：密码学发生了什么事](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html)**  
-`阮一峰` · 1 天前  
-
-**[The day the music died…Don McLean, RIP](https://marginalrevolution.com/marginalrevolution/2026/12/the-day-the-music-died-don-mclean-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=the-day-the-music-died-don-mclean-rip)**  
-`Tyler Cowen` · 1 天前  
-
-**[Thursday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-581.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-581)**  
-`Tyler Cowen` · 1 天前  
-
-**[The Next Generational Companies](https://www.generalist.com/p/generational-25-2026)**  
-`Mario Gabriele` · 1 天前  
-
-**[Ben & Asher Spector - Inside the AI Lab Teaching Models to Learn Like Humans - [Invest Like the Best, EP.504]](https://colossus.com/episode/the-efficiency-frontier/)**  
-`Patrick O'Shaughnessy` · 1 天前  
 
 <!-- POSTS:END -->

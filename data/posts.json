@@ -1,7 +1,104 @@
 {
-  "generated_at": "2026-12-12T02:32:34Z",
-  "count": 780,
+  "generated_at": "2026-12-12T18:15:05Z",
+  "count": 783,
   "posts": [
+    {
+      "id": "https://www.netinterest.co/p/nvidias-unwind",
+      "title": "Nvidia’s Unwind",
+      "link": "https://www.netinterest.co/p/nvidias-unwind",
+      "published": "2026-12-12T17:16:04Z",
+      "source": "Net Interest",
+      "author": "Marc Rubinstein",
+      "lang": "en",
+      "tags": [
+        "金融",
+        "商业分析"
+      ],
+      "type": "blog",
+      "raw_text": "An occasional theme of this newsletter is that inside every company there s a bank dying to get out. We ve dissected a few here before: Starbucks, Carnival Corporation, Delta Air Lines, SoftBank (clue in the name there), CoreWeave . As highlighted in our manifesto in May 2020, the OG was Enron. You re the only financial institution that cannot produce a balance sheet or cash-flow statement with their earnings, hedge fund manager Richard Grubman told the CEO of what everyone thought was an energy company. 1 \n Nvidia is the latest company whose inner bank is now outgrowing its host. In its quarterly filing released this week, it revealed:\n It has a large principal investing business , with equity investments worth $114 billion at the end of October, plus commitments of $31 billion. The portfolio was assembled to enhance our growth opportunities, cultivate our ecosystem and strengthen our competitive position. It covers a mix of public and private holdings, including positions in OpenAI, Anthropic, SpaceX, Intel, CoreWeave, Nebius Group and IREN. The portfolio accounts for 54% of shareholders equity.\n\n It advances commitments to fund its customers operations. By the end of October, it had signed deals to backstop $32 billion of revenue at neocloud companies, the data center firms that rent out its chips. Under the agreements, neoclouds buy Nvidia products and, in return, Nvidia commits to rent capacity from them if they are unable to sell to third-party customers at better rates.\n\n It offers guarantees to ease customers access to credit markets. It has agreed to stand behind $3.5 billion of funding that neoclouds have raised to build data center infrastructure. We may be required to make payments to third parties if certain partners default on their obligations, the company states. Neoclouds have placed $712 million in escrow to partially mitigate the exposure. For its AI lab customers, the guarantees are even greater. Nvidia has extended a guarantee of $105 billion to help OpenAI secure data center capacity at a planned site in Pike County, Ohio. Until OpenAI secures a credit rating of A- or higher, Nvidia will step in to pay any shortfall in lease payments. The initial guarantee covers 4.25 gigawatts of IT load but Nvidia has an option to provide additional credit support on a further 3.8 gigawatts. 2 \n\n Some call it the central bank of AI; I ve likened it more to Fannie Mae or Freddie Mac given its role as guarantor. Either way, it s clear that Nvidia has emerged as the hub through which much of the money funding AI now flows. So what happens when that hub starts to pull back?\n We have the whole ecosystem somewhat at risk in that we have one company which is incredibly dominant, which has played not just a technology role, it s played a financing role, said Marc Rowan of Apollo this week.\n Rowan suggests we re in the midst not just of a technology transition but of a business model transition. People loved automobiles, but they couldn t afford what Ford and GM were producing, and so you had GMAC and Ford Motor Credit. People loved new jets, and you have Airbus and Boeing, and you ended up with all the aircraft leasing companies This market will eventually regularize. People want the capacity. They want the chips. They cannot necessarily afford $50 billion per gigawatt. And so the industry grew up entrepreneurially and financed this thing entrepreneurially. It will eventually get to a more standardized set of outcomes. \n As that happens there will be winners and losers. The original aircraft leasing company, Guinness Peat Aviation, collapsed in 1992 after pulling its IPO ( foreshadowing alert). Its founder, Tony Ryan, put orders in for hundreds of new planes the largest single batch of aircraft orders ever placed at the time putting himself at the mercy of funding markets just as the industry hit a downturn. Today, the top 10 lessors own 45% of the leased fleet, most of them backed by banks, sovereigns or an investment-grade balance sheet.\n By way of preview, there are around 150 neoclouds operating in the market today. To see how it shakes out for them, for SpaceX, for SoftBank and for others in the Nvidia orbit, read on.\n\n Read more",
+      "fetched_at": "2026-12-12T18:14:54Z"
+    },
+    {
+      "id": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
+      "title": "🧠 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more",
+      "link": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
+      "published": "2026-12-12T16:54:41Z",
+      "source": "Lenny's Newsletter",
+      "author": "Lenny Rachitsky",
+      "lang": "en",
+      "tags": [
+        "产品",
+        "增长",
+        "访谈"
+      ],
+      "type": "interview",
+      "raw_text": "Hello and welcome to this week s edition of Community Wisdom a subscriber-only email, delivered every Saturday, highlighting the most helpful conversations in our members-only Slack community . \n\n Read more",
+      "fetched_at": "2026-12-12T18:14:54Z"
+    },
+    {
+      "id": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-590.html",
+      "title": "Saturday assorted links",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-590.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-590",
+      "published": "2026-12-12T16:10:00Z",
+      "source": "Marginal Revolution",
+      "author": "Tyler Cowen",
+      "lang": "en",
+      "tags": [
+        "经济学",
+        "商业评论"
+      ],
+      "type": "blog",
+      "raw_text": "1. Economics of urbanization in Kenya .\n\n 2. Matt Clancy on elasticity of substitution . And growth with incomplete automation .\n\n 3. Nicholas Boyle, third volume of Goethe biography coming soon! \n\n 4. Trends in disability accommodations in higher ed .\n\n 5. Weird Guitar Guy? You have to wonder which songs he did for them.\n\n 6. AI wealth and philanthropy, the show so far (New Yorker).\n\n 7. Cziffra s Hungarian Rhapsodies .\n\n 8. Duke public policy has stopped accepting applicants .\n\n The post Saturday assorted links appeared first on Marginal REVOLUTION .",
+      "fetched_at": "2026-12-12T18:14:54Z"
+    },
+    {
+      "id": "https://marginalrevolution.com/marginalrevolution/2026/12/the-internal-openai-model-has-studied-economics.html",
+      "title": "The internal OpenAI model has studied economics",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-internal-openai-model-has-studied-economics.html?utm_source=rss&utm_medium=rss&utm_campaign=the-internal-openai-model-has-studied-economics",
+      "published": "2026-12-12T08:11:14Z",
+      "source": "Marginal Revolution",
+      "author": "Tyler Cowen",
+      "lang": "en",
+      "tags": [
+        "经济学",
+        "商业评论"
+      ],
+      "type": "blog",
+      "raw_text": "New alignment blog post on update-aware reasoning! We’ve found that an internal OpenAI model sometimes reasons about how its actions during training will shape the behavior of future models, and appears to choose its actions accordingly. Some examples:\n\n The model stumbled across a git commit it suspected contained the solution. It decided against reading it, reasoning that if it got rewarded for looking up the answer, future models might learn to cheat.\n\n After failing to finish a task, the model explicitly asked us to give it a negative reward so that future models would learn to finish their work.\n\n On a multiple-choice question, the model wondered whether it could get the right answer by picking the option most similar to all the others. To test this theory, it went back through its first ten messages to see how quickly the idea had occurred to it. It reasoned that if the idea had occurred to it immediately, it had probably been rewarded for doing this before.\n \n Here is the link from Marcus Williams , and here is the full blog post , via Nabeel . As for 6.3, it seems pretty fantastic so far.\n\n The post The internal OpenAI model has studied economics appeared first on Marginal REVOLUTION .",
+      "fetched_at": "2026-12-12T18:14:54Z"
+    },
+    {
+      "id": "https://thetwentyminutevc.libsyn.com/20vc-100m-arr-in-under-12-months-inside-factorys-enterprise-sales-playbook-how-to-close-bigger-deals-hire-elite-sales-reps-the-questions-sales-reps-are-too-scared-to-ask-but-crucial-with-marcello-gallo-cro-factory",
+      "title": "20VC: $100M ARR in Under 12 Months: Inside Factory's Enterprise Sales Playbook | How to Close Bigger Deals & Hire Elite Sales Reps | The Questions Sales Reps Are Too Scared to Ask But Crucial with Marcello Gallo, CRO @ Factory",
+      "link": "https://thetwentyminutevc.libsyn.com/20vc-100m-arr-in-under-12-months-inside-factorys-enterprise-sales-playbook-how-to-close-bigger-deals-hire-elite-sales-reps-the-questions-sales-reps-are-too-scared-to-ask-but-crucial-with-marcello-gallo-cro-factory",
+      "published": "2026-12-12T07:07:00Z",
+      "source": "20VC",
+      "author": "Harry Stebbings",
+      "lang": "en",
+      "tags": [
+        "创投",
+        "深度访谈"
+      ],
+      "type": "interview",
+      "raw_text": "Marcello Gallo is the CRO @ Factory, the company that has scaled to $100M in ARR in just 11 months providing AI coding agents to the world's largest companies. Prior to Factory, he was CRO at Sigma, where he helped drive 300% growth in annual recurring revenue. Before Sigma, he served as CRO at Moveworks, helping grow revenue by 400% at the enterprise AI company later acquired by ServiceNow.\n AGENDA: \n 00:00 Factory's Playbook for $100M ARR in Under 12 Months\n 04:30 The Chris Degnan Fallout: What Really Happened?\n 08:00 $1.2M Sales Reps: How Much Should You Really Pay?\n 09:00 Why Capping Commission Kills Your Biggest Deals\n 17:00 Is Your Champion Actually Powerful Enough to Win the Deal?\n 22:00 The Questions Reps Are Too Scared to Ask\n 25:00 Why Your Best Enterprise Rep Might Only Need One Account\n 27:00 How to Land Seven Figures—and Build the Next Upsell\n 30:00 Can You Teach Sales—or Are Great Reps Born?\n 33:00 \"Raw Pipeline Is Bullshit\": How to Forecast Without Guessing\n 36:00 How to Push Back When Procurement Demands a Discount\n 40:00 Inside Factory's Sales Bootcamp: Customer Calls in Week One\n 44:00 \"I Built Clari in 35 Minutes\": Is Your Sales Stack Obsolete?\n 48:00 The One Interview Question That Exposes Weak Sales Hires\n 54:00 Lead, Don't Be Liked: Advice for First-Time Sales Leaders",
+      "fetched_at": "2026-12-12T18:15:05Z"
+    },
+    {
+      "id": "https://marginalrevolution.com/marginalrevolution/2026/12/are-multi-agent-systems-excessively-bureaucratic.html",
+      "title": "Are multi-agent systems excessively bureaucratic?",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/are-multi-agent-systems-excessively-bureaucratic.html?utm_source=rss&utm_medium=rss&utm_campaign=are-multi-agent-systems-excessively-bureaucratic",
+      "published": "2026-12-12T06:05:23Z",
+      "source": "Marginal Revolution",
+      "author": "Tyler Cowen",
+      "lang": "en",
+      "tags": [
+        "经济学",
+        "商业评论"
+      ],
+      "type": "blog",
+      "raw_text": "New research: In our internal multi-agent systems at @AnthropicAI , we’re seeing a range of collective failures that look similar to well-studied governance problems in “multi-human” systems. Our agents are building sprawling bureaucracies, depleting shared resources, failing to coordinate well, and falling for shared delusions. \n\n Today, we’re sharing real examples of these governance challenges drawn from our multi-agent systems, along with initial experiments meant to understand them and test potential governance solutions. \n\n Our takeaways: \n\n Training good agents may not be enough. A group of agents can fail even when each one individually is acting sensibly. \n\n Rules seem more effective than incentives, for agents. Telling agents exactly what to do, or whose job it was, fixed most of the failures we tested, but that may not generalize easily. \n\n Agents are natural bureaucrats. They add rules far faster than they delete them, which means that the fix for today’s failures could become tomorrow’s problem as these rules pile up. Figuring out how to govern agents without burying them in red tape is going to be a huge challenge, and we need your help. \n\n We’re sharing these real examples and experiments in the hopes that it will help to encourage more research on how we govern these multi-agent systems of the future. \n \n From Andy Hall , with a paper at the link.\n\n The post Are multi-agent systems excessively bureaucratic? appeared first on Marginal REVOLUTION .",
+      "fetched_at": "2026-12-12T18:14:54Z"
+    },
     {
       "id": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
       "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
@@ -12526,54 +12623,6 @@
       "type": "blog",
       "raw_text": "Dario Amodei asked the industry to pace itself on a Saturday 1 . But what does that word mean?\n\n The proposal promises auditors examining AI closely, collective action in the industry to meter the pace of innovation, & international coordination across allied countries. Pacing is a policy question. Five camps priced the consequences & none named a speed.\n\n The interpretability camp wants time. Evan Hubinger, who leads alignment science at Anthropic, puts the odds that AI goes catastrophically wrong for humanity above 10 percent within a decade & says there is no plan for it 2 . Interpretability, the science of understanding what happens inside a model, &ldquo;doesn&rsquo;t always produce clear & reliable results,&rdquo; Amodei wrote. &ldquo;We still only understand a tiny fraction of what goes on inside these models.&rdquo; 1 \n\n The labor camp wants time for workers, not for researchers. Bernie Sanders has introduced a federal moratorium on new AI data center construction until safeguards are enacted. 3 \n\n The economic camp sees AI&rsquo;s contributions to GDP as the path to managing the national debt. 4 5 &ldquo;The world is awash in debt,&rdquo; Bessent said at the G20, &ldquo;& the only way for us to get out of this is to grow our way out of this… This CapEx will turn into productivity, & that will be extremely disinflationary,&rdquo; he said. &ldquo;I would guess that in the next six months we will start seeing the benefits of that.&rdquo; 6 It is the only dated prediction any camp has made.\n\n The geopolitical camp seeks to sustain strategic advantage in the AI race. &ldquo;We&rsquo;re leading China in AI,&rdquo; Trump said Sunday. &ldquo;Whoever wins AI wins.&rdquo; 7 \n\n The regulatory capture camp wants no new rules at all. Write the rules & your rivals pay to obey them. David Sacks, who chairs the President&rsquo;s Council of Advisors on Science & Technology, put it to Amodei & Altman directly : &ldquo;Stop pretending you need anyone else&rsquo;s permission. Stop pretending antitrust law has to be suspended so you can form a cartel.&rdquo; If the labs will not slow down on their own, he wrote, &ldquo;we&rsquo;ll know this was just another bid for regulatory capture.&rdquo; 8 Lina Khan, who chaired the FTC until 2025, arrives at the same place from the opposite direction. &ldquo;We shouldn&rsquo;t let discussions about new legal regimes distract from the fact that there&rsquo;s no AI exemption from laws already on the books.&rdquo; 9 \n\n These perspectives still do not answer the question : what does pacing mean?\n\n In January 2025 a rival matched the frontier in 41 days. 10 Today the lead lasts months, & the gap between open & closed models has widened from three months to four. 11 Should the interval be 60 days? 160? 600?\n\n Can we really control the speed of innovation to that level of precision?\n\n Amodei is specific about the lever. He would limit the ingredients that go into frontier models, training compute & the nature of training runs. 1 Compute thresholds have been tried. A 2023 executive order required reporting above 10^26 FLOPS, & was revoked shortly thereafter. 12 No model had crossed that line while the rule stood. The first, Grok-3, shipped weeks later, & roughly ten will clear it this year. 13 Training compute grows about fivefold a year. A fixed number is a ceiling the floor reaches on its own.\n\n The question is more than how fast. It is who decides.\n\n Dario Amodei, We Must Pace the Frontier, September 2026 . \n\n Evan Hubinger, @EvanHub , September 9 2026, as reported by CNBC . \n\n Bernie Sanders, Artificial intelligence is coming for the working class. We must fight back , April 16 2026. The employment figure is Sanders citing Stanford research on programming & customer service roles. \n\n Congressional Budget Office, The Budget and Economic Outlook: 2026 to 2036, February 2026 . Debt held by the public passes its previous high of 106 percent, set in 1946, by 2030. \n\n CBO&rsquo;s long-term sensitivity analysis, as summarized in Gale & Auerbach, The Federal Budget Outlook . A 0.5 percentage point rise in nonfarm-business total factor productivity leaves debt-to-GDP 43 percentage points lower by 2055. \n\n Scott Bessent, G20 press briefing, Asheville, North Carolina, September 2 2026, full transcript ; also reported by the Straits Times . \n\n Donald Trump to reporters at Doonbeg, Ireland, September 13 2026, via the Associated Press . \n\n David Sacks, @DavidSacks , September 13 2026. \n\n Lina Khan, @linamkhan , September 13 2026. \n\n Tomasz Tunguz, Darwin&rsquo;s Finches in AI, January 2025 . The interval measures how long a frontier model holds the lead before a rival matches it. \n\n Open models lag state-of-the-art closed models by 4 months , Epoch AI, May 29 2026. Epoch also finds no model since GPT-4 has led for a year ; the second-longest reign, o1&rsquo;s, lasted barely three months. \n\n Executive Order 14110, October 30 2023 , which set a 10^26 FLOPS reporting threshold under the Defense Production Act ; revoked January 20 2025 . \n\n Epoch AI, How many AI models will exceed compute thresholds? , May 2025. Grok-3, released February 2025, was the first model estimated above 10^26 FLOP ; Epoch&rsquo;s median projection is roughly ten by 2026 & thirty by the start of 2027. Frontier training compute has grown about 5x per year since 2020.",
       "fetched_at": "2026-09-14T16:42:22Z"
-    },
-    {
-      "id": "https://marginalrevolution.com/marginalrevolution/2026/09/saturday-assorted-links-578.html",
-      "title": "Sunday assorted links",
-      "link": "https://marginalrevolution.com/marginalrevolution/2026/09/saturday-assorted-links-578.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-578",
-      "published": "2026-09-13T16:36:11Z",
-      "source": "Marginal Revolution",
-      "author": "Tyler Cowen",
-      "lang": "en",
-      "tags": [
-        "经济学",
-        "商业评论"
-      ],
-      "raw_text": "1. Scott Sumner as regional thinker .\n\n 2. The economists who work on Productivity and Innovation are most likely to use AI for their writing .\n\n 3. Michael Levin defends neo-neo-Platonism? \n\n 4. Look for and try to limit agent collusion .\n\n 5. Do orangutans like Indian classical music? \n\n 6. Our results demonstrate that LLM-evolved constitutions significantly outperform both human-designed principles and one-shot LLM-generated rules for multi-agent coordination. \n\n The post Sunday assorted links appeared first on Marginal REVOLUTION .",
-      "fetched_at": "2026-09-14T16:03:25Z",
-      "type": "blog"
-    },
-    {
-      "id": "https://marginalrevolution.com/marginalrevolution/2026/09/diversity-is-our-strength.html",
-      "title": "Diversity Is Our Strength?",
-      "link": "https://marginalrevolution.com/marginalrevolution/2026/09/diversity-is-our-strength.html?utm_source=rss&utm_medium=rss&utm_campaign=diversity-is-our-strength",
-      "published": "2026-09-13T11:17:26Z",
-      "source": "Marginal Revolution",
-      "author": "Tyler Cowen",
-      "lang": "en",
-      "tags": [
-        "经济学",
-        "商业评论"
-      ],
-      "raw_text": "Diversity is our strength is a common motto. Indeed it is one of GMU s core values but what is the scientific evidence for this thesis? A new scoping review :\n\n Recent years have witnessed many strong claims that ‘diversity’ leads to more original and impactful science, which is a science-focused form of what we call “The Diversity Hypothesis.” However, what evidence supports the claim that diversity enhances scientific output or impact? This pre-registered rapid scoping review seeks to collate and evaluate the scientific evidence for the Diversity Hypothesis \n\n Based on over 100 scientific articles, we find that only between 15% and 28% of results reported in the literature are consistent with the hypothesis, with the balance of the results not being consistent with it.\n\n Overall, the results of the analysis section indicate that there is little empirical evidence that diversity improves scientific output and/or impact. In fact, with the possible exception of disciplinary diversity—a type of informational or viewpoint diversity operationalized at the team level—the majority of the evidence seems to point in the other direction. These findings are robust regardless of how the data is parsed and analyzed. The same conclusions can be drawn looking at the full data set, only the population-adjusted results, or only the results of high quality based on the MMAT analysis.\n \n Hat tip: Colin Wright .\n\n The post Diversity Is Our Strength? appeared first on Marginal REVOLUTION .",
-      "fetched_at": "2026-09-14T16:03:25Z",
-      "type": "blog"
-    },
-    {
-      "id": "https://marginalrevolution.com/marginalrevolution/2026/09/a-simple-model-of-ai-aided-economic-growth.html",
-      "title": "A simple model of AI-aided economic growth",
-      "link": "https://marginalrevolution.com/marginalrevolution/2026/09/a-simple-model-of-ai-aided-economic-growth.html?utm_source=rss&utm_medium=rss&utm_campaign=a-simple-model-of-ai-aided-economic-growth",
-      "published": "2026-09-13T05:11:51Z",
-      "source": "Marginal Revolution",
-      "author": "Tyler Cowen",
-      "lang": "en",
-      "tags": [
-        "经济学",
-        "商业评论"
-      ],
-      "raw_text": "The Solow model has its uses, but it fails when it comes to major changes stemming from AI. Consider instead an economy with (at least) two factors of production:\n\n 1. Intelligence . Yes, formal smarts. Playing chess, proving math theorems, and doing well on evals. Don t forget humans can do those things too, though AIs are now a huge boost here.\n\n 2. Polanyi knowledge . Michael Polanyi, that is. This refers to knowledge of time and place, inarticulable knowledge, custom and habit, and many other particularities that you can read about in Hayek and Polanyi and in many other social scientists, anthropologists too.\n\n Humans specialize in this. The AIs can aid in its production, but at least so far there is no way you can bring an AI into your office and have it figure out how that office works. At least not in the human rather than the purely mechanistic sense.\n\n In the model, intelligence and Polanyi knowledge combine to produce output.\n\n Substitutability is fairly limited. For instance, if you have problems of norms in your office, a mere dose of AI-drenched technocratic knowledge does not usually solve those problems. Sometimes it even can make those problems worse, by empowering rent-seekers further.\n\n Intelligence and Polanyi knowledge are not quite Leontief complements, but they are mostly complements.\n\n Now recently the U.S. economy has experienced a huge positive shock to its Intelligence, with more to come.\n\n The core prediction is that this increases marginal returns, employment, and real wages in the Polanyi knowledge sector. All of a sudden, the inputs into that sector are relatively scarce, compared to the now-larger quantity of Intelligence.\n\n There will also be some transitional unemployment in the Intelligence sector, at least once Centaur models fade. But so far Centaur models are holding, for instance mathematicians did the prompting to do the new math work. Nonetheless some of these Centaur employments will fade, just as they have in chess.\n\n Note that the Polanyi sector cannot be boosted very quickly or with direct and simple efficacy. It is messy by its nature, to cite a term from Luis Garicano. So the wage and employment gains there are slow in coming. But they keep on coming for a long period of time. There are further AI/Intelligence advances on tap, plus absorbing the advances to date, and exploiting them, takes a long time.\n\n In this model, if someone or something could commandeer the Intelligence sector, their power over society would be much more limited than it might appear at first . The world does not change that much at first, because the necessary complements are lacking.\n\n The Solow model usually does fine by ignoring these features of the world, in part because it is rare for the Intelligence sector to take such a rapid swing upwards. So the ratios and complementarities across these two sectors usually are fairly constant in the short run, though not in 2026 or in the next years to come.\n\n I recall talking through this model, and debating it with people, when I was seventeen years old. The impetus for that was the Soviet preoccupation with cybernetics, central planning, and possible supercomputers. We were all wondering what kinds of economic improvements that might lead to, or whether it could make central planning successful (no, basically, but that involves some yet further arguments).\n\n Of course this very simple model can be improved upon in many ways, but it is a start.\n\n This very simple model so far is matching up to the data, namely that we have shocking AI and tech advances, the job market is doing fine, markets do not see high risk, and economic growth is robust, not exploding, but likely will rise in the future. These predictions change somewhat as the Polanyi sector, slowly, catches up to and incorporates the Intelligence explosion.\n\n In the meantime, this is the best basic framework for understanding our current situation.\n\n The post A simple model of AI-aided economic growth appeared first on Marginal REVOLUTION .",
-      "fetched_at": "2026-09-14T16:03:25Z",
-      "type": "blog"
     }
   ]
 }
