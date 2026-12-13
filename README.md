@@ -112,31 +112,37 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-12 18:15 UTC*
+*更新于 2026-12-13 07:35 UTC*
+
+**[What I’ve been reading](https://marginalrevolution.com/marginalrevolution/2026/12/what-ive-been-reading-300.html?utm_source=rss&utm_medium=rss&utm_campaign=what-ive-been-reading-300)**  
+`Tyler Cowen` · 1 小时前  
+
+**[Glumlot is really pretty good](https://marginalrevolution.com/marginalrevolution/2026/12/glumlot-is-really-pretty-good.html?utm_source=rss&utm_medium=rss&utm_campaign=glumlot-is-really-pretty-good)**  
+`Tyler Cowen` · 8 小时前  
 
 **[Nvidia’s Unwind](https://www.netinterest.co/p/nvidias-unwind)**  
-`Marc Rubinstein` · 刚刚  
+`Marc Rubinstein` · 14 小时前  
 
 **[🧠 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more](https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater)**  
-`Lenny Rachitsky` · 1 小时前  
+`Lenny Rachitsky` · 14 小时前  
 
 **[Saturday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-590.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-590)**  
-`Tyler Cowen` · 2 小时前  
+`Tyler Cowen` · 15 小时前  
 
 **[The internal OpenAI model has studied economics](https://marginalrevolution.com/marginalrevolution/2026/12/the-internal-openai-model-has-studied-economics.html?utm_source=rss&utm_medium=rss&utm_campaign=the-internal-openai-model-has-studied-economics)**  
-`Tyler Cowen` · 10 小时前  
+`Tyler Cowen` · 23 小时前  
 
 **[20VC: $100M ARR in Under 12 Months: Inside Factory's Enterprise Sales Playbook \| How to Close Bigger Deals & Hire Elite Sales Reps \| The Questions Sales Reps Are Too Scared to Ask But Crucial with Marcello Gallo, CRO @ Factory](https://thetwentyminutevc.libsyn.com/20vc-100m-arr-in-under-12-months-inside-factorys-enterprise-sales-playbook-how-to-close-bigger-deals-hire-elite-sales-reps-the-questions-sales-reps-are-too-scared-to-ask-but-crucial-with-marcello-gallo-cro-factory)**  
-`Harry Stebbings` · 11 小时前  
+`Harry Stebbings` · 1 天前  
 
 **[Are multi-agent systems excessively bureaucratic?](https://marginalrevolution.com/marginalrevolution/2026/12/are-multi-agent-systems-excessively-bureaucratic.html?utm_source=rss&utm_medium=rss&utm_campaign=are-multi-agent-systems-excessively-bureaucratic)**  
-`Tyler Cowen` · 12 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.](https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed)**  
-`Lenny Rachitsky` · 22 小时前  
+`Lenny Rachitsky` · 1 天前  
 
 **[AI review of local laws (from my email)](https://marginalrevolution.com/marginalrevolution/2026/12/ai-review-of-local-laws-from-my-email.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-review-of-local-laws-from-my-email)**  
-`Tyler Cowen` · 23 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[2026.50: Apple, Apps, and AI](https://stratechery.com/2026/apple-apps-and-ai/)**  
 `Ben Thompson` · 1 天前  
@@ -152,11 +158,5 @@ open docs/index.html
 
 **[Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns](https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/)**  
 `Ben Thompson` · 1 天前  
-
-**[Types of AI-driven disempowerment, good and bad](https://marginalrevolution.com/marginalrevolution/2026/12/types-of-ai-driven-disempowerment-good-and-bad.html?utm_source=rss&utm_medium=rss&utm_campaign=types-of-ai-driven-disempowerment-good-and-bad)**  
-`Tyler Cowen` · 1 天前  
-
-**[The first big social media ban isn't working](https://www.platformer.news/australia-teen-social-media-ban-report/)**  
-`Casey Newton` · 1 天前  
 
 <!-- POSTS:END -->
