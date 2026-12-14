@@ -112,51 +112,51 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-14 00:55 UTC*
+*更新于 2026-12-14 19:17 UTC*
+
+**[Monday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-590.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-590)**  
+`Tyler Cowen` · 2 小时前  
+
+**[🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide](https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how)**  
+`Lenny Rachitsky` · 3 小时前  
+
+**[AI Computers](https://stratechery.com/2026/ai-computers/)**  
+`Ben Thompson` · 7 小时前  
+
+**[How AI can revolutionize historical research](https://marginalrevolution.com/marginalrevolution/2026/12/how-ai-can-revolutionize-historical-researc.html?utm_source=rss&utm_medium=rss&utm_campaign=how-ai-can-revolutionize-historical-researc)**  
+`Tyler Cowen` · 10 小时前  
+
+**[20VC: Inside Creandum: The Inner Workings of Europe's Leading Fund \| Why Tripling Revenue Is No Longer Enough \| Why Tranched Rounds are a Ponzi Scheme \| Are Moats Dead in AI & Is Kingmaking Real with Peter Specht](https://thetwentyminutevc.libsyn.com/20vc-inside-creandum-the-inner-workings-of-europes-leading-fund-why-tripling-revenue-is-no-longer-enough-why-tranched-rounds-are-a-ponzi-scheme-are-moats-dead-in-ai-is-kingmaking-real-with-peter-specht)**  
+`Harry Stebbings` · 12 小时前  
+
+**[There is a teen mental health recovery in the UK as well](https://marginalrevolution.com/marginalrevolution/2026/12/there-is-a-teen-mental-health-recovery-in-the-uk-as-well.html?utm_source=rss&utm_medium=rss&utm_campaign=there-is-a-teen-mental-health-recovery-in-the-uk-as-well)**  
+`Tyler Cowen` · 13 小时前  
+
+**[Why Is It So Hard to Build a Company in the Era of AI?](https://tomtunguz.com/why-is-it-so-hard-to-build-a-company-in-the-era-of-ai/)**  
+`Tomasz Tunguz` · 19 小时前  
 
 **[Dealing with robots and existential risk (from the comments)](https://marginalrevolution.com/marginalrevolution/2026/12/dealing-with-robots-and-existential-risk-from-the-comments.html?utm_source=rss&utm_medium=rss&utm_campaign=dealing-with-robots-and-existential-risk-from-the-comments)**  
-`Tyler Cowen` · 5 小时前  
+`Tyler Cowen` · 23 小时前  
 
 **[Sunday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-594.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-594)**  
-`Tyler Cowen` · 7 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[Ridicule is a Feature](https://www.notboring.co/p/ridicule-is-a-feature)**  
-`Packy McCormick` · 10 小时前  
+`Packy McCormick` · 1 天前  
 
 **[A grounding conversation on what AI is not changing \| Jeff Patton](https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what)**  
-`Lenny Rachitsky` · 11 小时前  
+`Lenny Rachitsky` · 1 天前  
 
 **[Questions that are increasingly asked](https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-increasingly-asked.html?utm_source=rss&utm_medium=rss&utm_campaign=questions-that-are-increasingly-asked)**  
-`Tyler Cowen` · 11 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[What I’ve been reading](https://marginalrevolution.com/marginalrevolution/2026/12/what-ive-been-reading-300.html?utm_source=rss&utm_medium=rss&utm_campaign=what-ive-been-reading-300)**  
-`Tyler Cowen` · 18 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[Glumlot is really pretty good](https://marginalrevolution.com/marginalrevolution/2026/12/glumlot-is-really-pretty-good.html?utm_source=rss&utm_medium=rss&utm_campaign=glumlot-is-really-pretty-good)**  
 `Tyler Cowen` · 1 天前  
 
 **[Nvidia’s Unwind](https://www.netinterest.co/p/nvidias-unwind)**  
-`Marc Rubinstein` · 1 天前  
-
-**[🧠 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more](https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater)**  
-`Lenny Rachitsky` · 1 天前  
-
-**[Saturday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-590.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-590)**  
-`Tyler Cowen` · 1 天前  
-
-**[The internal OpenAI model has studied economics](https://marginalrevolution.com/marginalrevolution/2026/12/the-internal-openai-model-has-studied-economics.html?utm_source=rss&utm_medium=rss&utm_campaign=the-internal-openai-model-has-studied-economics)**  
-`Tyler Cowen` · 1 天前  
-
-**[20VC: $100M ARR in Under 12 Months: Inside Factory's Enterprise Sales Playbook \| How to Close Bigger Deals & Hire Elite Sales Reps \| The Questions Sales Reps Are Too Scared to Ask But Crucial with Marcello Gallo, CRO @ Factory](https://thetwentyminutevc.libsyn.com/20vc-100m-arr-in-under-12-months-inside-factorys-enterprise-sales-playbook-how-to-close-bigger-deals-hire-elite-sales-reps-the-questions-sales-reps-are-too-scared-to-ask-but-crucial-with-marcello-gallo-cro-factory)**  
-`Harry Stebbings` · 1 天前  
-
-**[Are multi-agent systems excessively bureaucratic?](https://marginalrevolution.com/marginalrevolution/2026/12/are-multi-agent-systems-excessively-bureaucratic.html?utm_source=rss&utm_medium=rss&utm_campaign=are-multi-agent-systems-excessively-bureaucratic)**  
-`Tyler Cowen` · 1 天前  
-
-**[I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.](https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed)**  
-`Lenny Rachitsky` · 2 天前  
-
-**[AI review of local laws (from my email)](https://marginalrevolution.com/marginalrevolution/2026/12/ai-review-of-local-laws-from-my-email.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-review-of-local-laws-from-my-email)**  
-`Tyler Cowen` · 2 天前  
+`Marc Rubinstein` · 2 天前  
 
 <!-- POSTS:END -->
