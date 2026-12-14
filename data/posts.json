@@ -1,7 +1,88 @@
 {
-  "generated_at": "2026-12-13T07:35:34Z",
-  "count": 780,
+  "generated_at": "2026-12-14T00:55:21Z",
+  "count": 778,
   "posts": [
+    {
+      "id": "https://marginalrevolution.com/marginalrevolution/2026/12/dealing-with-robots-and-existential-risk-from-the-comments.html",
+      "title": "Dealing with robots and existential risk (from the comments)",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/dealing-with-robots-and-existential-risk-from-the-comments.html?utm_source=rss&utm_medium=rss&utm_campaign=dealing-with-robots-and-existential-risk-from-the-comments",
+      "published": "2026-12-13T19:51:51Z",
+      "source": "Marginal Revolution",
+      "author": "Tyler Cowen",
+      "lang": "en",
+      "tags": [
+        "经济学",
+        "商业评论"
+      ],
+      "type": "blog",
+      "raw_text": "I was thinking about this recently with robotics. I think that as more robots appear, we will have to start thinking about how do we stay secure in a world full of them. And not just from the perspective of the robots going out of control, but also people using robots for nefarious purposes (e.g. a dictator using robots to run a dictatorship).\n\n It seems to me that there are two rules that could apply to robots that would really help mitigate the harm that could emerge from having lots of them around:\n\n 1. Don t connect them to the internet. Robots should have to be updated old-school manual style. If they can t be indirectly controlled via the internet, then lots of potential authoritarian/quasi-authoritarian usages can be avoided.\n\n 2. Many robots should have physical kill-switches that are easy for people to access and use. Just like a motorbike has a kill switch for its engine. I m sure there d be the odd situation they are activated by robohaters or whatever they will end up being called, but seems a very small price to pay.\n\n I also think that one thing that has been under-theorised about AI risk is that access to the internet seems to be a major part of all existential risk scenarios. We should be enabling more people/organisation/etc to have alternatives to internet-based infrastructure. An obvious one is keep cash alive but there are many others. The blind rush over the last 20 years to put everything onto the internet has not been thought-through and we should be seriously maintaining and improving non-internet alternatives.\n \n That is from SpeculativeDiction .\n\n The post Dealing with robots and existential risk (from the comments) appeared first on Marginal REVOLUTION .",
+      "fetched_at": "2026-12-14T00:55:05Z"
+    },
+    {
+      "id": "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-594.html",
+      "title": "Sunday assorted links",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-594.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-594",
+      "published": "2026-12-13T16:56:34Z",
+      "source": "Marginal Revolution",
+      "author": "Tyler Cowen",
+      "lang": "en",
+      "tags": [
+        "经济学",
+        "商业评论"
+      ],
+      "type": "blog",
+      "raw_text": "1. Casey Handmer takes a look at Alzheimer s research, ouch . A brief summary .\n\n 2. Dean Ball praises Astra 6.3 doing Bach .\n\n 3. Why is LeBron James not a better free throw shooter? (NYT)\n\n 4. Lee Majors, RIP . As a kid I quite liked that show, and surely it is on the verge of becoming more relevant.\n\n 5. Jason Furman AI advice for aspiring economists .\n\n 6. Interview with Sindarov s second .\n\n 7. Joshua Saxe is winning this debate .\n\n The post Sunday assorted links appeared first on Marginal REVOLUTION .",
+      "fetched_at": "2026-12-14T00:55:05Z"
+    },
+    {
+      "id": "https://www.notboring.co/p/ridicule-is-a-feature",
+      "title": "Ridicule is a Feature",
+      "link": "https://www.notboring.co/p/ridicule-is-a-feature",
+      "published": "2026-12-13T14:03:18Z",
+      "source": "Not Boring",
+      "author": "Packy McCormick",
+      "lang": "en",
+      "tags": [
+        "公司分析",
+        "创投"
+      ],
+      "type": "blog",
+      "raw_text": "Hi friends ,\n Every once in a while, I see something that I want to riff on with a half-baked thoughts post for not boring world subscribers. This week, it was two things - Dario s interviews and Intelligent Media by Perfect - and why it s good to make fun of them.\n Let s get to it. \n \n Ridicule is a Feature \n\n So, so I think there s a big trust deficit that s been built up not from companies like Anthropic , but it s put us in a hole that we have to climb our way out of. \n Anthropic CEO Dario Amodei, TIME Person of the Year Interview , on why people don t trust AI \n The most popular account on twitter at the moment is @claudeligula aka Dario Amodei s Horse.\n \n If your job doesn t require you to spend time glued to a screen understanding all of this nonsense, you re in luck, because (part of) mine is.\n Basically, this week, TIME named Anthropic CEO Dario Amodei its 2026 Person of the Year . In the article, TIME shared (like, this is a real section from the TIME Person of the Year article):\n To ease the stress, he feeds his four chickens in the morning, takes a daily swim, and observes a no-screens policy before bed. When he decamps to his vacation home in Italy, he likes to talk big decisions through with his horse, Calypso . Horses have this wonderful property that they help to slow down the human heart rate, he explains. They sync their heart rate with you, and so you re immediately calm when you talk to them. And then you can just describe the decision to them and ask them what they think, and read the expression on their face. It sounds crazy, but it s surprisingly effective. \n So, the internet being the internet, someone made an account for Dario s equine consigliere, the account posted a thread with a few horse puns and jabs, and in less than two days, Dario s Horse has racked up over 25,000 followers. Tech s leading comms person, Lulu Cheng Meservey, went so far as to say that the horse has the potential to become really influential :\n \n Woahhhhhh there buddy, what s going on?\n This particular bit works so well because the collective consciousness of the internet just feels in its gut that Dario in particular needs to be reined in.\n There was the TIME Person of the Year thing, first of all.\n\n Along with the coronation, two TIME journalists interviewed Amodei. You can and should watch it.\n\n Personally, it made my skin crawl. The lack of personal accountability. The finger pointing at everyone else in the industry. The smirks. \n The quote at the top of this piece is a good example. People don t like AI because of everyone else, his argument goes, not because of the technology itself or the way that Dario and Anthropic talk about it. In fact, Dario says, Dario himself had to step in and write the vision because the tech-right VCs vision for AI is chat bots and gambling apps and bot farms (strawman). There are a lot of similar examples throughout the interview.\n And it s a pattern that extends across interviews. We don t even have to dig up any old stuff. Dario also did an interview with 60 Minutes in which he claimed that people like Jensen Huang and Mark Zuckerberg don t understand the complexity of AI systems like he does. Jensen Huang and Mark Zuckerberg .\n \n This shit is so tiresome that Tyler Winklevoss, one half of the Winklevii, the brothers who sued Mark Zuckerberg for stealing their idea for what would become The Facebook after arguing that they wouldn t sue because they are Gentlemen of Harvard ...\n\n The Social Network script via Deadline \n came to Zuck s defense!\n \n My twitter feed is full of people piling on Dario for both the specific things he said and the way he said them. Sure, twitter is not real life and my feed is bent towards what I want to see blah blah blah but it s coming in hot and heavy. \n Here s a link to the Quote Tweets on the 60 Minutes clip .\n People feel that there is something unsettling about Dario s approach. They can pick apart the specific words, and they have, but underneath it is a gut reaction, fine-tuned over hundreds of thousands of years of human evolution, that goes off whenever someone tries to put themselves above the group. They can practically taste the hubris.\n And they re responding the way humans always have in these situations: with ridicule .\n\n Read more",
+      "fetched_at": "2026-12-14T00:55:05Z"
+    },
+    {
+      "id": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+      "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+      "link": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+      "published": "2026-12-13T13:31:59Z",
+      "source": "Lenny's Newsletter",
+      "author": "Lenny Rachitsky",
+      "lang": "en",
+      "tags": [
+        "产品",
+        "增长",
+        "访谈"
+      ],
+      "type": "interview",
+      "raw_text": "Jeff Patton is the author of User Story Mapping , one of the most influential books in product management. Jeff has been coaching product teams for over 20 years, from the earliest days of Agile, and, unlike most guests, has worked with teams across industries, from insurance companies to SMB software firms. Instead of what s changing, this conversation is about what isn t. Jeff makes the case that the fundamentals of building great products remain the same, and that AI often just lets teams do dumb things faster.\n Listen on YouTube , Spotify , and Apple Podcasts \n\n We discuss: Why most product teams live in a third-world product culture \n\n The difference between output, outcome, and impact\n\n The two things Jeff looks for in great product teams\n\n Why so many AI products are dancing bearware \n\n The real story behind the Agile Manifesto and the original waterfall paper\n\n Why you should stop using the As a user, I want ... format\n\n Brought to you by: \n\n WorkOS Make your app enterprise-ready, with SSO, SCIM, RBAC, and more\n DX Engineering intelligence for the AI era\n\n Where to find Jeff Patton: X: https://x.com/jeffpatton \n LinkedIn: https://www.linkedin.com/in/productdesigncoach \n Website: https://jpattonassociates.com \n \n Referenced: Product management theater | Marty Cagan (Silicon Valley Product Group): https://www.lennysnewsletter.com/p/product-management-theater-marty \n Claude Code for product managers: research, writing, context libraries, custom to-do system, and more | Teresa Torres: https://www.lennysnewsletter.com/p/claude-code-for-product-managers \n Teresa Torres on how to interview customers, automating continuous discovery, the opportunity solution tree framework, making the case for user research, common interviewing mistakes, and much more: https://www.lennysnewsletter.com/p/teresa-torres-on-how-to-interview \n I taught Claude to map my way, time will tell if I regret it: https://jpattonassociates.com/story-mapping-claude-plugin \n Alan Cooper on LinkedIn: https://www.linkedin.com/in/alancooper2 \n Robert Sapolsky: https://en.wikipedia.org/wiki/Robert_Sapolsky \n The Makers Manifesto: https://makersmanifesto.org/manifesto \n Manifesto for Agile Software Development: https://agilemanifesto.org \n Martin Eriksson on LinkedIn: https://www.linkedin.com/in/martineriksson \n How to build a company that withstands any era | Eric Ries, Lean Startup author: https://www.lennysnewsletter.com/p/how-to-build-a-company-that-withstands \n Gergely Orosz on waterfall development in the age of AI: https://x.com/GergelyOrosz/status/2120058798178009574 \n Kicking off The Slow Software Movement: https://jpattonassociates.com/slow_software \n Managing the Development of Large Software Systems: https://www.praxisframework.org/files/royce1970.pdf \n $46B of hard truths from Ben Horowitz: Why founders fail and why you need to run toward fear (a16z co-founder): https://www.lennysnewsletter.com/p/46b-of-hard-truths-from-ben-horowitz \n Inside the Breaking Bad writers room: how Vince Gilligan runs the show: https://www.theguardian.com/tv-and-radio/2013/sep/20/breaking-bad-writers-room-vince-gilligan \n How to Write a Script: David Lynch: https://gointothestory.blcklst.com/how-to-write-a-script-david-lynch-5bb5a331af53/ \n First principles: What it takes to be a great product manager in the AI era | Sherif Mansour: https://www.lennysnewsletter.com/p/first-principles-what-it-takes-to \n Blue Velvet : https://www.imdb.com/title/tt0090756 \n Widow s Bay on Apple TV: https://tv.apple.com/us/show/widows-bay/umc.cmc.1zzly0vah46bnvnwf0qkrjhh2 \n Scott Pilgrim vs. the World : https://www.imdb.com/title/tt0446029 \n Last One Laughing UK : https://www.imdb.com/title/tt35050741 \n The Goonies : https://www.imdb.com/title/tt0089218 \n \n Recommended books: User Story Mapping: Discover the Whole Story, Build the Right Product on Amazon: https://www.amazon.com/dp/1491904909/ \n User Story Mapping: Discover the Whole Story, Build the Right Product from Bookshop.org: https://bookshop.org/p/books/user-story-mapping-jeff-patton/86a3dd8105319ca9?ean=9781491904909 \n The Inmates Are Running the Asylum : https://www.informit.com/store/inmates-are-running-the-asylum-9780672316494 \n Incorruptible: Why Good Companies Go Bad ... and How Great Companies Stay Great : https://www.amazon.com/Incorruptible-Good-Companies-Great-Stay/dp/B0FWZZBPZB \n The Hard Thing About Hard Things: Building a Business When There Are No Easy Answers Straight Talk on the Challenges of Entrepreneurship : https://www.amazon.com/Hard-Thing-About-Things-Building/dp/0062273205 \n Project Hail Mary : https://www.amazon.com/dp/0593395565 \n Mal Goes to War : https://www.amazon.com/Mal-Goes-War-Edward-Ashton/dp/1250885760 \n Mickey7 : https://www.amazon.com/Mickey7-Novel-1-Edward-Ashton/dp/1250875285 \n Dungeon Crawler Carl : https://www.amazon.com/Dungeon-Crawler-Carl-Matt-Dinniman/dp/0593820258 \n Breath: The New Science of a Lost Art : https://www.amazon.com/dp/0735213615 \n \n Production and marketing by https://penname.co/ . For inquiries about sponsoring the podcast, email podcast@lennyrachitsky.com .\n Lenny may be an investor in the companies discussed. \n \n My biggest takeaways from this conversation: \n\n Read more",
+      "fetched_at": "2026-12-14T00:55:06Z"
+    },
+    {
+      "id": "https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-increasingly-asked.html",
+      "title": "Questions that are increasingly asked",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-increasingly-asked.html?utm_source=rss&utm_medium=rss&utm_campaign=questions-that-are-increasingly-asked",
+      "published": "2026-12-13T13:09:34Z",
+      "source": "Marginal Revolution",
+      "author": "Tyler Cowen",
+      "lang": "en",
+      "tags": [
+        "经济学",
+        "商业评论"
+      ],
+      "type": "blog",
+      "raw_text": "If misalignment is AI safety’s main problem, why are millions of superintelligent agents doing so little damage? \n By Joshua Saxe, read the whole piece . Excerpt:\n\n Per hour of work, even counting headline incidents, agents do less damage than people; when they fail to follow instructions, it’s not to pursue malevolent plans.\n \n I have not seen a convincing rebuttal, though there is plenty of just wait talk. But note this:\n\n There’s a clear mechanism: the toolbox of agent control techniques we’ve already invented works at the population level when we use it, and we’ve barely begun to use and improve it (most agents are under-secured!). So agent control doesn’t hinge on an earth-shattering scientific breakthrough. For now, it’s an engineering problem: keep improving these techniques incrementally, and make sure they’re deployed where the stakes are highest, in critical infrastructure, medical systems and the like.\n \n And an estimate on the numbers:\n\n Between March and November the software and IT work done by agents rose tenfold, to 85m human-equivalent hours a week, the work of 2.1 million full-time staff (see below).\n\n Much of the work is only loosely monitored by human overseers. By my modeling, 38m hours a week in November, 46% of all agent hours worked, were unsupervised. Where people do watch, they wave things through, approving 97% of permission requests (anyone doing software engineering with agents knows exactly what I’m talking about!).\n \n And this:\n\n Overall, the data and trendlines show that misalignment is a real risk, but it’s been miscategorized as today’s top AI safety risk. The damage from AI comes from humans who use it to commit crimes, concentrate power or, say, surveil and oppress populations, not from agents going rogue.\n \n Recommended.\n\n The post Questions that are increasingly asked appeared first on Marginal REVOLUTION .",
+      "fetched_at": "2026-12-14T00:55:05Z"
+    },
     {
       "id": "https://marginalrevolution.com/marginalrevolution/2026/12/what-ive-been-reading-300.html",
       "title": "What I’ve been reading",
@@ -12463,118 +12544,6 @@
       "type": "blog",
       "raw_text": "Many of us brought up related points at the time, but basically we were booed off the reservation:\n\n While recent research has provided evidence that the Medicaid expansions of the Affordable Care Act (ACA) reduced mortality, there is no evidence on the effect of the Affordable Care Act (ACA) net of the Medicaid expansions on mortality. This is an important gap in knowledge because the ACA significantly increased health insurance coverage in non-expansion states. In this article, we exploit the large increase in health insurance coverage brought forth by the ACA to examine the effect of the ACA and Medicaid expansions on mortality. Unlike prior studies that relied solely on geographic variation in Medicaid expansions to estimate the net effect of the expansion, we use a novel empirical approach that allows us to investigate the effect of the ACA net of Medicaid expansion on mortality, the incremental effect of the Medicaid expansion, and the overall effect of the ACA including Medicaid expansion. We use longitudinal data from the NHIS Linked Mortality Files (LMF) and a nationally representative sample of 40 to 58-year-olds combined with a difference-in-differences and a difference-in-differences-in-differences research design to obtain estimates of the effect of the ACA on mortality. We find no evidence that the Medicaid expansions had a beneficial effect on mortality but do find that the ACA net of Medicaid expansion reduced mortality.\n \n That is from a new NBER working paper by Anuj Gangopadhyaya , Cuiping Schiman & Robert Kaestner . Via Glenn Mercer. \n\n The post Did the ACA reduce mortality? appeared first on Marginal REVOLUTION .",
       "fetched_at": "2026-09-15T04:56:17Z"
-    },
-    {
-      "id": "https://www.platformer.news/trump-johnson-ai-safety-regulation",
-      "title": "Following: The government doesn't want to regulate AI",
-      "link": "https://www.platformer.news/trump-johnson-ai-safety-regulation/",
-      "published": "2026-09-15T00:30:47Z",
-      "source": "Platformer",
-      "author": "Casey Newton",
-      "lang": "en",
-      "tags": [
-        "平台经济",
-        "科技商业"
-      ],
-      "type": "blog",
-      "raw_text": "The leaders of AI labs agree that the United States to act, and soon. But the president and the speaker of the House aren't interested",
-      "fetched_at": "2026-09-15T04:56:18Z"
-    },
-    {
-      "id": "https://tomtunguz.com/single-digit-thousand-dollar-ai-sdr",
-      "title": "When Inbound Sells Itself",
-      "link": "https://tomtunguz.com/single-digit-thousand-dollar-ai-sdr/",
-      "published": "2026-09-15T00:00:00Z",
-      "source": "Tomasz Tunguz",
-      "author": "Tomasz Tunguz",
-      "lang": "en",
-      "tags": [
-        "SaaS",
-        "数据分析"
-      ],
-      "type": "blog",
-      "raw_text": "Vercel took its inbound sales development team from 10 people to 1.25.\n\n Jeanne DeWitt Grosser , COO of Vercel, shared this on our Information interview together 1 :\n\n &ldquo;We had 90% automation of sales development for inbound. And our support agent that we&rsquo;ve home-built handles 93% of all support cases…\n\n In both of those cases, the total annual infrastructure bill is in the single-digit thousands…\n\n Our sales development agent is a 32x ROI. So it&rsquo;s worth it, no matter how much that model costs…\n\n There are many ways in which we&rsquo;re now getting AI to sort of be a 99th percentile performer 99% of the time.&rdquo;\n\n Sales development was one of the immediate use cases for AI in the early days.\n\n Like self-driving cars, the promise arrived & fulfillment required a bit more time until the Waymo could navigate the streets of the Inner Sunset. It&rsquo;s a coincidence that Waymos reduce pedestrian collisions by 92%, nearly identical to the figures above 2 .\n\n Today, AI is in a place where the original promises have now been kept.\n\n On Wednesday, September 16th at 9:30 AM PT, Theory Office Hours welcomes Jeanne DeWitt Grosser of Vercel to talk about what happens to the sales development function when the inbound agent manages leads itself. If you&rsquo;d like to attend, please register here .\n\n Jeanne DeWitt Grosser on The Information&rsquo;s TITV . Detail on the 10→1.25 compression from SaaStrAI&rsquo;s coverage of the same session . \n\n Waymo, New Study: Waymo is reducing serious crashes and making streets safer for those most at risk , May 1 2025. The study reports a 92% reduction in injury-involving pedestrian crashes, with 82% for cyclists & motorcyclists.",
-      "fetched_at": "2026-09-15T21:21:49Z"
-    },
-    {
-      "id": "https://marginalrevolution.com/marginalrevolution/2026/09/monday-assorted-links-577.html",
-      "title": "Monday assorted links",
-      "link": "https://marginalrevolution.com/marginalrevolution/2026/09/monday-assorted-links-577.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-577",
-      "published": "2026-09-14T16:53:00Z",
-      "source": "Marginal Revolution",
-      "author": "Tyler Cowen",
-      "lang": "en",
-      "tags": [
-        "经济学",
-        "商业评论"
-      ],
-      "type": "blog",
-      "raw_text": "1. Will driverless cars increase or reduce urban density? \n\n 2. One decomposition approach to why interest rates have been going up .\n\n 3. New Guinness record holders .\n\n 4. Is there any chance of finding Rembrandt DNA? \n\n 5. Abundance Corps is hosting Making Progress, a private gathering for students interested in how science, technology, and institutions can improve people’s lives. \n\n 6. High school students plus AI solve math problem .\n\n 7. China’s top spy chief has warned that artificial intelligence could pose a direct threat to the Chinese Communist Party’s hold on power, in what is the highest-level and most detailed articulation yet of how Beijing sees the technology’s security risks. ( NYT )\n\n 8. Good data: cybersecurity stocks surged today .\n\n The post Monday assorted links appeared first on Marginal REVOLUTION .",
-      "fetched_at": "2026-09-14T21:50:18Z"
-    },
-    {
-      "id": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-spacexai-designers",
-      "title": "🎙️ How I AI: How two SpaceXAI designers use Grok Bot to do their jobs",
-      "link": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-spacexai-designers",
-      "published": "2026-09-14T15:03:48Z",
-      "source": "Lenny's Newsletter",
-      "author": "Lenny Rachitsky",
-      "lang": "en",
-      "tags": [
-        "产品",
-        "增长"
-      ],
-      "raw_text": "How Grok Bot designers use AI agents to build personal sites and product prototypes \n\n Listen now on YouTube Spotify Apple Podcasts \n\n Brought to you by: \n WorkOS Make your app enterprise-ready, with SSO, SCIM, RBAC, and more \n\n Vanta Automate compliance and simplify security \n\n John Bai and Peng Zheng are designers on the Grok Bot team at SpaceXAI. In this episode, Peng shows how he built a self-updating personal site with Grok Bot handling the entire backend, from looking up a location to generating custom 3D artwork and publishing each new check-in. John demonstrates how he uses voice memos, Grok Bot, and Figma MCP to complete design work from the gym and turn shower thoughts into working prototypes. They offer a fascinating look at how AI is eliminating the tedious parts of design and making it faster and easier to explore new ideas.\n Biggest takeaways: The best personal website is one that keeps updating itself. Peng did not want to build another portfolio that launches, gets a few seconds of attention, and immediately becomes outdated. Instead, he created a Grok Bot workflow that turns a photo or place name into a published check-in. The bot finds the coordinates through Google Places, generates light and dark 3D miniature versions of the image, and adds everything to the site. Peng sends a single message, then walks away.\n\n People no longer need to know exactly what they are building before they begin. Peng started without a Figma file, a specification, or a roadmap. He described the initial idea to Grok Bot, built something, reacted to it, and followed the most interesting possibilities. The final check-in workflow was not planned up front. It emerged through a series of What if it could also do this? moments. Because the bot handled the architecture, Peng could explore the idea without defining the entire system first.\n\n The best AI workflows help people leave their computers. John s Figma Bro workflow is a perfect example. When a colleague requested community assets while John was at the gym, he took two screenshots in Figma, recorded a voice memo explaining what he needed, and went back to his workout. By the time he checked again, the bot had produced three options, adjusted their sizing and colors, and completed the task.\n\n Voice memos are becoming a powerful design interface. John gives Figma Bro natural-language instructions by voice, and the bot translates them into actions inside Figma through an MCP connection. He can describe an idea casually, even somewhat messily, and let the system interpret and execute it. The key is configuring the bot s preferences ahead of time, including artboard structure, spacing, and naming conventions. That foundation allows informal instructions to produce organized files.\n\n AI is making previously inaccessible creative skills available to more people. Claire could not illustrate. John wanted to create motion he could only describe with his hands. Peng wanted to produce 3D renders. In the past, each of those gaps would have required a specialist or years of practice. Now they can begin with a prompt. As Peng points out, the cost of making things has fallen so dramatically that unusual combinations and experiments are finally worth trying.\n\n The most useful bots have narrow, clearly defined responsibilities. Peng organizes his agents into life and work categories, with separate bots for email triage, calendar management, 3D-printing inventory, green-card status tracking, and other specific jobs. A chief-of-staff bot handles anything that does not have an obvious owner. Each agent knows its lane, which makes delegation feel like handing work to a capable specialist instead of transferring confusion to a general-purpose chatbot.\n\n Blog and detailed workflow walkthroughs from this episode: Grok Bot Design Workflows with John Bai & Peng Zheng: https://www.chatprd.ai/how-i-ai/grokbot-design-workflows-john-bai-peng-zheng \n Grok Bot Voice Memo Interactive Prototypes: https://www.chatprd.ai/how-i-ai/workflows/grokbot-voice-memo-interactive-prototypes \n Grok Bot Figma Design Automation: https://www.chatprd.ai/how-i-ai/workflows/grokbot-figma-design-automation \n Grok Bot Self-Updating Website & AI Art: https://www.chatprd.ai/how-i-ai/workflows/grokbot-self-updating-website-ai-art \n\n If you re enjoying these episodes, reply and let me know what you d love to learn more about: AI workflows, hiring, growth, product strategy anything.\n Catch you next week,\nLenny\n P.S. Want every new episode delivered the moment it drops? Hit Follow on your favorite podcast app.",
-      "fetched_at": "2026-09-14T16:03:26Z",
-      "type": "interview"
-    },
-    {
-      "id": "https://www.lennysnewsletter.com/p/how-grok-bot-designers-use-ai-agents",
-      "title": "How Grok Bot designers use AI agents to build personal sites and product prototypes | John Bai & Peng Zheng",
-      "link": "https://www.lennysnewsletter.com/p/how-grok-bot-designers-use-ai-agents",
-      "published": "2026-09-14T12:04:39Z",
-      "source": "Lenny's Newsletter",
-      "author": "Lenny Rachitsky",
-      "lang": "en",
-      "tags": [
-        "产品",
-        "增长"
-      ],
-      "raw_text": "John Bai and Peng Zheng are designers on the Grok Bot team at SpaceXAI , where they re building one of the most talked-about AI products right now. John writes publicly about his design process (his piece Designing Grok Bot with Grok Bot has already made the rounds) and shares bot templates with the design community. Peng brings a product-design sensibility to personal tools, and his website doubles as a live demo of what he builds. \n Listen or watch on YouTube , Spotify , or Apple Podcasts \n\n What you ll learn: How Peng built a self-updating personal website using Grok Bot as the entire backend pipeline, with no CMS and no Figma file \n\n The exact check-in bot setup that lets Peng send a photo or a place name and have his portfolio update itself automatically \n\n How John s Figma Bro bot handles production design tasks while he s at the gym \n\n How John uses voice memos to direct Figma work through an MCP connection without opening his laptop \n\n The shower thought to prototype workflow John uses with DevBot to test interaction ideas without first going through a product manager or engineer \n\n The trash can method of software development \n\n How both designers organize their personal bot ecosystems \n\n What John and Peng actually think AI means for the future of design as a craft \n\n Brought to you by: \n\n WorkOS Make your app enterprise-ready, with SSO, SCIM, RBAC, and more \n Vanta Automate compliance and simplify security \n \n In this episode, we cover: ( 00:00 ) Introducing John and Peng\n ( 02:53 ) The Grok Bot hype train\n ( 04:35 ) Peng s self-updating personal website built with Grok Bot\n ( 15:12 ) How AI makes design more accessible\n ( 19:35 ) Website update result\n ( 20:13 ) John s Figma Bro bot\n ( 23:35 ) Creating marketing materials for the bot marketplace\n ( 26:00 ) DevBot: from shower thoughts to working prototypes\n ( 28:48 ) The trash can method of software development\n ( 31:19 ) Other bots John and Peng are using\n ( 39:05 ) Practical tips for when bots don t do what you want\n \n Tools referenced: Grok Bot (xAI): https://x.ai/bot \n Figma: https://www.figma.com \n Figma MCP server: https://www.figma.com/mcp-catalog/ \n Google Places API: https://developers.google.com/maps/documentation/places/web-service \n Notion: https://www.notion.so \n Swarm (Foursquare): https://www.swarmapp.com \n \n Other references: Designing Grok Bot with Grok Bot: https://x.ai/bot/guides/designing-grok-bot-with-grok-bot \n Figma Bro bot template (shared by John Bai): https://x.ai/bot/marketplace/bots/figma-bro \n From zero coding background to hardware hacker: How Cursor + a Raspberry Pi makes AI fun: https://www.lennysnewsletter.com/p/from-zero-coding-background-to-hardware?utm_source=publication-search \n \n Where to find John and Peng: John Bai on X: https://x.com/johnbai \n Peng Zheng on X: https://x.com/pengzheng_ \n \n Where to find Claire Vo: ChatPRD: https://www.chatprd.ai/ \n Website: https://clairevo.com/ \n LinkedIn: https://www.linkedin.com/in/clairevo/ \n X: https://x.com/clairevo \n \n Production and marketing by https://penname.co/ . For inquiries about sponsoring the podcast, email jordan@penname.co.",
-      "fetched_at": "2026-09-14T16:03:26Z",
-      "type": "interview"
-    },
-    {
-      "id": "https://marginalrevolution.com/marginalrevolution/2026/09/ai-redistribution-and-the-size-of-the-pie.html",
-      "title": "AI, Redistribution, and the Size of the Pie",
-      "link": "https://marginalrevolution.com/marginalrevolution/2026/09/ai-redistribution-and-the-size-of-the-pie.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-redistribution-and-the-size-of-the-pie",
-      "published": "2026-09-14T11:18:04Z",
-      "source": "Marginal Revolution",
-      "author": "Tyler Cowen",
-      "lang": "en",
-      "tags": [
-        "经济学",
-        "商业评论"
-      ],
-      "raw_text": "Anthropic s economic team, including Anton Korinek and Chad Jones, have a valuable new paper, Economic Scenarios for Transformative AI . They make their assumptions explicit and provide a scenario explorer that lets you change them. How capable will AI become? How quickly will firms adopt it? Will it augment workers or automate their tasks? You can see what different answers imply for growth, wages, and unemployment.\n\n In their extreme scenario AI takes on a lot of tasks, GDP is 32.4% higher by 2030 than without AI and labor share declines from 60% to 45.2% but they make this striking point:\n\n “Total labor income in 2030 in the extreme scenario is almost exactly what it would have been without AI: the labor share falls by a quarter while GDP rises by a third, and 0.45×1.32 ≈ 0.60.”\n \n Exactly. That is the central point of my paper, How Much Redistribution Will AI Require . A falling labor share does not necessarily mean falling labor income. Workers can receive a smaller share of a much larger economy and still earn as much as they would have without AI.\n\n Using the code behind their scenario explorer I updated their results to a 10 year horizon and plotted them on my redistribution graph. Only under the modest scenario is some net labor transfer required to make AI Pareto improving at the aggregate level.\n\n Aggregate labor income, of course, conceals differences among workers. Korinek et al. find that cognitive occupations lose income while other occupations gain. In their extreme scenario, restoring the cognitive occupations’ wage bill to its no-AI level would require about 9% of GDP. They argue that compensation on this scale in response to technological change has no precedent.\n\n I think this makes the adjustment problem look too pessimistic.\n\n First, adjustment happens through retirement and entry. A retiring accountant need not retrain as a nurse. A young person enters nursing rather than accounting. Neither becomes unemployed even as labor reallocates. Korinek et al. understand these channels but give them limited scope in their model. Admittedly, those margins don t do much work by 2030 but they matter over ten years.\n\n Second, compensation can take the form of shifting taxes from labor to consumption. In the long run labor’s share of consumption tends to equal its share of GDP, so the lower labor’s share becomes, the more relief a given tax shift provides. At a 45% labor share, each dollar shifted from labor taxation to consumption taxation reduces labor’s net burden by 55 cents. Shifting taxes worth 5% of GDP would thus provide net relief to labor of 2.75% of GDP, without increasing total tax revenue. Unemployed workers would still need payments, but compensation need not come entirely through additional government spending.\n\n Third, we do have experience expanding income support rapidly. U.S. unemployment benefits reached approximately 2.5% of GDP in 2020, and that during a contraction. Britain’s compensation to slaveowners following abolition amounted to roughly 5% of GDP in a one-time settlement. These episodes show that governments can mobilize substantial resources for compensation. Moreover, the extreme AI scenario brings an enormous increase in output from which to finance compensation.\n\n Preserving aggregate labor income does not protect every worker. But even the extreme Korinek scenario reinforces the point that a dramatic decline in labor’s share can coexist with stable or increasing aggregate labor income. To the extent labor income does decline, growth makes compensation affordable and attrition, entry, and tax shifting can make the intra-labor task smaller than it first appears.\n\n The post AI, Redistribution, and the Size of the Pie appeared first on Marginal REVOLUTION .",
-      "fetched_at": "2026-09-14T16:03:25Z",
-      "type": "blog"
-    },
-    {
-      "id": "https://stratechery.com/2026/pacing-the-frontier-ais-digital-limits-ai-commissars",
-      "title": "Pacing the Frontier, AI’s Digital Limits, AI Commissars",
-      "link": "https://stratechery.com/2026/pacing-the-frontier-ais-digital-limits-ai-commissars/",
-      "published": "2026-09-14T10:00:00Z",
-      "source": "Stratechery",
-      "author": "Ben Thompson",
-      "lang": "en",
-      "tags": [
-        "战略",
-        "科技商业"
-      ],
-      "raw_text": "Dario Amodei wants to pace the frontier; it's an unrealistic proposal that seems mostly geared to political control of AI.",
-      "fetched_at": "2026-09-14T16:03:25Z",
-      "type": "blog"
     }
   ]
 }
