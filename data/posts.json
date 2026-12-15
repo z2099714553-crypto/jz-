@@ -1,7 +1,153 @@
 {
-  "generated_at": "2026-12-14T19:17:43Z",
+  "generated_at": "2026-12-15T15:25:16Z",
   "count": 778,
   "posts": [
+    {
+      "id": "https://www.lennysnewsletter.com/p/google-is-cooking",
+      "title": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
+      "link": "https://www.lennysnewsletter.com/p/google-is-cooking",
+      "published": "2026-12-15T13:31:52Z",
+      "source": "Lenny's Newsletter",
+      "author": "Lenny Rachitsky",
+      "lang": "en",
+      "tags": [
+        "产品",
+        "增长",
+        "访谈"
+      ],
+      "type": "interview",
+      "raw_text": "Just months ago, much of tech had written Google off in the AI race. Today, Gemini s Neon is one of the most beloved frontier models on the market many builders are calling it the model of the year. Melvin Johnson oversees post-training for Gemini at Google DeepMind and has been on the team since Gemini 1.0. An 11-year Google veteran who started as an entry-level L3 engineer on Google Translate, he leads the team responsible for shaping Gemini s behavior, taste, and judgment. \n Listen on YouTube , Spotify , or Apple Podcasts \n\n We discuss: How Google pulled off its Gemini turnaround after so many had counted them out\n\n Why Melvin watches every minute of his harshest critics YouTube reviews\n\n The specific behavior goals behind Neon\n\n Post-training explained in plain English\n\n How Google is working with internal designers to teach its AI better design\n\n Recursive self-improvement, AI alignment, and where things are heading\n\n What he s teaching his kids to help them thrive in an AI world\n\n Brought to you by: \n\n WorkOS Make your app enterprise-ready, with SSO, SCIM, RBAC, and more\n DX Engineering intelligence for the AI era\n\n Where to find Melvin Johnson: X: https://x.com/melvinjohnsonp \n LinkedIn: https://www.linkedin.com/in/melvinjosej \n Website: https://melvin.app \n \n Referenced: Gemini 4 Neon: https://aistudio.google.com/models/neon \n Why PMs are suddenly valuable again | Tulsee Doshi (Head of Product, Gemini): https://www.lennysnewsletter.com/p/what-it-actually-takes-to-build-frontier \n DHH on X: https://x.com/dhh/status/2125114230525309241 \n Elon Musk on X, Neon seems to be a banger. : https://x.com/elonmusk/status/2123317647106609205 \n Poteto on X, never thought i d say this but i am now daily driving gemini neon in cursor : https://x.com/poteto/status/2125340394938593344 \n Theo on X, I m so sorry Google. : https://x.com/theo/status/2123255588570501585 \n Gemini 4 Argon: https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-argon-available-on-google-cloud \n Gemini 4 Carbon: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon \n Google Antigravity: https://antigravity.google \n Google AI Studio: https://aistudio.google.com \n Gemma: https://deepmind.google/models/gemma/ \n Logan Kilpatrick on X, We have started our most ambitious pre-training run : https://x.com/OfficialLoganK/status/2079594867161022817 \n The Hugging Face incident and the road ahead: https://openai.com/index/hugging-face-incident-and-the-road-ahead \n Gemini 4 Hydrogen: https://aistudio.google.com/models/hydrogen \n Jeff Dean on X: https://x.com/JeffDean \n Demis Hassabis on X: https://x.com/demishassabis \n Mercor: https://www.mercor.com \n Why experts writing AI evals is creating the fastest-growing companies in history | Brendan Foody (CEO of Mercor): https://www.lennysnewsletter.com/p/experts-writing-ai-evals-brendan-foody \n Surge: https://surgehq.ai \n The 100-person AI lab that became Anthropic and Google s secret weapon | Edwin Chen (Surge AI): https://www.lennysnewsletter.com/p/surge-ai-edwin-chen \n OpenAI Codex lead on the new shape of product work | Andrew Ambrosino: https://www.lennysnewsletter.com/p/openai-codex-lead-on-the-new-shape \n Inside OpenAI | Logan Kilpatrick (Head of Developer Relations): https://www.lennysnewsletter.com/p/inside-openai-logan-kilpatrick-head \n Anca Dragan on LinkedIn: https://www.linkedin.com/in/ancadianadragan \n Felony Bench: https://www.felonybench.com \n Amin Vahdat on X: https://x.com/AminVahdat \n Why companies are becoming a series of loops | Anish Acharya (a16z): https://www.lennysnewsletter.com/p/why-companies-are-becoming-a-series \n The Diplomat on Netflix: https://www.netflix.com/title/81288983 \n \n Recommended books: Thinking, Fast and Slow : https://www.amazon.com/Thinking-Fast-Slow-Daniel-Kahneman/dp/0374533555 \n Kane and Abel : https://www.amazon.com/Kane-Abel-Jeffrey-Archer/dp/125019959X \n \n Production and marketing by https://penname.co/ . For inquiries about sponsoring the podcast, email podcast@lennyrachitsky.com .\n Lenny may be an investor in the companies discussed. \n \n My biggest takeaways from this conversation: \n\n Read more",
+      "fetched_at": "2026-12-15T15:25:07Z"
+    },
+    {
+      "id": "https://www.generalist.com/p/modal-ceo-erik-bernhardsson-you-need",
+      "title": "Modal CEO Erik Bernhardsson: \"You need a little disrespect for reality\"",
+      "link": "https://www.generalist.com/p/modal-ceo-erik-bernhardsson-you-need",
+      "published": "2026-12-15T13:02:59Z",
+      "source": "The Generalist",
+      "author": "Mario Gabriele",
+      "lang": "en",
+      "tags": [
+        "公司分析",
+        "创投"
+      ],
+      "type": "blog",
+      "raw_text": "I m almost starting a company out of spite. Why is no one else doing this? It s such an obvious gap. All the tools suck. So now I guess I ll have to build this startup to show how tools should be. I m being a little hyperbolic and silly, but part of me actually kind of felt that way. Erik Bernhardsson, Co-founder and CEO of Modal\n \n One of the first things Erik Bernhardsson and his team built at Modal was a file system. What they wanted was simple enough. A developer should be able to change a few lines of code on a laptop and quickly see the result in the cloud. A good deal of the wait, Erik found, came from getting files onto the machine that would run the code. So the team built a way to load those files as they were needed.\n Erik is the Co-founder and CEO of Modal , which provides computing infrastructure for AI companies including Cognition, Suno, and Runway. Before that, he built the first version of Spotify s music recommendation system and was CTO at Better. We talked about how to tell whether a design choice was deliberate, why he prefers running Modal without a Chief of Staff, and how quickly a team should ship a fix for an obvious bug. On that last one, he has a fairly precise answer.\n From my notebook Getting mad is underrated . According to Erik, he wasn t the standout student at his math-focused high school. The reason he became good enough to compete in IMOs is that failing to understand made him study like a fiend.\n\n The one-hour test . If a button is the wrong color, how long should it take a team to ship a fix? Anything more than an hour means your team is moving too slowly.\n\n Leading with doubt . It s more common for founders to project certainty. Erik finds a lot of value in showing his doubt. He wants employees to understand he does not have all the answers and that they can figure it out themselves in most cases.\n\n Sales-curious . When I asked Erik what he looks for in a hire, he put intelligence at roughly 70%. One of his other questions is whether the person would want to join a sales call. He wants people who are curious about the people buying what they build.\n\n What happens if B300 prices crash? I found the way Erik talked about GPU pricing to be extremely crisp. If you reserve GPUs for years and rent them out to customers, you re taking on a form of leverage. You suddenly start to have to think about the tail-risk of pricing crashing overnight.\n\n Sheryl Sandberg, startup slayer . Erik does not believe in Chiefs of Staff. It s a role that pushes CEOs too far from execution. Too many startups think they can get the next Sheryl Sandberg, and end up with an inexperienced MBA driving parts of their company.\n\n Listen on YouTube Spotify Apple Podcasts \n\n Erik s bookshelf Erik says the average book bores him, but a few business books have been worth reading. He loves two classics by Andy Grove, Only the Paranoid Survive and High Output Management , which he calls very basic, but they re good. \n\n Tangents What I m reading, watching, and into this week: \n Rex is the most fun way to use a terminal at the moment. So much craft, care, and speed!\n\n I m super intrigued by the work being done to build autonomous companies through systems like Cofounder and Andon Labs . I will be experimenting :)\n\n Jon Ronson continues to delight. I am now onto The Men Who Stare at Goats , a history of the Army s experiments with paranormal concepts like levitation and mind reading.\n\n Mario\n \n Every timestamp ( 00:00 ) Intro\n ( 02:11 ) Hitchhiking adventures and never getting a driver s license\n ( 04:15 ) Erik s early talent for math and competitive drive\n ( 09:07 ) Spotify and nurturing a love of music and plants\n ( 11:46 ) Early programming, the beauty of infrastructure, and taste\n ( 16:51 ) Lessons and influences at Spotify\n ( 20:20 ) His thoughts on BizOps, chiefs of staff, and COOs\n ( 22:43 ) A brief stint in high-frequency trading and a return to Spotify\n ( 24:53 ) Lessons from Vishal Garg and his time at Better\n ( 30:26 ) The steam-powered horse carriage analogy\n ( 34:17 ) What Modal is building\n ( 37:43 ) Erik s intuition and why investors bet on Modal\n ( 40:43 ) Navigating hypergrowth and an unpredictable market\n ( 43:48 ) Erik s optimism about AI\n ( 47:15 ) Finding the right metrics\n ( 50:26 ) Building a shared culture\n ( 54:03 ) Communication across cultures and the value of reading\n ( 57:07 ) What it would take for Modal to become one of the most important companies\n ( 59:57 ) Hiring philosophy, choosing problems, and speed\n \n Resources Modal: https://modal.com \n\n Miscellaneous unsolicited (and possibly biased) career advice: https://erikbern.com/2019/09/26/misc-unsolicited-career-advice \n\n Stanford marshmallow experiment: https://en.wikipedia.org/wiki/Stanford_marshmallow_experiment \n\n International Mathematical Olympiad: https://www.imo-official.org \n\n Detroit techno: https://en.wikipedia.org/wiki/Detroit_techno \n\n Better: https://better.com \n\n Curb Your Enthusiasm, The Spite Store : https://www.imdb.com/title/tt9663072 \n\n The Hugging Face incident and the road ahead: https://openai.com/index/hugging-face-incident-and-the-road-ahead \n\n What can startups learn from Koch Industries?: https://erikbern.com/2019/12/19/what-can-startups-learn-from-koch-industries.html \n\n Where to find Erik Bernhardsson Website: https://erikbern.com/index.html \n X: https://x.com/bernhardsson \n \n Subscribe to the show I d love it if you d subscribe and share the show. Your support makes all the difference as we try to bring more curious minds into the conversation.\n YouTube \n Spotify \n Apple \n \n Production and marketing by penname.co . For inquiries about sponsoring the podcast, email jordan@penname.co.",
+      "fetched_at": "2026-12-15T15:25:06Z"
+    },
+    {
+      "id": "https://colossus.com/episode/the-price-of-certainty",
+      "title": "Todd Combs on Learning From Buffett, Backing Anthropic, and Rebuilding What America Outsourced - [Invest Like the Best, EP.505]",
+      "link": "https://colossus.com/episode/the-price-of-certainty/",
+      "published": "2026-12-15T13:00:00Z",
+      "source": "Invest Like the Best",
+      "author": "Patrick O'Shaughnessy",
+      "lang": "en",
+      "tags": [
+        "深度访谈",
+        "投资",
+        "公司分析"
+      ],
+      "type": "interview",
+      "raw_text": "My guest today is Todd Combs, who spent 15 years investing alongside Warren Buffett at Berkshire Hathaway and now runs JPMorgan’s Strategic Investment Group.\n\n In 2018, I joined Todd for one of Warren’s famous six-hour dinners. Someone asked Warren how long he'd spent going through the loan book of a company he was buying. I’ll never forget his answer: “Price is my diligence.” We discuss what he meant by that and how an exercise Warren and Todd used to do before lunch helped them find Apple.\n\n The question of what to pay comes up again with Anthropic, Todd’s first investment at JPMorgan. He explains why he thought it was a better investment at $350 billion than it had been at $60 billion. We also talk about what pulled him away from Berkshire and how he’s backing founders working to rebuild American industry.\n\n One of my favorite stories comes near the end, when Todd recalls a lunch where Elon Musk laid out all the reasons Charlie Munger was supposedly wrong about his investment in BYD, and what Charlie did next.\n\n We recorded this episode just after Warren's passing, and I'm grateful Todd shared so many memories of their 15 years together. I hope you enjoy them as much as I did.\n\n For the full show notes, transcript, and links to mentioned content, check out the episode page ⁠⁠⁠⁠⁠ here ⁠⁠⁠⁠⁠ .\n\n ----- \n\n Become a Colossus member to get our quarterly print magazine and private audio experience, including exclusive profiles and early access to select episodes. Subscribe at ⁠⁠⁠⁠⁠ ⁠colossus.com/subscribe⁠ ⁠⁠⁠⁠⁠ .\n\n ----- \n\n ⁠⁠⁠⁠⁠ ⁠Ramp’s⁠ ⁠⁠⁠⁠⁠ mission is to help companies manage their spend in a way that reduces expenses and frees up time for teams to work on more valuable projects. Go to ⁠⁠⁠⁠⁠ ⁠⁠ramp.com/invest⁠⁠ ⁠⁠⁠⁠⁠ to sign up for free and get a $250 welcome bonus. \n\n ----- \n\n Trusted by thousands of businesses, ⁠⁠⁠⁠⁠ ⁠Vanta⁠ ⁠⁠⁠⁠⁠ continuously monitors your security posture and streamlines audits so you can win enterprise deals and build customer trust without the traditional overhead. Invest Like the Best listeners get a special offer of $1,000 off Vanta when you go to ⁠⁠⁠⁠⁠ ⁠vanta.com/invest⁠ ⁠⁠⁠⁠⁠ . \n\n ----- \n\n ⁠⁠⁠⁠⁠ WorkOS⁠ ⁠⁠⁠⁠⁠ is the infrastructure B2B and AI-native companies use to sell to enterprise. It covers everything enterprise security requires: SSO, SCIM, RBAC, Audit Logs, AI governance, and more. Trusted by 2,000+ fast-growing companies, including OpenAI, Anthropic, Cursor, and Vercel. \n\n ----- \n\n ⁠⁠⁠⁠⁠ Rogo ⁠⁠⁠⁠⁠ is the AI platform for finance. They're building agents for Wall Street that are trained to understand how bankers and investors actually do work: from diligence and modeling, to turning analysis into deliverables. To learn more, visit ⁠⁠⁠⁠⁠ rogo.ai/invest ⁠⁠⁠⁠⁠ . \n\n ----- \n\n ⁠⁠⁠⁠⁠ ⁠Ridgeline⁠ ⁠⁠⁠⁠⁠ has built a complete, real-time, modern operating system for investment managers. It handles trading, portfolio management, compliance, customer reporting, and much more through an all-in-one real-time cloud platform. Visit ⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ridgeline.ai⁠ ⁠⁠⁠⁠⁠ . \n\n ----- \n\n Timestamps: \n\n (00:02:13) Remembering Warren Buffett\n\n (00:06:03) How Berkshire Judged Business Durability\n\n (00:11:24) Berkshire’s Approach to Tech Investing\n\n (00:16:08) How Buffett Cut Through Noise\n\n (00:23:40) What Todd Learned From Charlie Munger\n\n (00:28:30) Dealmaking at Berkshire’s Scale\n\n (00:35:26) \"Price Is My Diligence\"\n\n (00:39:06) Leaving Berkshire\n\n (00:43:13) The Case for Rebuilding American Industry\n\n (00:50:00) WuXi and the Advantage of Integration\n\n (00:53:35) JPMorgan’s Strategic Investment Mandate\n\n (00:58:10) Why Big Companies Leave Openings\n\n (01:02:18) Investing in Anthropic\n\n (01:06:12) When to Pass on a Deal\n\n (01:10:40) The Odds of Everything Going Right\n\n (01:13:19) How Startups Are Changing Defense\n\n (01:18:59) Bottlenecks in AI and Biopharma\n\n (01:23:41) How Todd Evaluates Founders\n\n (01:28:52) Finding Generational Companies Early\n\n (01:33:37) What Buffett and Munger Valued\n\n (01:38:46) Where Investors Can Still Find an Edge\n\n (01:43:18) Munger’s Lunch With Musk\n\n (01:49:28) The Case for Owning Fewer Stocks\n\n (01:53:25) America’s Strengths and AI’s Limits\n\n (01:57:37) The Kindest Thing",
+      "fetched_at": "2026-12-15T15:25:12Z"
+    },
+    {
+      "id": "https://marginalrevolution.com/marginalrevolution/2026/12/my-2027-ai-prediction-old-drugs-new-breakthrough-treatments.html",
+      "title": "My 2027 AI Prediction: Old Drugs, New Breakthrough Treatments",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/my-2027-ai-prediction-old-drugs-new-breakthrough-treatments.html?utm_source=rss&utm_medium=rss&utm_campaign=my-2027-ai-prediction-old-drugs-new-breakthrough-treatments",
+      "published": "2026-12-15T12:13:27Z",
+      "source": "Marginal Revolution",
+      "author": "Tyler Cowen",
+      "lang": "en",
+      "tags": [
+        "经济学",
+        "商业评论"
+      ],
+      "type": "blog",
+      "raw_text": "My prediction for 2027: AI will discover an important new treatment, probably for cancer. The treatment won t be a new drug but a new use for an old drug or combination of drugs.\n\n When thinking about AI and new treatments, most people think about an AI-designed new molecule. That won t happen in 2027. Even some of the furthest-along AI-designed drugs—like Insilico Medicine s rentosertib for pulmonary fibrosis and Generate:Biomedicines GB-0895 for severe asthma—are still grinding through Phase 3 trials. It takes years to get a new drug through all the required FDA trials.\n\n As I have long emphasized, however, once a drug has been approved for one use it can be used for any use . You still need evidence that the drug works for the new use, but you don t need the FDA s permission to act on that evidence. During COVID, for example, the RECOVERY clinical trial discovered that the cheap and widely available drug dexamethasone cut deaths from severe COVID-19 by up to one-third . This new knowledge led to an almost immediate change in treatment around the world, saving an estimated one million lives in just nine months .\n\n Drug repurposing also plays to AI s strengths. By Every Cure s count , there are roughly 3,000 approved drugs and 22,000 recognized diseases. That s 66 million possible drug-disease pairs and nearly 100 billion possibilities if we consider combinations of just two drugs. No human specialist can read across all the medical journals and connect the evidence from molecular biology and patient records. AI can.\n\n ARPA-H has committed up to $124 million to Every Cure to identify and test new uses for old drugs. One of the drugs its AI system identified, lenalidomide, is headed for a Phase 2 trial for angiosarcoma , a rare and aggressive cancer, with enrollment expected to begin in 2027. Google s AI Co-Scientist has also identified promising drugs for leukemia and liver fibrosis .\n\n I expect the first big win in 2027 to be for cancer or another fast-moving disease. Why cancer? You can learn in weeks whether a drug shrinks a tumor, but it takes years to learn whether a drug slows Alzheimer s. Moreover, oncologists treating patients who have exhausted the standard treatments are accustomed to prescribing off-label.\n\n If my prediction is correct, it will lend support to a great paper by Eric Budish, Maya Durvasula, Benjamin Roin, and Heidi Williams, Missing Markets for Innovation: Evidence from New Uses for Existing Drugs .\n\n Once a drug goes generic, intellectual property protection for new uses largely breaks down. Suppose a pharmaceutical firm spends $50 million to discover that a cheap, generic blood pressure drug cures a type of cancer. The firm can patent the new use, but once the results are published, oncologists can prescribe the generic drug off-label. The firm that paid for the clinical trial has no good way to recoup its investment—that s the missing market.\n\n When a drug is still on patent, however, discovering new uses sells more of the drug. Budish et al. show that research into new uses falls dramatically when generic drugs enter the market. They estimate that this missing market has cost us 200–800 new uses for existing drugs, with a social value of $100–400 billion a year, or $2.5–10 trillion in present value.\n\n Skeptics may doubt that trillions of dollars worth of cures are sitting on pharmacy shelves, uncollected. AI is about to run the experiment.\n\n AI and off-label prescribing are a powerful combination. The former makes discovering new uses for old drugs cheaper; the latter makes putting those discoveries into practice faster. But who will pay for the clinical trials when the drugs are off-patent? We are seeing a similar issue in mathematics, where AI is making discovery cheap and fast relative to understanding and verification.\n\n In short, the cheaper it becomes to discover new uses for old drugs, the greater the value of institutions that reward us for testing them. The case for prizes, advance market commitments, and publicly funded clinical trials is getting stronger.\n\n AI can find the missing cures. We will need to build the missing market to test them.\n\n The post My 2027 AI Prediction: Old Drugs, New Breakthrough Treatments appeared first on Marginal REVOLUTION .",
+      "fetched_at": "2026-12-15T15:25:06Z"
+    },
+    {
+      "id": "https://stratechery.com/2026/the-lakers-rsn-deal-the-mlb-lockout",
+      "title": "The Lakers RSN Deal, The MLB Lockout",
+      "link": "https://stratechery.com/2026/the-lakers-rsn-deal-the-mlb-lockout/",
+      "published": "2026-12-15T11:00:00Z",
+      "source": "Stratechery",
+      "author": "Ben Thompson",
+      "lang": "en",
+      "tags": [
+        "战略",
+        "科技商业"
+      ],
+      "type": "blog",
+      "raw_text": "The Lakers might lose their RSN deal; the reasons explain another big sports story: the MLB lockout. Free distribution changes everything.",
+      "fetched_at": "2026-12-15T15:25:06Z"
+    },
+    {
+      "id": "https://marginalrevolution.com/marginalrevolution/2026/12/los-angeles-in-the-late-1980s.html",
+      "title": "Los Angeles in the late 1980s",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/los-angeles-in-the-late-1980s.html?utm_source=rss&utm_medium=rss&utm_campaign=los-angeles-in-the-late-1980s",
+      "published": "2026-12-15T07:36:31Z",
+      "source": "Marginal Revolution",
+      "author": "Tyler Cowen",
+      "lang": "en",
+      "tags": [
+        "经济学",
+        "商业评论"
+      ],
+      "type": "blog",
+      "raw_text": "This was one of the most extraordinary times for any American city. Hollywood was on an incredible run from the 1970s through 1999. Economically speaking, television had not collapsed. It was the peak of the Showtime Lakers, and you could go see them at affordable rates by buying Clippers tickets. Nothing had burnt down yet, and most of the major excellent buildings were in place. Santa Monica was not yet all screwed up. Orange County was still somewhat libertarian.\n\n As for food, most of America did not yet have excellent Thai food, regional Chinese, Mexican, and many other cuisines. So the Los Angeles area was quite special at that time, more so than it is today, even if it remains America s best food city.\n\n Much (not all) of the air pollution from the 1960s had been beaten back. The excellence and innovativeness of the LA popular music scene was not so far removed in history.\n\n Los Angeles culture has never relied so much on the internet, so you did not need it so much in that part of the world. Picking up a copy of LA Weekly was your internet! Really.\n\n I feel very lucky to have spent a lot of time in southern California in those years, it is the best era I have witnessed, though Germany in the mid-1980s is a serious rival. I loved NYC in the 1970s and 1980s, but it also had too many problems and too much crime. NYC is at or near a wonderful livability peak right now, and has plenty to offer, but at the current moment it does not feel so historically special either.\n\n The post Los Angeles in the late 1980s appeared first on Marginal REVOLUTION .",
+      "fetched_at": "2026-12-15T15:25:06Z"
+    },
+    {
+      "id": "https://marginalrevolution.com/marginalrevolution/2026/12/how-does-time-allocation-change-during-xmas-season.html",
+      "title": "How does time allocation change during Xmas season?",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/how-does-time-allocation-change-during-xmas-season.html?utm_source=rss&utm_medium=rss&utm_campaign=how-does-time-allocation-change-during-xmas-season",
+      "published": "2026-12-15T05:51:29Z",
+      "source": "Marginal Revolution",
+      "author": "Tyler Cowen",
+      "lang": "en",
+      "tags": [
+        "经济学",
+        "商业评论"
+      ],
+      "type": "blog",
+      "raw_text": "We examine time use around Christmas using data from Poland (2003, 2023) and the U.S. (2003-07, 2021-25), the only countries whose data make this research possible. In both professedly religious countries little time was spent recently in religious activities during Christmas Week, 16 minutes/day in Poland, 8 in the U.S. This has not changed relative to a comparison week in the U.S., and it is low even on Christmas Day. Poland shows a sharp drop in religious activities, including at Christmastime. The biggest change in both countries is in TV-watching, which decreased in Poland, increased in the U.S. at Christmas. Americans now spend more time during Christmas Week with non-resident family members; the social nature of Christmas in Poland changed little relative to a comparison week. Christmas in the U.S. has essentially become a secular public holiday, a focal point for spending time with friends and family. Time use over Christmas in Poland has moved in the same direction.\n \n That is from a new NBER working paper by Michal Myck and Daniel S. Hamermesh.\n\n The post How does time allocation change during Xmas season? appeared first on Marginal REVOLUTION .",
+      "fetched_at": "2026-12-15T15:25:06Z"
+    },
+    {
+      "id": "https://marginalrevolution.com/marginalrevolution/2026/12/is-there-a-serious-cost-benefit-study-of-recent-sports-gambling.html",
+      "title": "Is there a serious cost-benefit study of recent sports gambling?",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/is-there-a-serious-cost-benefit-study-of-recent-sports-gambling.html?utm_source=rss&utm_medium=rss&utm_campaign=is-there-a-serious-cost-benefit-study-of-recent-sports-gambling",
+      "published": "2026-12-15T01:37:56Z",
+      "source": "Marginal Revolution",
+      "author": "Tyler Cowen",
+      "lang": "en",
+      "tags": [
+        "经济学",
+        "商业评论"
+      ],
+      "type": "blog",
+      "raw_text": "Basically not. Here is GPT , you can try the same prompt on Claude. Worth doing, no? There should be much higher returns in the economics profession for doing this work, as it is obviously an issue of importance today.\n\n The post Is there a serious cost-benefit study of recent sports gambling? appeared first on Marginal REVOLUTION .",
+      "fetched_at": "2026-12-15T15:25:06Z"
+    },
+    {
+      "id": "https://marginalrevolution.com/marginalrevolution/2026/12/incentives-matter-4.html",
+      "title": "Incentives matter",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/incentives-matter-4.html?utm_source=rss&utm_medium=rss&utm_campaign=incentives-matter-4",
+      "published": "2026-12-14T19:25:57Z",
+      "source": "Marginal Revolution",
+      "author": "Tyler Cowen",
+      "lang": "en",
+      "tags": [
+        "经济学",
+        "商业评论"
+      ],
+      "type": "blog",
+      "raw_text": "People think of cattle rustling as a relic of the Wild West. With the U.S. herd down to 86.2 million head, the fewest since 1951, and beef prices at a record, it’s flourishing. Ground beef hit $6.92 a pound in August, making a pasture full of bred cows a pasture full of money.\n\n Last year the special rangers of the Texas and Southwestern Cattle Raisers Association recovered $12.9 million in stolen cattle and ranch property, nearly four times what they recovered in 2020. This spring, Kansas made stealing a cow a felony no matter what she is worth, while Colorado passed a law ordering its brand inspectors to hand reports of stolen cattle to the police within 24 hours.\n\n By Mark Robichaux, the WSJ article is interesting throughout. The header is Thieves Are Getting Better at Stealing Cows. The Getaway Still Needs Work. \n\n The post Incentives matter appeared first on Marginal REVOLUTION .",
+      "fetched_at": "2026-12-15T15:25:06Z"
+    },
     {
       "id": "https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-590.html",
       "title": "Monday assorted links",
@@ -12398,152 +12544,6 @@
       "type": "blog",
       "raw_text": "1. Competitive market behavior with LLMs? \n\n 2. Prophets of the Marginal Revolution .\n\n 3. The university after AI .\n\n 4. Which African nations are spending on education? \n\n 5. @mattyglesias: In an all-or-nothing scenario, bond interest rates would go to the moon. Why lend money at 5% (or whatever) if the two options are not being repaid and stocks going through the roof? \n\n 6. David Schleicher on how property taxes are evolving, underrated yet important ideas . Good sequence.\n\n 7. I just bought the new China Mieville book .\n\n The post Wednesday assorted links appeared first on Marginal REVOLUTION .",
       "fetched_at": "2026-09-16T16:56:39Z"
-    },
-    {
-      "id": "https://marginalrevolution.com/marginalrevolution/2026/09/very-good-news.html",
-      "title": "Very good news",
-      "link": "https://marginalrevolution.com/marginalrevolution/2026/09/very-good-news.html?utm_source=rss&utm_medium=rss&utm_campaign=very-good-news",
-      "published": "2026-09-16T13:12:00Z",
-      "source": "Marginal Revolution",
-      "author": "Tyler Cowen",
-      "lang": "en",
-      "tags": [
-        "经济学",
-        "商业评论"
-      ],
-      "type": "blog",
-      "raw_text": "Michael Kremer picked as World Bank chief economist (Bloomberg). Here are many many previous MR posts on Kremer , of course Alex also worked with him on Operation Warp Speed.\n\n The post Very good news appeared first on Marginal REVOLUTION .",
-      "fetched_at": "2026-09-16T16:56:39Z"
-    },
-    {
-      "id": "https://www.lennysnewsletter.com/p/muse-review-the-personal-ai-agent",
-      "title": "Muse review: The personal AI agent that gets consumer UX right",
-      "link": "https://www.lennysnewsletter.com/p/muse-review-the-personal-ai-agent",
-      "published": "2026-09-16T12:02:14Z",
-      "source": "Lenny's Newsletter",
-      "author": "Lenny Rachitsky",
-      "lang": "en",
-      "tags": [
-        "产品",
-        "增长",
-        "访谈"
-      ],
-      "type": "interview",
-      "raw_text": "I spent a few hours putting Meta s Muse, its new personal AI agent, through a real first-pass test: onboarding, calendar management, goal setting, a one-shot family morning newsletter, browser-based shopping, and the animated avatar that honestly surprised me.\n Listen or watch on YouTube , Spotify , or Apple Podcasts \n\n What you ll learn: Why Muse is the best-designed personal agent I ve tested, and what specifically made it feel that way \n\n The one-shot family PDF Muse produced that Claude and Codex never quite nailed \n\n How Muse s permission model works, and why it s different from every other agent I ve used \n\n Why I set up a sleep training goal in Muse, and what it revealed about agent tone \n\n The activity feed feature I immediately wished Codex and Claude Code had \n\n Where Muse failed, and what it says about the limits of this category right now \n\n The animated avatar decision that showed me what top-of-craft AI product design actually looks like \n\n Brought to you by: \n\n Optimizely Your AI agent orchestration platform for marketing and digital teams\n OpenArt An all-in-one AI creation platform for images, videos, music, audio, and more\n \n In this episode, we cover: ( 00:00 ) What Muse is and who it s actually built for\n ( 04:41 ) Signing in and the onboarding flow\n ( 07:16 ) The activity feed and its task lineage\n ( 08:24 ) First real task: managing the family calendar and deleting soccer practice\n ( 09:48 ) Requesting a morning newsletter PDF\n ( 14:29 ) The personalized news feed and how I set it up\n ( 16:05 ) The Ideas feature as an out-of-the-box prompt library\n ( 17:10 ) Setting up personal goals (water, shoes, and sleep training)\n ( 21:40 ) Library: documents, websites, images, videos, and podcasts\n ( 23:11 ) Quick recap and what I love\n ( 23:56 ) Activity feed design deep dive: tool calls and step-by-step lineage\n ( 25:18 ) How Muse handles permissions\n ( 26:12 ) The animated avatar: Polly becomes Slime, the teal dragon\n ( 29:34 ) Browser use test: shopping for New Balance 9060s (not great)\n ( 31:15 ) Browser use test 2: buying IMAX tickets for The Odyssey (much better)\n ( 33:34 ) TL;DR and what I ll actually use Muse for going forward\n \n Tools referenced: Muse: https://muse.ai/ \n Stripe Link (payment method featured in Muse): https://link.com \n 1Password (future Muse integration mentioned): https://1password.com \n OpenClaw (Claire s previous personal agent setup): https://openclaw.ai/ \n Grok Bot (Grok-based agent from prior stack): https://x.ai/news/introducing-grok-bot \n Codex (OpenAI coding agent, comparison point): https://openai.com/codex \n NotebookLM (Google, comparison to Muse s podcast generation): https://notebooklm.google.com \n \n Where to find Claire Vo: ChatPRD: https://www.chatprd.ai/ \n Website: https://clairevo.com/ \n LinkedIn: https://www.linkedin.com/in/clairevo/ \n X: https://x.com/clairevo \n \n Production and marketing by https://penname.co/ . For inquiries about sponsoring the podcast, email jordan@penname.co.",
-      "fetched_at": "2026-09-16T16:56:40Z"
-    },
-    {
-      "id": "https://marginalrevolution.com/marginalrevolution/2026/09/what-regulatory-capture-actually-looks-like.html",
-      "title": "What Regulatory Capture Actually Looks Like",
-      "link": "https://marginalrevolution.com/marginalrevolution/2026/09/what-regulatory-capture-actually-looks-like.html?utm_source=rss&utm_medium=rss&utm_campaign=what-regulatory-capture-actually-looks-like",
-      "published": "2026-09-16T11:16:50Z",
-      "source": "Marginal Revolution",
-      "author": "Tyler Cowen",
-      "lang": "en",
-      "tags": [
-        "经济学",
-        "商业评论"
-      ],
-      "type": "blog",
-      "raw_text": "It s amazing how a theory can take over a brain. Consider the idea that people believe what serves their interests. As heuristics go, it s a good one. I use it all the time. Yet when Dario Amodei says AI is dangerous, perhaps even an extinction risk, some people conclude he must be running a marketing campaign. That is stupid. Which is more likely, that a useful heuristic sometimes misfires or that our product might kill you is a clever way to sell it? Death threats are a poor marketing strategy.\n\n We also have plenty of evidence that the fears of AI experts are sincere. Amodei , Altman and Musk were all publicly warning about AI risk long before they had AI companies to promote. The worry runs well beyond the executive suite ; rank and file researchers share it. And it extends outside the industry altogether, to computer scientists with no product to sell, among them Nobel laureate Geoffrey Hinton . Hinton left a high-paying job at Google precisely so he could speak out and Hinton is not in a Berkeley polycule with Eliezer Yudkowsky, at least as far as I know. Whatever else you may say about the belief that AI presents a serious risk, plenty of AI researchers believe it sincerely.\n\n Similarly, when Amodei recently proposed to slow the pace and install independent safety teams at AI companies many people jumped to the conclusion that this was regulatory capture. Sorry, but no, that theory doesn t make sense. To see why, we should review the theory of regulatory capture.\n\n Regulatory capture came out of the political science literature especially Marver Bernstein s 1955 classic, Regulating Business by Independent Commission . Bernstein argues for a regulatory life cycle: Gestation, Youth, Maturity, Old Age. A scandal brings a bureaucracy into existence—or gives an existing one new powers. The public’s attention, like Sauron’s eye, fixes on the issue of the day: something must be done. The thalidomide scandal, for example, helped establish the modern FDA.\n\n Gestation gives way to a youthful burst of reform and the do-gooders come to Washington ready to battle the industry. Inevitably, however, the public’s eye looks elsewhere. But the industry never looks away. It lobbies Congress, hires former regulators, trains future ones, and supplies much of the information the agency needs. As the agency matures, accommodation replaces confrontation. By old age, the regulator has become the industry’s protector. The classic example is the ICC, created to regulate the railroads but it eventually came to shield them from competition from the trucking industry.\n\n Notice that classic regulatory capture takes time, it s a process of erosion rather than a battle, it happens in the shadows, in the backrooms, away from the public s eye. As Culpepper argues in Quiet Politics and Business Power , business power goes down as political salience goes up. Regulatory capture and lobbying does a good job explaining why roasting coffee beans was defined as domestic manufacturing , thereby lowering Starbuck s tax rate by 2%. It does less well at explaining big cross-industry issues the public cares about such as environmental regulation or race and gender discrimination regulation . Finally, don t confuse capture with firms making the best of a bad situation. Philip Morris supported the 2009 Tobacco Control Act not because FDA regulation was Philip Morris s unconstrained ideal but because it knew regulation was coming and it wanted a seat at the table to nudge the rules in its favor. That s ordinary political bargaining—or rent-seeking—not evidence that the regulator has been captured.\n\n Now let s evaluate Amodei s call for regulation in light of regulatory capture theory. AI regulation is in gestation. Public attention is fixed on the industry, and much of that attention is hostile. The big profits in AI lie in automating work, and job loss is a much more salient fear than extinction. AI politics is now loud precisely the environment in which Culpepper predicts business power will be weakest. A mature industry can bend regulation to its purposes through revolving doors, longstanding relationships and obscure rulemaking. An industry under Sauron s eye has much less power and faces much greater risk that politics will bend regulation to its purposes. Political actors are eager for an excuse to redistribute AI rents away from capitalists and toward favored groups ( ala Peltzman ).\n\n Regulation will reduce AI profits. That doesn t prove that every rule Amodei favors is innocent of self-interest, an absurd proposition. I suspect that Amodei s ideal may be something like a single regulated AI monopoly—safe and reasonable profitable, like the old AT&T. But that s not the profit maximizing outcome. If transformative AI can capture even a fraction of the enormous labor market the world s biggest market laissez-faire would mean vastly greater profits. Amodei may simply prefer a smaller fortune and a safer world. That is perfectly consistent with self-interest playing a role; it is not consistent with the bastardized theory that profit maximization is the only thing that matters or that capture is universal.\n\n Go ahead: argue that Amodei and other AI experts are wrong about AI risk. Ask whether his proposals favor Anthropic. But calling “our product might kill you” a clever marketing and regulatory-capture strategy isn’t sophisticated analysis. The facts don t fit regulatory capture theory and trying to make them fit requires epistemically painful Ptolemaic epicycles. Even a dull Ockham’s razor cuts through that story to the obvious alternative: Amodei actually believes what he’s saying. \n\n The post What Regulatory Capture Actually Looks Like appeared first on Marginal REVOLUTION .",
-      "fetched_at": "2026-09-16T11:35:51Z"
-    },
-    {
-      "id": "https://cowenconvos.libsyn.com/annie-lowrey-on-the-time-tax-fraud-and-rationing-by-paperwork",
-      "title": "Annie Lowrey on the Time Tax, Fraud, and Rationing by Paperwork",
-      "link": "https://cowenconvos.libsyn.com/annie-lowrey-on-the-time-tax-fraud-and-rationing-by-paperwork",
-      "published": "2026-09-16T11:06:00Z",
-      "source": "Conversations with Tyler",
-      "author": "Tyler Cowen",
-      "lang": "en",
-      "tags": [
-        "深度访谈",
-        "经济学"
-      ],
-      "type": "interview",
-      "raw_text": "Annie Lowrey's new book, The Time Tax , argues that the most regressive levy in American life is the hours each of us must spend on hold, in waiting rooms, and filling out forms a competent state would have pre-filled — roughly fifty a year on average, and far more if you're poor. Tyler spends much of this conversation pressing the opposite case, asking whether that bureaucracy is quietly serving a useful purpose by rationing knee surgeries that don't work, deterring fraud, or screening for immigrants with gumption.\n So Tyler and Annie hash it out over an hour, covering why TANF and other welfare programs are the worst offenders, the political economy of submerged benefits like the child tax credit, whether the postal service should be zeroed out over ten years the way Denmark did, whether the government should be nudging people out of rural areas, lessons from the COVID unemployment fraud, areas where the time tax is flat instead of regressive, which private sector time taxes are most onerous, whether AI agents will pay these taxes for us within five years, the logic of easy benefits plus randomized harsh audits, the case for less federalism, whether voting should be easier or harder, how the UBI studies changed her priors, where you can find the best moss in the world, her favorite example of Brutalist architecture, tattoos as permanent ephemera, Christianity's role in liberalism and the post-Christian right, how reporting beats tourism, the time tax of friendship, what she'll learn next, and more.\n Read a transcript enhanced with helpful links, or watch the full video on YouTube.\n Recorded September 1st, 2026.\n Other ways to connect\n Follow us on X and Instagram \n Follow Tyler on X\n Follow Annie on X\n Sign up for our newsletter \n Join our Discord \n Email us: cowenconvos@mercatus.gmu.edu \n Learn more about Conversations with Tyler and other Mercatus Center podcasts here .\n Timestamps:\n 00:00:00 - Intro\n 00:00:58 - On taxing our time\n 00:19:47 - On private-sector time taxes \n 00:22:57 - On AI eliminating paperwork\n 00:25:03 - On immigration as a filter\n 00:28:49 - On reducing fraud\n 00:33:03 - On federalizing bureaucracy\n 00:35:12 - On breaking up New York\n 00:36:25 - On making voting easy\n 00:38:28 - On updating universal basic income\n 00:41:29 - On banning exotic pets\n 00:42:13 - On deserts and moss\n 00:43:18 - On beautiful brutalism\n 00:43:50 - On tattoo culture\n 00:44:38 - On Christianity after Christianity\n 00:48:29 - On escaping the global monoculture\n 00:51:42 - On the time tax of friendship\n 00:54:49 - On what comes next\n 00:55:43 - Outro",
-      "fetched_at": "2026-09-16T11:35:55Z"
-    },
-    {
-      "id": "https://stratechery.com/2026/salesforce-ai-force-agents-as-ui-the-race-to-headless",
-      "title": "Salesforce AI Force, Agents as UI, The Race to Headless",
-      "link": "https://stratechery.com/2026/salesforce-ai-force-agents-as-ui-the-race-to-headless/",
-      "published": "2026-09-16T10:18:04Z",
-      "source": "Stratechery",
-      "author": "Ben Thompson",
-      "lang": "en",
-      "tags": [
-        "战略",
-        "科技商业"
-      ],
-      "type": "blog",
-      "raw_text": "Salesforce is abandoning UI as a moat, which is a very smart move because it's disappearing for everyone.",
-      "fetched_at": "2026-09-16T11:35:51Z"
-    },
-    {
-      "id": "https://colossus.com/episode/the-outsider",
-      "title": "Michael Moritz - Lessons From 40 Years of Investing and Writing - [Invest Like the Best, EP.491]",
-      "link": "https://colossus.com/episode/the-outsider/",
-      "published": "2026-09-16T08:00:00Z",
-      "source": "Invest Like the Best",
-      "author": "Patrick O'Shaughnessy",
-      "lang": "en",
-      "tags": [
-        "深度访谈",
-        "投资",
-        "公司分析"
-      ],
-      "type": "interview",
-      "raw_text": "Michael Moritz led Sequoia Capital for nearly two decades and backed some of the defining companies of the internet era. \n\n In his new memoir, Ausländer, he turns his attention to his own family, Jewish refugees who fled Nazi Germany and rebuilt their lives in Wales. \n\n We discuss the imprint his parents left on him, the method he used for decades of asking founders about their childhoods and the Time profile that ended his relationship with Steve Jobs. \n\n We also also cover Lee Iacocca, why Don Valentine hired him, Alex Ferguson's approach to managing players, Elon Musk, and why Mike still struggles to feel proud of anything he has done.\n\n Please enjoy my conversation with Michael Moritz.\n\n For the full show notes, transcript, and links to mentioned content, check out the episode page ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠here⁠⁠⁠⁠⁠ . \n\n ----- \n\n Become a Colossus member to get our quarterly print magazine and private audio experience, including exclusive profiles and early access to select episodes. Subscribe at ⁠colossus.com/subscribe⁠ .\n\n ----- \n\n ⁠Ramp’s⁠ mission is to help companies manage their spend in a way that reduces expenses and frees up time for teams to work on more valuable projects. Go to ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ ⁠ ⁠ramp.com/invest⁠⁠ to sign up for free and get a $250 welcome bonus. \n\n ----- \n\n Trusted by thousands of businesses, ⁠Vanta⁠ continuously monitors your security posture and streamlines audits so you can win enterprise deals and build customer trust without the traditional overhead. Invest Like the Best listeners get a special offer of $1,000 off Vanta when you go to ⁠vanta.com/invest⁠ . \n\n ----- \n\n WorkOS⁠ is the infrastructure B2B and AI-native companies use to sell to enterprise. It covers everything enterprise security requires: SSO, SCIM, RBAC, Audit Logs, AI governance, and more. Trusted by 2,000+ fast-growing companies, including OpenAI, Anthropic, Cursor, and Vercel. \n\n ----- \n\n Rogo is the AI platform for finance. They're building agents for Wall Street that are trained to understand how bankers and investors actually do work: from diligence and modeling, to turning analysis into deliverables. To learn more, visit rogo.ai/invest . \n\n ----- \n\n ⁠Ridgeline⁠ has built a complete, real-time, modern operating system for investment managers. It handles trading, portfolio management, compliance, customer reporting, and much more through an all-in-one real-time cloud platform. Visit ⁠ ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ridgeline.ai⁠ . \n\n ----- \n\n Editing and post-production work for this episode was provided by The Podcast Consultant . \n\n Timestamps: \n\n (00:00:00) Welcome to Invest Like The Best\n\n (00:02:16) Where Does One Person End?\n\n (00:11:15) The State of the World Today\n\n (00:15:08) The Unlived Life of Parents\n\n (00:17:33) Lee Iacocca, Eternal Outsider\n\n (00:21:03) His Most Revealing Question\n\n (00:26:03) Resisters, the Silent, and Collabos\n\n (00:33:30) The Profile of Steve Jobs\n\n (00:38:04) Frank Auerbach's Total Obsession\n\n (00:41:04) Why Don Valentine Hired Michael\n\n (00:46:44) Building Sequoia\n\n (00:49:49) What Michael Learned from Alex Ferguson\n\n (00:52:57) The Great Man Theory\n\n (01:00:36) Defining Extraordinary Writing\n\n (01:03:40) Stepping Back From Sequoia\n\n (01:06:54) A Philosophy of Parenting\n\n (01:09:00) The Next Book: Iran\n\n (01:11:44) The Kindest Thing",
-      "fetched_at": "2026-10-29T09:59:02Z"
-    },
-    {
-      "id": "https://marginalrevolution.com/marginalrevolution/2026/09/the-economics-of-cyber-risk.html",
-      "title": "The economics of cyber risk",
-      "link": "https://marginalrevolution.com/marginalrevolution/2026/09/the-economics-of-cyber-risk.html?utm_source=rss&utm_medium=rss&utm_campaign=the-economics-of-cyber-risk",
-      "published": "2026-09-16T07:30:24Z",
-      "source": "Marginal Revolution",
-      "author": "Tyler Cowen",
-      "lang": "en",
-      "tags": [
-        "经济学",
-        "商业评论"
-      ],
-      "type": "blog",
-      "raw_text": "From Aniket Baksy and Daniele Caratelli , here is part of the abstract:\n\n Because larger firms are more attractive targets but also invest more in protection, the model generates an inverse-U relationship between firm size and attack risk, consistent with the data. Introducing cyber risk reduces firm entry by 3.6 percent, aggregate productivity by 0.6 percent, and total output by 1.8 percent. These effects arise from general equilibrium adjustments in entry, firm size, and spillovers that are absent in typical partial-equilibrium analyses. Policy responses differ sharply: appropriately designed subsidies and minimum cybersecurity requirements can raise aggregate output, while bailouts reduce it.\n \n Note this is not a paper about AI. But it may help us develop estimates of the future costs of AI cyberattacks. We need much more effort in this direction, and I hope this subfield rises in status rapidly.\n\n The post The economics of cyber risk appeared first on Marginal REVOLUTION .",
-      "fetched_at": "2026-09-16T11:35:51Z"
-    },
-    {
-      "id": "https://marginalrevolution.com/marginalrevolution/2026/09/when-discussing-ai-policy-start-with-china.html",
-      "title": "When discussing AI policy, start with China",
-      "link": "https://marginalrevolution.com/marginalrevolution/2026/09/when-discussing-ai-policy-start-with-china.html?utm_source=rss&utm_medium=rss&utm_campaign=when-discussing-ai-policy-start-with-china",
-      "published": "2026-09-16T04:58:51Z",
-      "source": "Marginal Revolution",
-      "author": "Tyler Cowen",
-      "lang": "en",
-      "tags": [
-        "经济学",
-        "商业评论"
-      ],
-      "type": "blog",
-      "raw_text": "Whatever your ideas for regulating AI, I say start with China. Do not put China as an afterthought at the end of your proposal, mentioned in a vague wish that something good ought to happen and that maybe the future of humanity can be secured.\n\n During the 2023 U.S.-China nuclear talks, America proposed missile-launch notifications, a nuclear crisis hotline, and processes to limit the use of outer space for military conflict. China declined all of those. Blame the U.S. if you wish (do we always keep our word?), but that is what happened.\n\n China also broke off meaningful arms control talks . You may think it is their right to play catch-up, and to be cynical of our motives, but that is what happened.\n\n How well did China exchange timely information about Covid, and cooperate with stopping its initial spread?\n\n Get the picture?\n\n If you start with China in your discussion, you will end up with sensible proposals before getting too caught up in your moods of the day. If you are reading proposals or for that matter tweets for AI regulation, and the writer does not deal with these China issues in a forthright and very specific manner, you should be very suspicious indeed.\n\n Here is Ezra and Matt Sheehan, discussing related issues (NYT).\n\n The post When discussing AI policy, start with China appeared first on Marginal REVOLUTION .",
-      "fetched_at": "2026-09-16T11:35:51Z"
-    },
-    {
-      "id": "https://sv101.fireside.fm/264",
-      "title": "E251｜推理芯片之战：聊聊Groq、Cerebras与OpenAI三大路径与Bill Dally的设计哲学",
-      "link": "https://sv101.fireside.fm/264",
-      "published": "2026-09-16T00:00:00Z",
-      "source": "硅谷101",
-      "author": "陈茜",
-      "lang": "zh",
-      "tags": [
-        "深度访谈",
-        "科技商业"
-      ],
-      "type": "interview",
-      "raw_text": "过去几年，推理消耗的Token爆炸式增长，Token经济随之成型，推理专用芯片也持续升温：去年年底，英伟达以约200亿美元对AI芯片初创公司Groq进行“收购”（acqui-hire）；做晶圆级“大芯片”的Cerebras今年6月IPO，市值达到670亿美元；OpenAI联手博通，推出了首款自研推理芯片Jalapeño，从设计到流片仅用了9个月——加上我们之前聊过的谷歌TPU，推理芯片牌桌上的玩家越来越多。\n\n这场推理芯片大战中，各家真正比拼的是什么？为什么走向了不同的技术路径？推理芯片未来又会向什么方向收敛？\n\n本期硅谷101，我们请来两位AI芯片创业者，逐一拆解这些热门推理芯片在技术路径上的取舍与得失。其中嘉宾Mark是英伟达首席科学家Bill Dally的学生。Bill Dally是现代GPU并行架构最重要的奠基者之一。我们也借由Mark的视角，去了解这位芯片大师是如何思考问题和看待创新的。\n\n 【主播】 \n\n泓君，硅谷101创始人，播客主理人\n\n 【嘉宾】 \n\nMark，AI芯片创业者\n\n徐子扬，AI芯片创业者\n\n 【你将听到】 \n\n Groq、Cerebras技术路线 \n\n04:17 为什么训练看算力，推理看带宽\n\n14:13 SRAM、DRAM、HBM的优劣\n\n16:39 Groq和Cerebras的技术路径选择\n\n19:34 Groq：确定性、静态编译调度，动态性不足\n\n25:18 Cerebras 的软肋：良率、成本与系统适配\n\n32:32 英伟达为什么要acqui-hire Groq\n\n33:58 “推理时代，Cuda一定会被绕过”\n\n 推理时代芯片护城河 \n\n39:19 两位芯片创业者的SRAM推理芯片方案\n\n41:07 最重要的指标：速度、性价比、耗电量\n\n44:25 速度越快，AI越聪明\n\n49:04 面对模型迭代，抓住“不变量”\n\n54:15 消失的算力：为何芯片利用率跑不满\n\n58:27 芯片设计全流程：需求、架构、RTL、验证、后端、流片、封装测试、良率、交付\n\n01:01:16 国内优势：供应链+基础设施+开源生态\n\n01:03:17 创业者做芯片，如何和模型厂商竞争\n\n Bill Dally芯片设计哲学 \n\n01:05:17 为未来AI补齐强逻辑\n\n01:09:40 “一切围绕局部性展开”\n\n01:11:43 跳出local minimum，必须想清楚牺牲什么\n\n01:13:03 Bill给学生的创业建议\n\n01:14:47 亚马逊的工程哲学\n\n OpenAI自研推理芯片解析 \n\n01:17:30 Jalapeño：通用芯片，低能耗，9个月流片\n\n01:20:10 选择HBM4，不缺钱，但缺电\n\n01:24:15 SRAM优势还能保持多久\n\n01:27:03 芯片内异构，暗硅，另一种路径\n\n 【硅谷101年会来了，线下见】 \n\n10月10日—11日，我们将在【硅谷】举办Alignment 2026年度大会，从大模型、Agent、机器人到AI Infra，从实验室里的突破，到真实世界的商业化，我们直击AI变化最剧烈的前沿。 来自OpenAI、Anthropic、NVIDIA、Meta、Google DeepMind、SemiAnalysis、Cerebras等公司的研究者、创业者与投资人将齐聚现场，分享正在发生的机遇和挑战。 \n\n 报名链接 \n\n 【相关阅读和名词解释】 \n\n 挑战GPU、绕过HBM，深挖史上最大芯片背后的Cerebras \n\n 谷歌TPU能撼动英伟达吗？前TPU工程师首次揭秘 \n\n Prefill / Decode： 大模型推理的两个阶段。Prefill（预填充）一次性并行处理完整输入提示词，生成KV缓存和第一个Token，是计算密集型，瓶颈在算力；Decode（解码）基于KV缓存逐个自回归生成后续Token，是内存带宽密集型，每生成一个词都要把整个模型权重从存储读到计算单元。\n\n KV Cache（键值缓存）： 是注意力机制中的中间计算结果，避免每次生成新Token时重复计算历史Token的键值向量。当新请求与之前处理过的内容有相同前缀时，可直接复用已有KV Cache，称为“缓存命中”。\n\n Attention / FFN： Transformer架构的两个核心模块。Attention（注意力机制）负责“找关系”，让每个Token关注序列中其他Token的信息，参数量较小但计算模式随上下文长度变化。FFN（前馈网络）负责“加工信息”，独立处理每个Token，参数量极大，是模型静态权重的主要部分。\n\n SRAM / DRAM / HBM： SRAM用6个晶体管存1bit，延迟仅0.3-3ns，带宽性价比极高，但容量极小。DRAM用1晶体管+1电容，容量大、成本低，但延迟50-100ns且需刷新。HBM本质是3D堆叠的DRAM，通过超宽总线实现高带宽，容量较大但成本高，且市场上极度缺货。\n\n Kernel（算子）： 连接AI算法与芯片硬件的“翻译官”，将矩阵乘法、注意力等算法操作转化为硬件可执行的指令。算子开发属于内核级编程，直接决定模型的推理速度、能耗和芯片兼容性。\n\n 系统级异构： 指在系统层面组合不同类型的计算芯片（如GPU、SRAM推理芯片、专用加速器），用最合适的硬件做对应部分的应用，而非用一颗芯片包揽所有工作。OpenAI Jalapeño则选择将异构收进单颗芯片内部。\n\n 流片（Tape Out）： 指芯片设计完成后，将电路版图数据交给晶圆厂进行实际制造的过程。晶圆厂据此制作掩模（Mask），再通过光刻等工序生产芯片。流片成本极高，先进制程一次可达数百万美元，且若设计有误，整批芯片可能报废。\n\n 【硅谷101听友群】 \n\n在这里，和同好一起深聊科技、商业与未来，期待你的声音，也期待更多有趣的讨论。\n\n扫码加入，即刻相遇！\n\n 【监制】 \n\n泓君\n\n 【后期】 \n\nAmei\n\n 【运营】 \n\n朱婕\n\n 【BGM】 \n\nStill Waiting For You STEMS INSTRUMENTS - Wave Saver\n\nSeven Daughters - Fabien Tell\n\nReclaim - Megan \n\n 【在这里找到我们】 \n\n公众号：硅谷101\n\n收听渠道：Apple Podcast｜Spotify｜小宇宙｜喜马拉雅｜蜻蜓FM｜荔枝FM｜网易云音乐｜QQ音乐\n\n其他平台：YouTube｜Bilibili 搜索「硅谷101播客」\n\n联系我们： podcast@sv101.net \n Special Guests: Mark and 徐子扬.",
-      "fetched_at": "2026-09-16T04:50:38Z"
     }
   ]
 }
