@@ -112,51 +112,51 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-15 15:25 UTC*
+*更新于 2026-12-16 08:34 UTC*
+
+**[*Google on the Brink*](https://marginalrevolution.com/marginalrevolution/2026/12/google-on-the-brink.html?utm_source=rss&utm_medium=rss&utm_campaign=google-on-the-brink)**  
+`Tyler Cowen` · 刚刚  
+
+**[Where do the very talented women end up?](https://marginalrevolution.com/marginalrevolution/2026/12/where-do-the-very-talented-women-end-up.html?utm_source=rss&utm_medium=rss&utm_campaign=where-do-the-very-talented-women-end-up)**  
+`Tyler Cowen` · 2 小时前  
+
+**[OpenAI's Skydive feels like the future](https://www.platformer.news/openais-skydive-feels-like-the-future/)**  
+`Casey Newton` · 6 小时前  
+
+**[I want your feedback](https://www.lennysnewsletter.com/p/we-want-your-feedback)**  
+`Lenny Rachitsky` · 12 小时前  
+
+**[Why Chicago was beautiful? (from my email)](https://marginalrevolution.com/marginalrevolution/2026/12/why-chicago-was-beautiful-from-my-email.html?utm_source=rss&utm_medium=rss&utm_campaign=why-chicago-was-beautiful-from-my-email)**  
+`Tyler Cowen` · 12 小时前  
+
+**[Tuesday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-599.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-599)**  
+`Tyler Cowen` · 15 小时前  
 
 **[Google is cooking: Inside DeepMind’s non-stop push to win the frontier](https://www.lennysnewsletter.com/p/google-is-cooking)**  
-`Lenny Rachitsky` · 1 小时前  
+`Lenny Rachitsky` · 19 小时前  
 
 **[Modal CEO Erik Bernhardsson: "You need a little disrespect for reality"](https://www.generalist.com/p/modal-ceo-erik-bernhardsson-you-need)**  
-`Mario Gabriele` · 2 小时前  
+`Mario Gabriele` · 19 小时前  
 
 **[Todd Combs on Learning From Buffett, Backing Anthropic, and Rebuilding What America Outsourced - [Invest Like the Best, EP.505]](https://colossus.com/episode/the-price-of-certainty/)**  
-`Patrick O'Shaughnessy` · 2 小时前  
+`Patrick O'Shaughnessy` · 19 小时前  
 
 **[My 2027 AI Prediction: Old Drugs, New Breakthrough Treatments](https://marginalrevolution.com/marginalrevolution/2026/12/my-2027-ai-prediction-old-drugs-new-breakthrough-treatments.html?utm_source=rss&utm_medium=rss&utm_campaign=my-2027-ai-prediction-old-drugs-new-breakthrough-treatments)**  
-`Tyler Cowen` · 3 小时前  
+`Tyler Cowen` · 20 小时前  
 
 **[The Lakers RSN Deal, The MLB Lockout](https://stratechery.com/2026/the-lakers-rsn-deal-the-mlb-lockout/)**  
-`Ben Thompson` · 4 小时前  
+`Ben Thompson` · 21 小时前  
 
 **[Los Angeles in the late 1980s](https://marginalrevolution.com/marginalrevolution/2026/12/los-angeles-in-the-late-1980s.html?utm_source=rss&utm_medium=rss&utm_campaign=los-angeles-in-the-late-1980s)**  
-`Tyler Cowen` · 7 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[How does time allocation change during Xmas season?](https://marginalrevolution.com/marginalrevolution/2026/12/how-does-time-allocation-change-during-xmas-season.html?utm_source=rss&utm_medium=rss&utm_campaign=how-does-time-allocation-change-during-xmas-season)**  
-`Tyler Cowen` · 9 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[Is there a serious cost-benefit study of recent sports gambling?](https://marginalrevolution.com/marginalrevolution/2026/12/is-there-a-serious-cost-benefit-study-of-recent-sports-gambling.html?utm_source=rss&utm_medium=rss&utm_campaign=is-there-a-serious-cost-benefit-study-of-recent-sports-gambling)**  
-`Tyler Cowen` · 13 小时前  
-
-**[Incentives matter](https://marginalrevolution.com/marginalrevolution/2026/12/incentives-matter-4.html?utm_source=rss&utm_medium=rss&utm_campaign=incentives-matter-4)**  
-`Tyler Cowen` · 19 小时前  
-
-**[Monday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-590.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-590)**  
-`Tyler Cowen` · 22 小时前  
-
-**[🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide](https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how)**  
-`Lenny Rachitsky` · 23 小时前  
-
-**[AI Computers](https://stratechery.com/2026/ai-computers/)**  
-`Ben Thompson` · 1 天前  
-
-**[How AI can revolutionize historical research](https://marginalrevolution.com/marginalrevolution/2026/12/how-ai-can-revolutionize-historical-researc.html?utm_source=rss&utm_medium=rss&utm_campaign=how-ai-can-revolutionize-historical-researc)**  
 `Tyler Cowen` · 1 天前  
 
-**[20VC: Inside Creandum: The Inner Workings of Europe's Leading Fund \| Why Tripling Revenue Is No Longer Enough \| Why Tranched Rounds are a Ponzi Scheme \| Are Moats Dead in AI & Is Kingmaking Real with Peter Specht](https://thetwentyminutevc.libsyn.com/20vc-inside-creandum-the-inner-workings-of-europes-leading-fund-why-tripling-revenue-is-no-longer-enough-why-tranched-rounds-are-a-ponzi-scheme-are-moats-dead-in-ai-is-kingmaking-real-with-peter-specht)**  
-`Harry Stebbings` · 1 天前  
-
-**[There is a teen mental health recovery in the UK as well](https://marginalrevolution.com/marginalrevolution/2026/12/there-is-a-teen-mental-health-recovery-in-the-uk-as-well.html?utm_source=rss&utm_medium=rss&utm_campaign=there-is-a-teen-mental-health-recovery-in-the-uk-as-well)**  
-`Tyler Cowen` · 1 天前  
+**[State of AI 2026 : Office Hours with Peter Walker](https://tomtunguz.com/state-of-ai-2026-office-hours/)**  
+`Tomasz Tunguz` · 1 天前  
 
 <!-- POSTS:END -->
