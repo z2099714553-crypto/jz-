@@ -112,51 +112,51 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-16 08:34 UTC*
+*更新于 2026-12-16 19:28 UTC*
 
-**[*Google on the Brink*](https://marginalrevolution.com/marginalrevolution/2026/12/google-on-the-brink.html?utm_source=rss&utm_medium=rss&utm_campaign=google-on-the-brink)**  
-`Tyler Cowen` · 刚刚  
-
-**[Where do the very talented women end up?](https://marginalrevolution.com/marginalrevolution/2026/12/where-do-the-very-talented-women-end-up.html?utm_source=rss&utm_medium=rss&utm_campaign=where-do-the-very-talented-women-end-up)**  
+**[Wednesday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-584.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-584)**  
 `Tyler Cowen` · 2 小时前  
 
+**[Walter Isaacson on Fading Elites, Dark Geniuses, and the Limits of AI](https://cowenconvos.libsyn.com/walter-isaacson-on-fading-elites-dark-geniuses-and-the-limits-of-ai)**  
+`Tyler Cowen` · 7 小时前  
+
+**[Skydive, The Transition Period, Claude Widgets](https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/)**  
+`Ben Thompson` · 8 小时前  
+
+**[*Google on the Brink*](https://marginalrevolution.com/marginalrevolution/2026/12/google-on-the-brink.html?utm_source=rss&utm_medium=rss&utm_campaign=google-on-the-brink)**  
+`Tyler Cowen` · 11 小时前  
+
+**[Where do the very talented women end up?](https://marginalrevolution.com/marginalrevolution/2026/12/where-do-the-very-talented-women-end-up.html?utm_source=rss&utm_medium=rss&utm_campaign=where-do-the-very-talented-women-end-up)**  
+`Tyler Cowen` · 13 小时前  
+
 **[OpenAI's Skydive feels like the future](https://www.platformer.news/openais-skydive-feels-like-the-future/)**  
-`Casey Newton` · 6 小时前  
+`Casey Newton` · 17 小时前  
+
+**[How Would I Redesign My Organization Today?](https://tomtunguz.com/how-would-i-redesign-my-organization-today/)**  
+`Tomasz Tunguz` · 19 小时前  
 
 **[I want your feedback](https://www.lennysnewsletter.com/p/we-want-your-feedback)**  
-`Lenny Rachitsky` · 12 小时前  
+`Lenny Rachitsky` · 23 小时前  
 
 **[Why Chicago was beautiful? (from my email)](https://marginalrevolution.com/marginalrevolution/2026/12/why-chicago-was-beautiful-from-my-email.html?utm_source=rss&utm_medium=rss&utm_campaign=why-chicago-was-beautiful-from-my-email)**  
-`Tyler Cowen` · 12 小时前  
+`Tyler Cowen` · 23 小时前  
 
 **[Tuesday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-599.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-599)**  
-`Tyler Cowen` · 15 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[Google is cooking: Inside DeepMind’s non-stop push to win the frontier](https://www.lennysnewsletter.com/p/google-is-cooking)**  
-`Lenny Rachitsky` · 19 小时前  
+`Lenny Rachitsky` · 1 天前  
 
 **[Modal CEO Erik Bernhardsson: "You need a little disrespect for reality"](https://www.generalist.com/p/modal-ceo-erik-bernhardsson-you-need)**  
-`Mario Gabriele` · 19 小时前  
+`Mario Gabriele` · 1 天前  
 
 **[Todd Combs on Learning From Buffett, Backing Anthropic, and Rebuilding What America Outsourced - [Invest Like the Best, EP.505]](https://colossus.com/episode/the-price-of-certainty/)**  
-`Patrick O'Shaughnessy` · 19 小时前  
+`Patrick O'Shaughnessy` · 1 天前  
 
 **[My 2027 AI Prediction: Old Drugs, New Breakthrough Treatments](https://marginalrevolution.com/marginalrevolution/2026/12/my-2027-ai-prediction-old-drugs-new-breakthrough-treatments.html?utm_source=rss&utm_medium=rss&utm_campaign=my-2027-ai-prediction-old-drugs-new-breakthrough-treatments)**  
-`Tyler Cowen` · 20 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[The Lakers RSN Deal, The MLB Lockout](https://stratechery.com/2026/the-lakers-rsn-deal-the-mlb-lockout/)**  
-`Ben Thompson` · 21 小时前  
-
-**[Los Angeles in the late 1980s](https://marginalrevolution.com/marginalrevolution/2026/12/los-angeles-in-the-late-1980s.html?utm_source=rss&utm_medium=rss&utm_campaign=los-angeles-in-the-late-1980s)**  
-`Tyler Cowen` · 1 天前  
-
-**[How does time allocation change during Xmas season?](https://marginalrevolution.com/marginalrevolution/2026/12/how-does-time-allocation-change-during-xmas-season.html?utm_source=rss&utm_medium=rss&utm_campaign=how-does-time-allocation-change-during-xmas-season)**  
-`Tyler Cowen` · 1 天前  
-
-**[Is there a serious cost-benefit study of recent sports gambling?](https://marginalrevolution.com/marginalrevolution/2026/12/is-there-a-serious-cost-benefit-study-of-recent-sports-gambling.html?utm_source=rss&utm_medium=rss&utm_campaign=is-there-a-serious-cost-benefit-study-of-recent-sports-gambling)**  
-`Tyler Cowen` · 1 天前  
-
-**[State of AI 2026 : Office Hours with Peter Walker](https://tomtunguz.com/state-of-ai-2026-office-hours/)**  
-`Tomasz Tunguz` · 1 天前  
+`Ben Thompson` · 1 天前  
 
 <!-- POSTS:END -->
