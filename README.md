@@ -112,25 +112,34 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-17 01:47 UTC*
+*更新于 2026-12-17 09:52 UTC*
+
+**[That was then, this is now (Cuba fact of the day)](https://marginalrevolution.com/marginalrevolution/2026/12/that-was-then-this-is-now-cuba-fact-of-the-day.html?utm_source=rss&utm_medium=rss&utm_campaign=that-was-then-this-is-now-cuba-fact-of-the-day)**  
+`Tyler Cowen` · 1 小时前  
+
+**[20VC: Will OpenAI Be Acquired by Microsoft or IPO in 2027? \| Meta Blocks Instinct: Who Wins the Agent Wars \| Investment Committee; ClickHouse at $25B, Rogo at $3.75B or Exa at $7B? \| Bitcoin Collapse and Cyber Stocks Surge: Too Late To Buy Cyber?](https://thetwentyminutevc.libsyn.com/20vc-will-openai-be-acquired-by-microsoft-or-ipo-in-2027-meta-blocks-instinct-who-wins-the-agent-wars-investment-committee-clickhouse-at-25b-rogo-at-375b-or-exa-at-7b-bitcoin-collapse-and-cyber-stocks-surge-too-late-to-buy-cyber)**  
+`Harry Stebbings` · 2 小时前  
+
+**[My excellent Conversation with Walter Isaacson](https://marginalrevolution.com/marginalrevolution/2026/12/my-excellent-conversation-with-walter-isaacson.html?utm_source=rss&utm_medium=rss&utm_campaign=my-excellent-conversation-with-walter-isaacson)**  
+`Tyler Cowen` · 4 小时前  
 
 **[AI in science: early insights](https://marginalrevolution.com/marginalrevolution/2026/12/ai-in-science-early-insights.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-in-science-early-insights)**  
-`Tyler Cowen` · 5 小时前  
+`Tyler Cowen` · 13 小时前  
 
 **[Wednesday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-584.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-584)**  
-`Tyler Cowen` · 8 小时前  
-
-**[Walter Isaacson on Fading Elites, Dark Geniuses, and the Limits of AI](https://cowenconvos.libsyn.com/walter-isaacson-on-fading-elites-dark-geniuses-and-the-limits-of-ai)**  
-`Tyler Cowen` · 14 小时前  
-
-**[Skydive, The Transition Period, Claude Widgets](https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/)**  
-`Ben Thompson` · 14 小时前  
-
-**[*Google on the Brink*](https://marginalrevolution.com/marginalrevolution/2026/12/google-on-the-brink.html?utm_source=rss&utm_medium=rss&utm_campaign=google-on-the-brink)**  
 `Tyler Cowen` · 17 小时前  
 
+**[Walter Isaacson on Fading Elites, Dark Geniuses, and the Limits of AI](https://cowenconvos.libsyn.com/walter-isaacson-on-fading-elites-dark-geniuses-and-the-limits-of-ai)**  
+`Tyler Cowen` · 22 小时前  
+
+**[Skydive, The Transition Period, Claude Widgets](https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/)**  
+`Ben Thompson` · 22 小时前  
+
+**[*Google on the Brink*](https://marginalrevolution.com/marginalrevolution/2026/12/google-on-the-brink.html?utm_source=rss&utm_medium=rss&utm_campaign=google-on-the-brink)**  
+`Tyler Cowen` · 1 天前  
+
 **[Where do the very talented women end up?](https://marginalrevolution.com/marginalrevolution/2026/12/where-do-the-very-talented-women-end-up.html?utm_source=rss&utm_medium=rss&utm_campaign=where-do-the-very-talented-women-end-up)**  
-`Tyler Cowen` · 20 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[OpenAI's Skydive feels like the future](https://www.platformer.news/openais-skydive-feels-like-the-future/)**  
 `Casey Newton` · 1 天前  
@@ -149,14 +158,5 @@ open docs/index.html
 
 **[Google is cooking: Inside DeepMind’s non-stop push to win the frontier](https://www.lennysnewsletter.com/p/google-is-cooking)**  
 `Lenny Rachitsky` · 1 天前  
-
-**[Modal CEO Erik Bernhardsson: "You need a little disrespect for reality"](https://www.generalist.com/p/modal-ceo-erik-bernhardsson-you-need)**  
-`Mario Gabriele` · 1 天前  
-
-**[Todd Combs on Learning From Buffett, Backing Anthropic, and Rebuilding What America Outsourced - [Invest Like the Best, EP.505]](https://colossus.com/episode/the-price-of-certainty/)**  
-`Patrick O'Shaughnessy` · 1 天前  
-
-**[My 2027 AI Prediction: Old Drugs, New Breakthrough Treatments](https://marginalrevolution.com/marginalrevolution/2026/12/my-2027-ai-prediction-old-drugs-new-breakthrough-treatments.html?utm_source=rss&utm_medium=rss&utm_campaign=my-2027-ai-prediction-old-drugs-new-breakthrough-treatments)**  
-`Tyler Cowen` · 1 天前  
 
 <!-- POSTS:END -->
