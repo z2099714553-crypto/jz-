@@ -112,34 +112,37 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-16 19:28 UTC*
+*更新于 2026-12-17 01:47 UTC*
+
+**[AI in science: early insights](https://marginalrevolution.com/marginalrevolution/2026/12/ai-in-science-early-insights.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-in-science-early-insights)**  
+`Tyler Cowen` · 5 小时前  
 
 **[Wednesday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-584.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-584)**  
-`Tyler Cowen` · 2 小时前  
+`Tyler Cowen` · 8 小时前  
 
 **[Walter Isaacson on Fading Elites, Dark Geniuses, and the Limits of AI](https://cowenconvos.libsyn.com/walter-isaacson-on-fading-elites-dark-geniuses-and-the-limits-of-ai)**  
-`Tyler Cowen` · 7 小时前  
+`Tyler Cowen` · 14 小时前  
 
 **[Skydive, The Transition Period, Claude Widgets](https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/)**  
-`Ben Thompson` · 8 小时前  
+`Ben Thompson` · 14 小时前  
 
 **[*Google on the Brink*](https://marginalrevolution.com/marginalrevolution/2026/12/google-on-the-brink.html?utm_source=rss&utm_medium=rss&utm_campaign=google-on-the-brink)**  
-`Tyler Cowen` · 11 小时前  
+`Tyler Cowen` · 17 小时前  
 
 **[Where do the very talented women end up?](https://marginalrevolution.com/marginalrevolution/2026/12/where-do-the-very-talented-women-end-up.html?utm_source=rss&utm_medium=rss&utm_campaign=where-do-the-very-talented-women-end-up)**  
-`Tyler Cowen` · 13 小时前  
+`Tyler Cowen` · 20 小时前  
 
 **[OpenAI's Skydive feels like the future](https://www.platformer.news/openais-skydive-feels-like-the-future/)**  
-`Casey Newton` · 17 小时前  
+`Casey Newton` · 1 天前  
 
 **[How Would I Redesign My Organization Today?](https://tomtunguz.com/how-would-i-redesign-my-organization-today/)**  
-`Tomasz Tunguz` · 19 小时前  
+`Tomasz Tunguz` · 1 天前  
 
 **[I want your feedback](https://www.lennysnewsletter.com/p/we-want-your-feedback)**  
-`Lenny Rachitsky` · 23 小时前  
+`Lenny Rachitsky` · 1 天前  
 
 **[Why Chicago was beautiful? (from my email)](https://marginalrevolution.com/marginalrevolution/2026/12/why-chicago-was-beautiful-from-my-email.html?utm_source=rss&utm_medium=rss&utm_campaign=why-chicago-was-beautiful-from-my-email)**  
-`Tyler Cowen` · 23 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[Tuesday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-599.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-599)**  
 `Tyler Cowen` · 1 天前  
@@ -155,8 +158,5 @@ open docs/index.html
 
 **[My 2027 AI Prediction: Old Drugs, New Breakthrough Treatments](https://marginalrevolution.com/marginalrevolution/2026/12/my-2027-ai-prediction-old-drugs-new-breakthrough-treatments.html?utm_source=rss&utm_medium=rss&utm_campaign=my-2027-ai-prediction-old-drugs-new-breakthrough-treatments)**  
 `Tyler Cowen` · 1 天前  
-
-**[The Lakers RSN Deal, The MLB Lockout](https://stratechery.com/2026/the-lakers-rsn-deal-the-mlb-lockout/)**  
-`Ben Thompson` · 1 天前  
 
 <!-- POSTS:END -->
