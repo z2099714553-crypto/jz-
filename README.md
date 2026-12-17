@@ -112,28 +112,37 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-17 09:52 UTC*
+*更新于 2026-12-17 17:55 UTC*
+
+**[Thursday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-582.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-582)**  
+`Tyler Cowen` · 刚刚  
+
+**[Astra on US Institutions Most In Need of Reform](https://marginalrevolution.com/marginalrevolution/2026/12/astra-on-us-institutions-most-in-need-of-reform.html?utm_source=rss&utm_medium=rss&utm_campaign=astra-on-us-institutions-most-in-need-of-reform)**  
+`Tyler Cowen` · 5 小时前  
+
+**[An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce](https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/)**  
+`Ben Thompson` · 6 小时前  
 
 **[That was then, this is now (Cuba fact of the day)](https://marginalrevolution.com/marginalrevolution/2026/12/that-was-then-this-is-now-cuba-fact-of-the-day.html?utm_source=rss&utm_medium=rss&utm_campaign=that-was-then-this-is-now-cuba-fact-of-the-day)**  
-`Tyler Cowen` · 1 小时前  
+`Tyler Cowen` · 10 小时前  
 
 **[20VC: Will OpenAI Be Acquired by Microsoft or IPO in 2027? \| Meta Blocks Instinct: Who Wins the Agent Wars \| Investment Committee; ClickHouse at $25B, Rogo at $3.75B or Exa at $7B? \| Bitcoin Collapse and Cyber Stocks Surge: Too Late To Buy Cyber?](https://thetwentyminutevc.libsyn.com/20vc-will-openai-be-acquired-by-microsoft-or-ipo-in-2027-meta-blocks-instinct-who-wins-the-agent-wars-investment-committee-clickhouse-at-25b-rogo-at-375b-or-exa-at-7b-bitcoin-collapse-and-cyber-stocks-surge-too-late-to-buy-cyber)**  
-`Harry Stebbings` · 2 小时前  
+`Harry Stebbings` · 10 小时前  
 
 **[My excellent Conversation with Walter Isaacson](https://marginalrevolution.com/marginalrevolution/2026/12/my-excellent-conversation-with-walter-isaacson.html?utm_source=rss&utm_medium=rss&utm_campaign=my-excellent-conversation-with-walter-isaacson)**  
-`Tyler Cowen` · 4 小时前  
+`Tyler Cowen` · 12 小时前  
 
 **[AI in science: early insights](https://marginalrevolution.com/marginalrevolution/2026/12/ai-in-science-early-insights.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-in-science-early-insights)**  
-`Tyler Cowen` · 13 小时前  
+`Tyler Cowen` · 21 小时前  
 
 **[Wednesday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-584.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-584)**  
-`Tyler Cowen` · 17 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[Walter Isaacson on Fading Elites, Dark Geniuses, and the Limits of AI](https://cowenconvos.libsyn.com/walter-isaacson-on-fading-elites-dark-geniuses-and-the-limits-of-ai)**  
-`Tyler Cowen` · 22 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[Skydive, The Transition Period, Claude Widgets](https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/)**  
-`Ben Thompson` · 22 小时前  
+`Ben Thompson` · 1 天前  
 
 **[*Google on the Brink*](https://marginalrevolution.com/marginalrevolution/2026/12/google-on-the-brink.html?utm_source=rss&utm_medium=rss&utm_campaign=google-on-the-brink)**  
 `Tyler Cowen` · 1 天前  
@@ -148,15 +157,6 @@ open docs/index.html
 `Tomasz Tunguz` · 1 天前  
 
 **[I want your feedback](https://www.lennysnewsletter.com/p/we-want-your-feedback)**  
-`Lenny Rachitsky` · 1 天前  
-
-**[Why Chicago was beautiful? (from my email)](https://marginalrevolution.com/marginalrevolution/2026/12/why-chicago-was-beautiful-from-my-email.html?utm_source=rss&utm_medium=rss&utm_campaign=why-chicago-was-beautiful-from-my-email)**  
-`Tyler Cowen` · 1 天前  
-
-**[Tuesday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-599.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-599)**  
-`Tyler Cowen` · 1 天前  
-
-**[Google is cooking: Inside DeepMind’s non-stop push to win the frontier](https://www.lennysnewsletter.com/p/google-is-cooking)**  
 `Lenny Rachitsky` · 1 天前  
 
 <!-- POSTS:END -->
