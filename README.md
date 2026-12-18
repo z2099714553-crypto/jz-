@@ -112,31 +112,37 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-17 22:06 UTC*
+*更新于 2026-12-18 05:24 UTC*
+
+**[7 predictions for 2027](https://www.platformer.news/7-predictions-for-2027/)**  
+`Casey Newton` · 4 小时前  
+
+**[科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html)**  
+`阮一峰` · 5 小时前  
 
 **[AI 10X in 2027](https://blog.eladgil.com/p/ai-10x-in-2027)**  
-`Elad Gil` · 1 小时前  
+`Elad Gil` · 8 小时前  
 
 **[Thursday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-582.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-582)**  
-`Tyler Cowen` · 4 小时前  
+`Tyler Cowen` · 12 小时前  
 
 **[Astra on US Institutions Most In Need of Reform](https://marginalrevolution.com/marginalrevolution/2026/12/astra-on-us-institutions-most-in-need-of-reform.html?utm_source=rss&utm_medium=rss&utm_campaign=astra-on-us-institutions-most-in-need-of-reform)**  
-`Tyler Cowen` · 9 小时前  
+`Tyler Cowen` · 17 小时前  
 
 **[An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce](https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/)**  
-`Ben Thompson` · 11 小时前  
+`Ben Thompson` · 18 小时前  
 
 **[That was then, this is now (Cuba fact of the day)](https://marginalrevolution.com/marginalrevolution/2026/12/that-was-then-this-is-now-cuba-fact-of-the-day.html?utm_source=rss&utm_medium=rss&utm_campaign=that-was-then-this-is-now-cuba-fact-of-the-day)**  
-`Tyler Cowen` · 14 小时前  
+`Tyler Cowen` · 21 小时前  
 
 **[20VC: Will OpenAI Be Acquired by Microsoft or IPO in 2027? \| Meta Blocks Instinct: Who Wins the Agent Wars \| Investment Committee; ClickHouse at $25B, Rogo at $3.75B or Exa at $7B? \| Bitcoin Collapse and Cyber Stocks Surge: Too Late To Buy Cyber?](https://thetwentyminutevc.libsyn.com/20vc-will-openai-be-acquired-by-microsoft-or-ipo-in-2027-meta-blocks-instinct-who-wins-the-agent-wars-investment-committee-clickhouse-at-25b-rogo-at-375b-or-exa-at-7b-bitcoin-collapse-and-cyber-stocks-surge-too-late-to-buy-cyber)**  
-`Harry Stebbings` · 14 小时前  
+`Harry Stebbings` · 22 小时前  
 
 **[My excellent Conversation with Walter Isaacson](https://marginalrevolution.com/marginalrevolution/2026/12/my-excellent-conversation-with-walter-isaacson.html?utm_source=rss&utm_medium=rss&utm_campaign=my-excellent-conversation-with-walter-isaacson)**  
-`Tyler Cowen` · 16 小时前  
+`Tyler Cowen` · 23 小时前  
 
 **[From Chat to Agents to Exploration](https://tomtunguz.com/from-chat-to-agents-to-exploration/)**  
-`Tomasz Tunguz` · 22 小时前  
+`Tomasz Tunguz` · 1 天前  
 
 **[AI in science: early insights](https://marginalrevolution.com/marginalrevolution/2026/12/ai-in-science-early-insights.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-in-science-early-insights)**  
 `Tyler Cowen` · 1 天前  
@@ -152,11 +158,5 @@ open docs/index.html
 
 **[*Google on the Brink*](https://marginalrevolution.com/marginalrevolution/2026/12/google-on-the-brink.html?utm_source=rss&utm_medium=rss&utm_campaign=google-on-the-brink)**  
 `Tyler Cowen` · 1 天前  
-
-**[Where do the very talented women end up?](https://marginalrevolution.com/marginalrevolution/2026/12/where-do-the-very-talented-women-end-up.html?utm_source=rss&utm_medium=rss&utm_campaign=where-do-the-very-talented-women-end-up)**  
-`Tyler Cowen` · 1 天前  
-
-**[OpenAI's Skydive feels like the future](https://www.platformer.news/openais-skydive-feels-like-the-future/)**  
-`Casey Newton` · 1 天前  
 
 <!-- POSTS:END -->
