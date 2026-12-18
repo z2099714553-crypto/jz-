@@ -112,51 +112,51 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-18 05:24 UTC*
+*更新于 2026-12-18 12:46 UTC*
+
+**[The Prediction Market Paradox](https://marginalrevolution.com/marginalrevolution/2026/12/the-prediction-market-paradox.html?utm_source=rss&utm_medium=rss&utm_campaign=the-prediction-market-paradox)**  
+`Tyler Cowen` · 刚刚  
+
+**[Sharp Tech on Video: Building New Computers, OpenAI’s Skydive and Claude Widgets, Physical World Moats](https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats/)**  
+`Ben Thompson` · 1 小时前  
+
+**[How does AI change talent spotting?](https://marginalrevolution.com/marginalrevolution/2026/12/how-does-ai-change-talent-spotting.html?utm_source=rss&utm_medium=rss&utm_campaign=how-does-ai-change-talent-spotting)**  
+`Tyler Cowen` · 4 小时前  
+
+**[193: 对话妙动杨硕：机器人工程师也可以很浪漫](https://podcast.latepost.com/193)**  
+`晚点团队` · 5 小时前  
+
+**[Who becomes a founder?](https://marginalrevolution.com/marginalrevolution/2026/12/who-becomes-a-founder.html?utm_source=rss&utm_medium=rss&utm_campaign=who-becomes-a-founder)**  
+`Tyler Cowen` · 7 小时前  
 
 **[7 predictions for 2027](https://www.platformer.news/7-predictions-for-2027/)**  
-`Casey Newton` · 4 小时前  
+`Casey Newton` · 11 小时前  
 
 **[科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html)**  
-`阮一峰` · 5 小时前  
+`阮一峰` · 12 小时前  
 
 **[AI 10X in 2027](https://blog.eladgil.com/p/ai-10x-in-2027)**  
-`Elad Gil` · 8 小时前  
+`Elad Gil` · 16 小时前  
 
 **[Thursday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-582.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-582)**  
-`Tyler Cowen` · 12 小时前  
+`Tyler Cowen` · 19 小时前  
 
 **[Astra on US Institutions Most In Need of Reform](https://marginalrevolution.com/marginalrevolution/2026/12/astra-on-us-institutions-most-in-need-of-reform.html?utm_source=rss&utm_medium=rss&utm_campaign=astra-on-us-institutions-most-in-need-of-reform)**  
-`Tyler Cowen` · 17 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce](https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/)**  
-`Ben Thompson` · 18 小时前  
+`Ben Thompson` · 1 天前  
 
 **[That was then, this is now (Cuba fact of the day)](https://marginalrevolution.com/marginalrevolution/2026/12/that-was-then-this-is-now-cuba-fact-of-the-day.html?utm_source=rss&utm_medium=rss&utm_campaign=that-was-then-this-is-now-cuba-fact-of-the-day)**  
-`Tyler Cowen` · 21 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[20VC: Will OpenAI Be Acquired by Microsoft or IPO in 2027? \| Meta Blocks Instinct: Who Wins the Agent Wars \| Investment Committee; ClickHouse at $25B, Rogo at $3.75B or Exa at $7B? \| Bitcoin Collapse and Cyber Stocks Surge: Too Late To Buy Cyber?](https://thetwentyminutevc.libsyn.com/20vc-will-openai-be-acquired-by-microsoft-or-ipo-in-2027-meta-blocks-instinct-who-wins-the-agent-wars-investment-committee-clickhouse-at-25b-rogo-at-375b-or-exa-at-7b-bitcoin-collapse-and-cyber-stocks-surge-too-late-to-buy-cyber)**  
-`Harry Stebbings` · 22 小时前  
+`Harry Stebbings` · 1 天前  
 
 **[My excellent Conversation with Walter Isaacson](https://marginalrevolution.com/marginalrevolution/2026/12/my-excellent-conversation-with-walter-isaacson.html?utm_source=rss&utm_medium=rss&utm_campaign=my-excellent-conversation-with-walter-isaacson)**  
-`Tyler Cowen` · 23 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[From Chat to Agents to Exploration](https://tomtunguz.com/from-chat-to-agents-to-exploration/)**  
 `Tomasz Tunguz` · 1 天前  
-
-**[AI in science: early insights](https://marginalrevolution.com/marginalrevolution/2026/12/ai-in-science-early-insights.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-in-science-early-insights)**  
-`Tyler Cowen` · 1 天前  
-
-**[Wednesday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-584.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-584)**  
-`Tyler Cowen` · 1 天前  
-
-**[Walter Isaacson on Fading Elites, Dark Geniuses, and the Limits of AI](https://cowenconvos.libsyn.com/walter-isaacson-on-fading-elites-dark-geniuses-and-the-limits-of-ai)**  
-`Tyler Cowen` · 1 天前  
-
-**[Skydive, The Transition Period, Claude Widgets](https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/)**  
-`Ben Thompson` · 1 天前  
-
-**[*Google on the Brink*](https://marginalrevolution.com/marginalrevolution/2026/12/google-on-the-brink.html?utm_source=rss&utm_medium=rss&utm_campaign=google-on-the-brink)**  
-`Tyler Cowen` · 1 天前  
 
 <!-- POSTS:END -->
