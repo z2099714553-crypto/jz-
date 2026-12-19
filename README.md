@@ -112,51 +112,51 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-18 19:45 UTC*
+*更新于 2026-12-19 00:30 UTC*
+
+**[John Burn-Murdoch on improvements in teen mental health](https://marginalrevolution.com/marginalrevolution/2026/12/john-burn-murdoch-on-improvements-in-teen-mental-health.html?utm_source=rss&utm_medium=rss&utm_campaign=john-burn-murdoch-on-improvements-in-teen-mental-health)**  
+`Tyler Cowen` · 1 小时前  
 
 **[The Limits of Regulating AI Safety Through Liability and Insurance: Lessons From Cybersecurity](https://marginalrevolution.com/marginalrevolution/2026/12/the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from-cybersecurity.html?utm_source=rss&utm_medium=rss&utm_campaign=the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from-cybersecurity)**  
-`Tyler Cowen` · 刚刚  
+`Tyler Cowen` · 5 小时前  
 
 **[2026.51: Widgets and Workbenches](https://stratechery.com/2026/widgets-and-workbenches/)**  
-`Ben Thompson` · 1 小时前  
+`Ben Thompson` · 6 小时前  
 
 **[Friday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-604.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-604)**  
-`Tyler Cowen` · 2 小时前  
-
-**[Weekly Dose of Optimism #224](https://www.notboring.co/p/weekly-dose-of-optimism-224)**  
-`Packy McCormick` · 5 小时前  
-
-**[The Prediction Market Paradox](https://marginalrevolution.com/marginalrevolution/2026/12/the-prediction-market-paradox.html?utm_source=rss&utm_medium=rss&utm_campaign=the-prediction-market-paradox)**  
 `Tyler Cowen` · 7 小时前  
 
+**[Weekly Dose of Optimism #224](https://www.notboring.co/p/weekly-dose-of-optimism-224)**  
+`Packy McCormick` · 10 小时前  
+
+**[The Prediction Market Paradox](https://marginalrevolution.com/marginalrevolution/2026/12/the-prediction-market-paradox.html?utm_source=rss&utm_medium=rss&utm_campaign=the-prediction-market-paradox)**  
+`Tyler Cowen` · 12 小时前  
+
 **[Sharp Tech on Video: Building New Computers, OpenAI’s Skydive and Claude Widgets, Physical World Moats](https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats/)**  
-`Ben Thompson` · 8 小时前  
+`Ben Thompson` · 13 小时前  
 
 **[How does AI change talent spotting?](https://marginalrevolution.com/marginalrevolution/2026/12/how-does-ai-change-talent-spotting.html?utm_source=rss&utm_medium=rss&utm_campaign=how-does-ai-change-talent-spotting)**  
-`Tyler Cowen` · 11 小时前  
+`Tyler Cowen` · 16 小时前  
 
 **[193: 对话妙动杨硕：机器人工程师也可以很浪漫](https://podcast.latepost.com/193)**  
-`晚点团队` · 12 小时前  
+`晚点团队` · 17 小时前  
 
 **[Who becomes a founder?](https://marginalrevolution.com/marginalrevolution/2026/12/who-becomes-a-founder.html?utm_source=rss&utm_medium=rss&utm_campaign=who-becomes-a-founder)**  
-`Tyler Cowen` · 14 小时前  
+`Tyler Cowen` · 18 小时前  
 
 **[7 predictions for 2027](https://www.platformer.news/7-predictions-for-2027/)**  
-`Casey Newton` · 18 小时前  
+`Casey Newton` · 23 小时前  
 
 **[科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html)**  
-`阮一峰` · 19 小时前  
+`阮一峰` · 1 天前  
 
 **[A Violent Rotation Beneath the Surface](https://tomtunguz.com/half-of-software-gained-no-value-in-2026/)**  
-`Tomasz Tunguz` · 19 小时前  
+`Tomasz Tunguz` · 1 天前  
 
 **[AI 10X in 2027](https://blog.eladgil.com/p/ai-10x-in-2027)**  
-`Elad Gil` · 23 小时前  
+`Elad Gil` · 1 天前  
 
 **[Thursday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-582.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-582)**  
-`Tyler Cowen` · 1 天前  
-
-**[Astra on US Institutions Most In Need of Reform](https://marginalrevolution.com/marginalrevolution/2026/12/astra-on-us-institutions-most-in-need-of-reform.html?utm_source=rss&utm_medium=rss&utm_campaign=astra-on-us-institutions-most-in-need-of-reform)**  
 `Tyler Cowen` · 1 天前  
 
 <!-- POSTS:END -->
