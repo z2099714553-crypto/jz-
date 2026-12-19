@@ -112,28 +112,37 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-19 15:00 UTC*
+*更新于 2026-12-19 19:07 UTC*
+
+**[2027: Some Things That Could Happen](https://www.netinterest.co/p/2027-some-things-that-could-happen)**  
+`Marc Rubinstein` · 1 小时前  
+
+**[Saturday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-591.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-591)**  
+`Tyler Cowen` · 2 小时前  
+
+**[🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on business-built tools, and more](https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated)**  
+`Lenny Rachitsky` · 2 小时前  
 
 **[The Great Recession and fertility](https://marginalrevolution.com/marginalrevolution/2026/12/the-great-recession-and-fertility.html?utm_source=rss&utm_medium=rss&utm_campaign=the-great-recession-and-fertility)**  
-`Tyler Cowen` · 7 小时前  
+`Tyler Cowen` · 11 小时前  
 
 **[20VC: 10 Investing Lessons from 1,000 Angel Investments \| Why Pre-Seed Funds Do Not Make Sense and Are BS \| Missing Etched and Hugging Face and How it Changed Me as an Investor with Ed Lando](https://thetwentyminutevc.libsyn.com/20vc-10-investing-lessons-from-1000-angel-investments-why-pre-seed-funds-do-not-make-sense-and-are-bs-missing-etched-and-hugging-face-and-how-it-changed-me-as-an-investor-with-ed-lando)**  
-`Harry Stebbings` · 7 小时前  
+`Harry Stebbings` · 12 小时前  
 
 **[One big reason why crime rates are falling](https://marginalrevolution.com/marginalrevolution/2026/12/one-big-reason-why-crime-rates-are-falling.html?utm_source=rss&utm_medium=rss&utm_campaign=one-big-reason-why-crime-rates-are-falling)**  
-`Tyler Cowen` · 9 小时前  
+`Tyler Cowen` · 13 小时前  
 
 **[John Burn-Murdoch on improvements in teen mental health](https://marginalrevolution.com/marginalrevolution/2026/12/john-burn-murdoch-on-improvements-in-teen-mental-health.html?utm_source=rss&utm_medium=rss&utm_campaign=john-burn-murdoch-on-improvements-in-teen-mental-health)**  
-`Tyler Cowen` · 16 小时前  
+`Tyler Cowen` · 20 小时前  
 
 **[The Limits of Regulating AI Safety Through Liability and Insurance: Lessons From Cybersecurity](https://marginalrevolution.com/marginalrevolution/2026/12/the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from-cybersecurity.html?utm_source=rss&utm_medium=rss&utm_campaign=the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from-cybersecurity)**  
-`Tyler Cowen` · 19 小时前  
+`Tyler Cowen` · 23 小时前  
 
 **[2026.51: Widgets and Workbenches](https://stratechery.com/2026/widgets-and-workbenches/)**  
-`Ben Thompson` · 21 小时前  
+`Ben Thompson` · 1 天前  
 
 **[Friday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-604.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-604)**  
-`Tyler Cowen` · 22 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[Weekly Dose of Optimism #224](https://www.notboring.co/p/weekly-dose-of-optimism-224)**  
 `Packy McCormick` · 1 天前  
@@ -149,14 +158,5 @@ open docs/index.html
 
 **[193: 对话妙动杨硕：机器人工程师也可以很浪漫](https://podcast.latepost.com/193)**  
 `晚点团队` · 1 天前  
-
-**[Who becomes a founder?](https://marginalrevolution.com/marginalrevolution/2026/12/who-becomes-a-founder.html?utm_source=rss&utm_medium=rss&utm_campaign=who-becomes-a-founder)**  
-`Tyler Cowen` · 1 天前  
-
-**[7 predictions for 2027](https://www.platformer.news/7-predictions-for-2027/)**  
-`Casey Newton` · 1 天前  
-
-**[科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html)**  
-`阮一峰` · 1 天前  
 
 <!-- POSTS:END -->

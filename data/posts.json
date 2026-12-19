@@ -1,7 +1,56 @@
 {
-  "generated_at": "2026-12-19T15:00:16Z",
-  "count": 783,
+  "generated_at": "2026-12-19T19:07:21Z",
+  "count": 784,
   "posts": [
+    {
+      "id": "https://www.netinterest.co/p/2027-some-things-that-could-happen",
+      "title": "2027: Some Things That Could Happen",
+      "link": "https://www.netinterest.co/p/2027-some-things-that-could-happen",
+      "published": "2026-12-19T17:19:05Z",
+      "source": "Net Interest",
+      "author": "Marc Rubinstein",
+      "lang": "en",
+      "tags": [
+        "金融",
+        "商业分析"
+      ],
+      "type": "blog",
+      "raw_text": "I think 2027 could be one of the most consequential inflection years in human history. Peter Diamandis \n Next year, it s going to feel like ten times this year, so get some sleep over Christmas. Jack Clark \n The world in 2027 will be even wilder. Elon Musk \n Feels like 2027 could be a big year for the world. In preparation, I ve compiled a list of things that could happen in my small part of it. They re not predictions, rather possible surprises events I rank as having a 50% chance of occurring versus a consensus closer to 30%. 1 There are ten:\n Jamie Dimon Announces His Retirement \n\n Credit Costs Rise \n\n A Bank Goes Dark for a Week \n\n OpenAI Won t Get Its IPO Done \n\n Insurers Will Fail \n\n A Neocloud Goes Bust \n\n Compute Futures Flop \n\n Kalshi Loses California \n\n Peak Pod \n\n An Investment Bank Slashes Its Equity Research Department \n\n Jack Clark recommends getting some sleep over Christmas. If you know someone who d rather read, you can give them Net Interest , with a personal note, scheduled to arrive on Christmas morning.\n Give a gift subscription \n In the meantime, to unwrap my surprises, read on.\n\n Read more",
+      "fetched_at": "2026-12-19T19:07:08Z"
+    },
+    {
+      "id": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-591.html",
+      "title": "Saturday assorted links",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-591.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-591",
+      "published": "2026-12-19T16:51:01Z",
+      "source": "Marginal Revolution",
+      "author": "Tyler Cowen",
+      "lang": "en",
+      "tags": [
+        "经济学",
+        "商业评论"
+      ],
+      "type": "blog",
+      "raw_text": "1. How to AI-proof the tax system .\n\n 2. How to take care of rabbits .\n\n 3. How to use AI for doing academic economics .\n\n 4. In 2018, party pressure accounts for over two-thirds of the polarization in roll calls. \n\n 5. Review of the new Memphis Art Museum (NYT).\n\n 6. Field Notes, new conversation series on what is going on in SF .\n\n The post Saturday assorted links appeared first on Marginal REVOLUTION .",
+      "fetched_at": "2026-12-19T19:07:08Z"
+    },
+    {
+      "id": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
+      "title": "🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on business-built tools, and more",
+      "link": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
+      "published": "2026-12-19T16:10:03Z",
+      "source": "Lenny's Newsletter",
+      "author": "Lenny Rachitsky",
+      "lang": "en",
+      "tags": [
+        "产品",
+        "增长",
+        "访谈"
+      ],
+      "type": "interview",
+      "raw_text": "Hello and welcome to this week s edition of Community Wisdom a subscriber-only email, delivered every Saturday, highlighting the most helpful conversations in our members-only Slack community . \n\n Read more",
+      "fetched_at": "2026-12-19T19:07:09Z"
+    },
     {
       "id": "https://marginalrevolution.com/marginalrevolution/2026/12/the-great-recession-and-fertility.html",
       "title": "The Great Recession and fertility",
@@ -12590,38 +12639,6 @@
       "type": "blog",
       "raw_text": "Working in the back of a grocery store has its own set of rules : if the food is a banana, send it to produce ; if it is a cookie, the snack aisle ; if it is cumin, shelve it with the spices.\n\n But what if the load of bananas has spoiled, the cookies have crumbled & the cumin is caked? These rules & exceptions govern every grocery store & neighborhood mart. At the beginning they are rigid ; over time, more exceptions are discovered : is that a plantain? Dubai chocolate : dessert or baking supply?\n\n Coding literally means encoding these rules & exceptions into software. Pre-AI, these programs were rigid. AI handles the exceptions : an image search identifies the unfamiliar fruit as Musa paradisiaca, a brother of the banana. 1 \n\n But we do not need the world&rsquo;s most brilliant model to handle if-plantain-then-produce logic.\n\n The newest wave of AI is a robust if-then decider. Jev 2 & SemIf 3 answer questions like these in hundreds of milliseconds at a 99% reduction in cost compared to traditional AI. 4 They simplify the existing models by running the attention math once & then determining the probability of each allowed answer, based on a few tokens of output. 5 \n\n I went looking for the if-then statements in my own code, the ones I had handed to AI. Within a few minutes I had replaced about a quarter of those calls in one of my agents. On 98 hand-verified production email threads, the specialized deciders nearly doubled the classification accuracy of the production model, jumping from 47% to over 80%. 6 \n\n Software is composed of primitives : the if-then statement is one of them. By optimizing this single primitive, we see nearly two orders of magnitude in cost reduction alongside higher accuracy.\n\n These advances raise the question of which other programming primitives will benefit from the same specialization. They also highlight the bifurcating economics of AI : state of the art models for discovery & optimized models for production. We use the largest frontier models to train new models, & the most capable models to architect systems. But once a system is engineered & hardened, running it thousands or millions of times through a workflow benefits from narrower AI.\n\n If this is the first of many primitives specialized for production, then harnesses are about to capture a lot more margin. 7 \n\n Musa × paradisiaca . Linnaeus named plantains Musa paradisiaca & dessert bananas Musa sapientum in 1753 ; both are now known to be hybrids of the same two parents, Musa acuminata & Musa balbisiana. The classification was hard enough that he split one group into two. \n\n Jev , TypeSafe, released 15 September 2026. Returns typed, calibrated decisions in one parallel pass rather than generated text. \n\n SemIf , Theodore Lee, MIT licensed, released 18 September 2026, & kev , Jared Palmer : open reproductions of the interface pattern. Benchmarks are SemIf&rsquo;s published figures on an RTX 3090 with a frozen Qwen3.5-4B. \n\n Jev pricing : $0.042 per million input tokens, $0 output, which TypeSafe says may be subsidized. Sonnet-class pricing is $3 input & $15 output per million. On a typical classification call of 2,000 input & 60 output tokens that is 82 times cheaper. TypeSafe&rsquo;s own workflow evals put Jev at $0.0004 a case against $0.0304 & $0.0836 for two frontier models, a 76x to 209x spread. \n\n SemIf mechanics . Rather than generating tokens autoregressively through the full transformer stack, the open source implementation runs the attention mechanism over the prompt and evaluates candidate choices directly from the output logits, skipping the multi-layer feed-forward network and decode steps entirely. \n\n Evaluation on 98 hand-verified production email threads, September 2026 : across the exact same dataset, the production generative LLM classifier achieved 47% accuracy (46/98), while Jev scored 80% (78/98) & local SemIf scored 82% (80/98). In addition, in live production logs across 31 inbound emails, the local decider acted on 8 with zero errors & safely deferred the rest to the frontier model. \n\n The Harness Margin Opportunity . A harness cuts execution cost without sacrificing accuracy ; specializing the underlying model primitives expands that gross margin wedge even further.",
       "fetched_at": "2026-09-21T20:00:07Z"
-    },
-    {
-      "id": "https://marginalrevolution.com/marginalrevolution/2026/09/sunday-assorted-links-583.html",
-      "title": "Sunday assorted links",
-      "link": "https://marginalrevolution.com/marginalrevolution/2026/09/sunday-assorted-links-583.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-583",
-      "published": "2026-09-20T17:42:50Z",
-      "source": "Marginal Revolution",
-      "author": "Tyler Cowen",
-      "lang": "en",
-      "tags": [
-        "经济学",
-        "商业评论"
-      ],
-      "type": "blog",
-      "raw_text": "1. Nobel Laureates in support of the California billionaire wealth tax include Krugman, Acemoglu, Diamond, Stiglitz, Banerjee, and Duflo (FT).\n\n 2. Secretariat as GOAT .\n\n 3. Dead brains and the piano?? \n\n 4. A real contribution of AI is showing the critical weaknesses of humans and human structures. But can we take it?\n\n 5. When did the Chinese reach New Zealand? (speculative)\n\n 6. Everyone needs to realize we are fighting the summation of the last 100 years of war that never got settled they just slowed down at times \n\n 7. you have no idea how fast the world will accelerate AI progress if a world war began no major war (in addition to the status quo) would be one excellent move in the direction of AI (and other) safety.\n\n The post Sunday assorted links appeared first on Marginal REVOLUTION .",
-      "fetched_at": "2026-09-20T20:50:13Z"
-    },
-    {
-      "id": "https://marginalrevolution.com/marginalrevolution/2026/09/muse.html",
-      "title": "Muse",
-      "link": "https://marginalrevolution.com/marginalrevolution/2026/09/muse.html?utm_source=rss&utm_medium=rss&utm_campaign=muse",
-      "published": "2026-09-20T15:46:21Z",
-      "source": "Marginal Revolution",
-      "author": "Tyler Cowen",
-      "lang": "en",
-      "tags": [
-        "经济学",
-        "商业评论"
-      ],
-      "type": "blog",
-      "raw_text": "It is excellent. It has one of the best user interfaces I have seen on any product. The model is good and the speed and clarity exemplary. It integrates with your calendar and email, if that is want you want, very easily and smoothly. It all feels very American.\n\n Kudos to the team!\n\n The post Muse appeared first on Marginal REVOLUTION .",
-      "fetched_at": "2026-09-20T16:07:08Z"
     }
   ]
 }
