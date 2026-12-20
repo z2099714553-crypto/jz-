@@ -112,25 +112,31 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-20 12:18 UTC*
+*更新于 2026-12-20 19:20 UTC*
+
+**[Toward a theory of which countries have good food](https://marginalrevolution.com/marginalrevolution/2026/12/toward-a-theory-of-which-countries-have-good-food.html?utm_source=rss&utm_medium=rss&utm_campaign=toward-a-theory-of-which-countries-have-good-food)**  
+`Tyler Cowen` · 刚刚  
+
+**[Sunday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-595.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-595)**  
+`Tyler Cowen` · 1 小时前  
 
 **[The economics of restaurant evaluation](https://marginalrevolution.com/marginalrevolution/2026/12/the-economics-of-restaurant-evaluation.html?utm_source=rss&utm_medium=rss&utm_campaign=the-economics-of-restaurant-evaluation)**  
-`Tyler Cowen` · 3 小时前  
+`Tyler Cowen` · 10 小时前  
 
 **[The Effects of Teacher-Facing Generative AI](https://marginalrevolution.com/marginalrevolution/2026/12/the-effects-of-teacher-facing-generative-ai.html?utm_source=rss&utm_medium=rss&utm_campaign=the-effects-of-teacher-facing-generative-ai)**  
-`Tyler Cowen` · 6 小时前  
+`Tyler Cowen` · 13 小时前  
 
 **[Debt information and legal institutions in ancient Greece](https://marginalrevolution.com/marginalrevolution/2026/12/debt-information-and-legal-institutions-in-ancient-greece.html?utm_source=rss&utm_medium=rss&utm_campaign=debt-information-and-legal-institutions-in-ancient-greece)**  
-`Tyler Cowen` · 16 小时前  
+`Tyler Cowen` · 23 小时前  
 
 **[2027: Some Things That Could Happen](https://www.netinterest.co/p/2027-some-things-that-could-happen)**  
-`Marc Rubinstein` · 18 小时前  
+`Marc Rubinstein` · 1 天前  
 
 **[Saturday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-591.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-591)**  
-`Tyler Cowen` · 19 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on business-built tools, and more](https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated)**  
-`Lenny Rachitsky` · 20 小时前  
+`Lenny Rachitsky` · 1 天前  
 
 **[The Great Recession and fertility](https://marginalrevolution.com/marginalrevolution/2026/12/the-great-recession-and-fertility.html?utm_source=rss&utm_medium=rss&utm_campaign=the-great-recession-and-fertility)**  
 `Tyler Cowen` · 1 天前  
@@ -148,15 +154,9 @@ open docs/index.html
 `Tyler Cowen` · 1 天前  
 
 **[2026.51: Widgets and Workbenches](https://stratechery.com/2026/widgets-and-workbenches/)**  
-`Ben Thompson` · 1 天前  
+`Ben Thompson` · 2 天前  
 
 **[Friday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-604.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-604)**  
-`Tyler Cowen` · 1 天前  
-
-**[Weekly Dose of Optimism #224](https://www.notboring.co/p/weekly-dose-of-optimism-224)**  
-`Packy McCormick` · 1 天前  
-
-**[The Prediction Market Paradox](https://marginalrevolution.com/marginalrevolution/2026/12/the-prediction-market-paradox.html?utm_source=rss&utm_medium=rss&utm_campaign=the-prediction-market-paradox)**  
 `Tyler Cowen` · 2 天前  
 
 <!-- POSTS:END -->
