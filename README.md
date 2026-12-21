@@ -112,22 +112,25 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-20 19:20 UTC*
+*更新于 2026-12-21 00:23 UTC*
+
+**[E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型](https://sv101.fireside.fm/279)**  
+`陈茜` · 1 小时前  
 
 **[Toward a theory of which countries have good food](https://marginalrevolution.com/marginalrevolution/2026/12/toward-a-theory-of-which-countries-have-good-food.html?utm_source=rss&utm_medium=rss&utm_campaign=toward-a-theory-of-which-countries-have-good-food)**  
-`Tyler Cowen` · 刚刚  
+`Tyler Cowen` · 5 小时前  
 
 **[Sunday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-595.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-595)**  
-`Tyler Cowen` · 1 小时前  
+`Tyler Cowen` · 7 小时前  
 
 **[The economics of restaurant evaluation](https://marginalrevolution.com/marginalrevolution/2026/12/the-economics-of-restaurant-evaluation.html?utm_source=rss&utm_medium=rss&utm_campaign=the-economics-of-restaurant-evaluation)**  
-`Tyler Cowen` · 10 小时前  
+`Tyler Cowen` · 15 小时前  
 
 **[The Effects of Teacher-Facing Generative AI](https://marginalrevolution.com/marginalrevolution/2026/12/the-effects-of-teacher-facing-generative-ai.html?utm_source=rss&utm_medium=rss&utm_campaign=the-effects-of-teacher-facing-generative-ai)**  
-`Tyler Cowen` · 13 小时前  
+`Tyler Cowen` · 18 小时前  
 
 **[Debt information and legal institutions in ancient Greece](https://marginalrevolution.com/marginalrevolution/2026/12/debt-information-and-legal-institutions-in-ancient-greece.html?utm_source=rss&utm_medium=rss&utm_campaign=debt-information-and-legal-institutions-in-ancient-greece)**  
-`Tyler Cowen` · 23 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[2027: Some Things That Could Happen](https://www.netinterest.co/p/2027-some-things-that-could-happen)**  
 `Marc Rubinstein` · 1 天前  
@@ -148,15 +151,12 @@ open docs/index.html
 `Tyler Cowen` · 1 天前  
 
 **[John Burn-Murdoch on improvements in teen mental health](https://marginalrevolution.com/marginalrevolution/2026/12/john-burn-murdoch-on-improvements-in-teen-mental-health.html?utm_source=rss&utm_medium=rss&utm_campaign=john-burn-murdoch-on-improvements-in-teen-mental-health)**  
-`Tyler Cowen` · 1 天前  
+`Tyler Cowen` · 2 天前  
 
 **[The Limits of Regulating AI Safety Through Liability and Insurance: Lessons From Cybersecurity](https://marginalrevolution.com/marginalrevolution/2026/12/the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from-cybersecurity.html?utm_source=rss&utm_medium=rss&utm_campaign=the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from-cybersecurity)**  
-`Tyler Cowen` · 1 天前  
+`Tyler Cowen` · 2 天前  
 
 **[2026.51: Widgets and Workbenches](https://stratechery.com/2026/widgets-and-workbenches/)**  
 `Ben Thompson` · 2 天前  
-
-**[Friday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-604.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-604)**  
-`Tyler Cowen` · 2 天前  
 
 <!-- POSTS:END -->

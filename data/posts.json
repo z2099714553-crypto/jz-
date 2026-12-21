@@ -1,7 +1,23 @@
 {
-  "generated_at": "2026-12-20T19:20:20Z",
-  "count": 780,
+  "generated_at": "2026-12-21T00:23:56Z",
+  "count": 781,
   "posts": [
+    {
+      "id": "https://sv101.fireside.fm/279",
+      "title": "E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型",
+      "link": "https://sv101.fireside.fm/279",
+      "published": "2026-12-20T23:00:00Z",
+      "source": "硅谷101",
+      "author": "陈茜",
+      "lang": "zh",
+      "tags": [
+        "深度访谈",
+        "科技商业"
+      ],
+      "type": "interview",
+      "raw_text": "12月11日，OpenAI发布新旗舰模型GPT-6.3 Astra，随后一批实测视频迅速刷屏：Astra把碎纸机里的纸拼了回去，只看笔杆的晃动就能猜出写了什么字，几乎每一条都在展示算力的暴力美学。\n\n三天后，12月14日，OpenAI又推出了Skydive——一个看着你的屏幕、听你说话、替你操作电脑的Agent，操作响应速度提升至原来的17～26倍。Altman认为它给人机交互带来的革命性改变，堪比2007年苹果的多点触控屏幕。\n\n本期节目录制于12月17日，嘉宾还处于“震惊瘫坐”的状态中，却已迅速在电脑前铺好了床，沉浸式研究Computer Use的新用法，并且尝试复刻Skydive，找到它低延迟的秘密。\n\n我们一起聊聊：当AI用电脑比我们人还快的时候，鼠标键盘还有用吗？通用的语言模型是不是正在吃掉一切？当它能操作机器人、用代码生成视频、做CAD和电路板设计，垂直模型和专业软件还有存在的必要吗？当AI能力呈指数跃迁，而人的理解与部署仍在缓慢爬坡，我们究竟该如何与它共处？\n\n 【主播】 \n\n泓君，硅谷101创始人，播客主理人\n\n 【嘉宾】 \n\n黄东旭，Llama Ventures合伙人，PingCAP CTO&co-founder\n\nHenry Yin，MoE Capital 创始合伙人\n\n 【你将听到】 \n\n01:28 千问办公，让工作更聪明\n\n Skydive带来的交互新体验 \n\n02:39 “震惊瘫坐”：速度提升17-26倍，改口前已完成操作\n\n05:13 解锁新用法：论文标注、漫画翻译、游戏陪练\n\n09:48 架构拆解：中等模型，非文本decoder与全双工流式推理\n\n15:06 OpenAI低延迟“三连击”：GPT Live、Dots、Skydive\n\n18:49 用爽就要让渡隐私？本地权限、代码库风波与微信“自曝”防线\n\n22:26 从Skydive平行产品看OpenAI的组织进化\n\n24:01 以剪音频为例，选择Computer Use还是Coding\n\n 具身智能与物理世界 \n\n28:10 大力出奇迹之后，机器人不需要专属大脑了？\n\n33:52 通用模型冲击下，投资人眼中的具身投资还剩什么？\n\n35:33 具身数据生意：海量第一视角，不如高质量边缘案例\n\n40:12 后训练权重上升，投资标准转向“部署闭环”\n\n 语言模型吃掉一切？ \n\n42:27 GPT-6.3 Astra算力暴力美学：碎纸复原、破解马赛克\n\n46:33 拆解Astra 6.3能力：多模态理解、视频、Agentic和搜索\n\n48:52 代码生成视频 vs Diffusion model：可控性赢了但“恐怖谷”仍在\n\n53:32 语言模型在吃掉一切，世界模型只是副产品？\n\n57:43 创业机会：广告短片先吃红利，游戏公司或将爆发\n\n01:02:24 从代码到CAD：工业设计会走程序员的老路吗？\n\n 2026年终盘点 \n\n01:05:28 AI验证难题，或催生保险新业务\n\n01:09:58 Astra 6.2“不说人话”，是为了和一万个Agent说话？\n\n01:11:38 预训练速度一直缩短，后训练研究员追不上了\n\n01:13:31 从订阅基本盘到企业流水：OpenAI的万亿估值怎么算？\n\n01:19:13 AI接管人类工作后的三套剧本\n\n01:21:07 开源会成为对抗智能垄断的底牌吗？\n\n01:24:05 创业机会：网络安全风险与未解的对齐\n\n01:26:57 2026 AI大事件回顾\n\n 【本期节目由千问办公特别支持】 \n\n千问办公是为工作而生的一站式AI办公平台，将AI能力放进你的桌面。从一个人做事，到一群人合作，再到AI与人协作，我们的工作方式在不断变化。千问办公愿和你一起，共同探索新的职场未来。\n\n 【相关阅读和名词解释】 \n\n往期节目： E256｜Agent、机器人与制药，谁先被GPT-6 Astra改写？ \n\n AI 10X acceleration in 2027 - Elad Gil\n\n 困惑度与智能 - Jakub Pachocki\n\n MoE Capital： 一家位于硅谷的早期基金，主要投资AI基础设施、数据、机器人和AI for Science。取名“MoE (Mixture of Experts)”是因为他们有多位来自前沿AI实验室的研究员做个人LP和顾问。\n\n Llama Ventures： 硅谷早期创投机构，由创业者创立，在运作上深度融入AI原生流程。机构重点支持最早期的技术型创始人，投资方向涵盖AI基础设施、智能体应用、AI硬件以及研究驱动型创新。\n\n 全双工流式推理： 指模型与交互端在同一时间窗口内双向持续收发信息，而不是传统“一问一答、等整段生成完再返回”的半双工请求-响应模式。在语音、视频或桌面操控场景中，系统可以边看画面/边听指令、边做局部反馈或打断纠偏，同时在架构上常配合“快慢双层”或大小模型路由：轻量前端负责低延迟接话与动作，重型模型在后台异步推理并回插上下文，从而把体感延迟压到接近自然人机协作。\n\n System 0 / System 1 / System 2 ： 具身智能与机器人控制按响应频率和抽象层级划分的三层架构，灵感来自认知科学的“快慢思考”。\n\n System 2 是慢速高层规划与推理层（分钟级任务拆解、目标理解与异常恢复）；\n\n System 1 是中速技能与运动生成层（把感知映射到抓取、移动等连续动作或手部目标）；\n\n System 0 是高速底层执行层（百赫兹到千赫兹级的关节力矩、平衡与接触控制，更偏“小脑”或反射）。\n\n 【新播客：消费101】 \n\n 《消费101》 是《硅谷101》团队新开设的消费垂类节目，由资深消费记者&研究员麻花担任主播，是一档提供有趣、有料、有用的消费行业观察与品牌解读的播客。每周更新，欢迎关注！\n\n 【监制】 \n\n泓君\n\n 【后期】 \n\nAmei\n\n 【运营】 \n\n朱婕\n\n 【BGM】 \n\nTrace - Lennon Hutton\n\nRadar Focus - Blue Saga\n\nFlickering Torches - Christian Andersen\n\nVideo Knights - Sebastian Winskog\n\nNow or Never - Mizlo\n\n 【在这里找到我们】 \n\n公众号：硅谷101\n\n收听渠道：Apple Podcast｜Spotify｜小宇宙｜喜马拉雅｜蜻蜓FM｜荔枝FM｜网易云音乐｜QQ音乐\n\n其他平台：YouTube｜Bilibili 搜索「硅谷101播客」\n\n联系我们： podcast@sv101.net \n Special Guests: Henry Yin and 黄东旭.",
+      "fetched_at": "2026-12-21T00:23:51Z"
+    },
     {
       "id": "https://marginalrevolution.com/marginalrevolution/2026/12/toward-a-theory-of-which-countries-have-good-food.html",
       "title": "Toward a theory of which countries have good food",
