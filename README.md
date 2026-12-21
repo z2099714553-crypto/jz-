@@ -112,22 +112,40 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-21 10:36 UTC*
+*更新于 2026-12-21 21:04 UTC*
+
+**[My honest Opus 5.6 and Sonnet 5.6 review](https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas)**  
+`Lenny Rachitsky` · 刚刚  
+
+**[Who Benefits from U.S. Permitting Reform?](https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-u-s-permitting-reform.html?utm_source=rss&utm_medium=rss&utm_campaign=who-benefits-from-u-s-permitting-reform)**  
+`Tyler Cowen` · 1 小时前  
+
+**[The Intelligence Chasm](https://www.generalist.com/p/the-intelligence-chasm)**  
+`Mario Gabriele` · 3 小时前  
+
+**[Monday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-591.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-591)**  
+`Tyler Cowen` · 3 小时前  
+
+**[The 2026 Stratechery Year in Review](https://stratechery.com/2026/the-2026-stratechery-year-in-review/)**  
+`Ben Thompson` · 10 小时前  
 
 **[Germany fact of the day](https://marginalrevolution.com/marginalrevolution/2026/12/germany-fact-of-the-day-15.html?utm_source=rss&utm_medium=rss&utm_campaign=germany-fact-of-the-day-15)**  
-`Tyler Cowen` · 刚刚  
+`Tyler Cowen` · 11 小时前  
 
 **[The Lucas Museum of Narrative Art, Los Angeles](https://marginalrevolution.com/marginalrevolution/2026/12/the-lucas-museum-of-narrative-art-los-angeles.html?utm_source=rss&utm_medium=rss&utm_campaign=the-lucas-museum-of-narrative-art-los-angeles)**  
-`Tyler Cowen` · 4 小时前  
-
-**[E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型](https://sv101.fireside.fm/279)**  
-`陈茜` · 11 小时前  
-
-**[Toward a theory of which countries have good food](https://marginalrevolution.com/marginalrevolution/2026/12/toward-a-theory-of-which-countries-have-good-food.html?utm_source=rss&utm_medium=rss&utm_campaign=toward-a-theory-of-which-countries-have-good-food)**  
 `Tyler Cowen` · 15 小时前  
 
+**[Security Saves SaaS?](https://tomtunguz.com/security-saves-saas/)**  
+`Tomasz Tunguz` · 21 小时前  
+
+**[E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型](https://sv101.fireside.fm/279)**  
+`陈茜` · 22 小时前  
+
+**[Toward a theory of which countries have good food](https://marginalrevolution.com/marginalrevolution/2026/12/toward-a-theory-of-which-countries-have-good-food.html?utm_source=rss&utm_medium=rss&utm_campaign=toward-a-theory-of-which-countries-have-good-food)**  
+`Tyler Cowen` · 1 天前  
+
 **[Sunday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-595.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-595)**  
-`Tyler Cowen` · 17 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[The economics of restaurant evaluation](https://marginalrevolution.com/marginalrevolution/2026/12/the-economics-of-restaurant-evaluation.html?utm_source=rss&utm_medium=rss&utm_campaign=the-economics-of-restaurant-evaluation)**  
 `Tyler Cowen` · 1 天前  
@@ -136,27 +154,9 @@ open docs/index.html
 `Tyler Cowen` · 1 天前  
 
 **[Debt information and legal institutions in ancient Greece](https://marginalrevolution.com/marginalrevolution/2026/12/debt-information-and-legal-institutions-in-ancient-greece.html?utm_source=rss&utm_medium=rss&utm_campaign=debt-information-and-legal-institutions-in-ancient-greece)**  
-`Tyler Cowen` · 1 天前  
+`Tyler Cowen` · 2 天前  
 
 **[2027: Some Things That Could Happen](https://www.netinterest.co/p/2027-some-things-that-could-happen)**  
-`Marc Rubinstein` · 1 天前  
-
-**[Saturday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-591.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-591)**  
-`Tyler Cowen` · 1 天前  
-
-**[🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on business-built tools, and more](https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated)**  
-`Lenny Rachitsky` · 1 天前  
-
-**[The Great Recession and fertility](https://marginalrevolution.com/marginalrevolution/2026/12/the-great-recession-and-fertility.html?utm_source=rss&utm_medium=rss&utm_campaign=the-great-recession-and-fertility)**  
-`Tyler Cowen` · 2 天前  
-
-**[20VC: 10 Investing Lessons from 1,000 Angel Investments \| Why Pre-Seed Funds Do Not Make Sense and Are BS \| Missing Etched and Hugging Face and How it Changed Me as an Investor with Ed Lando](https://thetwentyminutevc.libsyn.com/20vc-10-investing-lessons-from-1000-angel-investments-why-pre-seed-funds-do-not-make-sense-and-are-bs-missing-etched-and-hugging-face-and-how-it-changed-me-as-an-investor-with-ed-lando)**  
-`Harry Stebbings` · 2 天前  
-
-**[One big reason why crime rates are falling](https://marginalrevolution.com/marginalrevolution/2026/12/one-big-reason-why-crime-rates-are-falling.html?utm_source=rss&utm_medium=rss&utm_campaign=one-big-reason-why-crime-rates-are-falling)**  
-`Tyler Cowen` · 2 天前  
-
-**[John Burn-Murdoch on improvements in teen mental health](https://marginalrevolution.com/marginalrevolution/2026/12/john-burn-murdoch-on-improvements-in-teen-mental-health.html?utm_source=rss&utm_medium=rss&utm_campaign=john-burn-murdoch-on-improvements-in-teen-mental-health)**  
-`Tyler Cowen` · 2 天前  
+`Marc Rubinstein` · 2 天前  
 
 <!-- POSTS:END -->
