@@ -112,51 +112,51 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-22 10:15 UTC*
+*更新于 2026-12-22 19:20 UTC*
+
+**[A Theory of Complexity Aversion](https://marginalrevolution.com/marginalrevolution/2026/12/a-theory-of-complexity-aversion.html?utm_source=rss&utm_medium=rss&utm_campaign=a-theory-of-complexity-aversion)**  
+`Tyler Cowen` · 刚刚  
+
+**[Sergey Levine – Will we unlock general-purpose robotics in 2027?](https://www.dwarkesh.com/p/sergey-levine-2)**  
+`Dwarkesh Patel` · 2 小时前  
+
+**[Tuesday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-600.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-600)**  
+`Tyler Cowen` · 2 小时前  
+
+**[Winter Break: December 22nd to January 4th](https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/)**  
+`Ben Thompson` · 4 小时前  
+
+**[Why AI is creating a boom of new artists \| Inside the next creator economy](https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new)**  
+`Lenny Rachitsky` · 5 小时前  
+
+**[Jeremy Stern on Art, Culture, and Politics in the Shadow of AI - [Invest Like the Best, EP.506]](https://colossus.com/episode/human-watermarks/)**  
+`Patrick O'Shaughnessy` · 6 小时前  
+
+**[Year In Review: The Knowledge Project](https://fs.blog/knowledge-project-podcast/2026-year-in-review/)**  
+`Shane Parrish` · 8 小时前  
+
+**[The Rise of Non-Employment Among Prime-Aged Men](https://marginalrevolution.com/marginalrevolution/2026/12/the-rise-of-non-employment-among-prime-aged-men.html?utm_source=rss&utm_medium=rss&utm_campaign=the-rise-of-non-employment-among-prime-aged-men)**  
+`Tyler Cowen` · 8 小时前  
 
 **[20VC: The 2026 Startup Awards: Best Founder, Best Investor, Biggest Comeback & Biggest Surprise of the Year](https://thetwentyminutevc.libsyn.com/20vc-the-2026-startup-awards-best-founder-best-investor-biggest-comeback-biggest-surprise-of-the-year)**  
-`Harry Stebbings` · 3 小时前  
+`Harry Stebbings` · 12 小时前  
 
 **[*The Race for Rare Earths*](https://marginalrevolution.com/marginalrevolution/2026/12/the-race-for-rare-earths.html?utm_source=rss&utm_medium=rss&utm_campaign=the-race-for-rare-earths)**  
-`Tyler Cowen` · 4 小时前  
+`Tyler Cowen` · 13 小时前  
+
+**[What Comes After Quadrillion?](https://tomtunguz.com/state-of-ai-2026-office-hours-recap/)**  
+`Tomasz Tunguz` · 19 小时前  
 
 **[🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste](https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review)**  
-`Lenny Rachitsky` · 13 小时前  
+`Lenny Rachitsky` · 22 小时前  
 
 **[My honest Opus 5.6 and Sonnet 5.6 review](https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas)**  
-`Lenny Rachitsky` · 13 小时前  
+`Lenny Rachitsky` · 22 小时前  
 
 **[Who Benefits from U.S. Permitting Reform?](https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-u-s-permitting-reform.html?utm_source=rss&utm_medium=rss&utm_campaign=who-benefits-from-u-s-permitting-reform)**  
-`Tyler Cowen` · 14 小时前  
+`Tyler Cowen` · 23 小时前  
 
 **[The Intelligence Chasm](https://www.generalist.com/p/the-intelligence-chasm)**  
-`Mario Gabriele` · 16 小时前  
-
-**[Monday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-591.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-591)**  
-`Tyler Cowen` · 17 小时前  
-
-**[The 2026 Stratechery Year in Review](https://stratechery.com/2026/the-2026-stratechery-year-in-review/)**  
-`Ben Thompson` · 23 小时前  
-
-**[Germany fact of the day](https://marginalrevolution.com/marginalrevolution/2026/12/germany-fact-of-the-day-15.html?utm_source=rss&utm_medium=rss&utm_campaign=germany-fact-of-the-day-15)**  
-`Tyler Cowen` · 1 天前  
-
-**[The Lucas Museum of Narrative Art, Los Angeles](https://marginalrevolution.com/marginalrevolution/2026/12/the-lucas-museum-of-narrative-art-los-angeles.html?utm_source=rss&utm_medium=rss&utm_campaign=the-lucas-museum-of-narrative-art-los-angeles)**  
-`Tyler Cowen` · 1 天前  
-
-**[Security Saves SaaS?](https://tomtunguz.com/security-saves-saas/)**  
-`Tomasz Tunguz` · 1 天前  
-
-**[E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型](https://sv101.fireside.fm/279)**  
-`陈茜` · 1 天前  
-
-**[Toward a theory of which countries have good food](https://marginalrevolution.com/marginalrevolution/2026/12/toward-a-theory-of-which-countries-have-good-food.html?utm_source=rss&utm_medium=rss&utm_campaign=toward-a-theory-of-which-countries-have-good-food)**  
-`Tyler Cowen` · 1 天前  
-
-**[Sunday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-595.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-595)**  
-`Tyler Cowen` · 1 天前  
-
-**[The economics of restaurant evaluation](https://marginalrevolution.com/marginalrevolution/2026/12/the-economics-of-restaurant-evaluation.html?utm_source=rss&utm_medium=rss&utm_campaign=the-economics-of-restaurant-evaluation)**  
-`Tyler Cowen` · 2 天前  
+`Mario Gabriele` · 1 天前  
 
 <!-- POSTS:END -->
