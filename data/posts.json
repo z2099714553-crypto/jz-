@@ -1,7 +1,24 @@
 {
-  "generated_at": "2026-12-21T21:04:20Z",
-  "count": 782,
+  "generated_at": "2026-12-22T02:41:01Z",
+  "count": 780,
   "posts": [
+    {
+      "id": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
+      "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
+      "link": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
+      "published": "2026-12-21T21:09:52Z",
+      "source": "Lenny's Newsletter",
+      "author": "Lenny Rachitsky",
+      "lang": "en",
+      "tags": [
+        "产品",
+        "增长",
+        "访谈"
+      ],
+      "type": "interview",
+      "raw_text": "Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste \n\n Listen now on YouTube Spotify Apple Podcasts \n\n Brought to you by: \n Exa Search engine built for AI agents\n\n GiveDirectly Send cash to the world s poorest\n\n In this solo episode, Claire puts Claude Opus 5.6 and Sonnet 5.6 through a week of real work, from one-shotting a Devin clone and running an overnight AI platform build to fixing billing issues, cutting videos, and making holiday 3D games. She explains why Sonnet is becoming her everyday workhorse, where Opus still shines, and why both models need better product and design taste.\n Biggest takeaways: Engineering speed has outpaced product and design taste. Models keep getting better at coding because code is easy to verify. Product judgment and visual taste are harder, so just make it good no longer works without strong human direction or a real design system.\n\n Opus 5.6 is one of the most powerful and unpredictable models Claire has tested. At high effort, it built Shopfloor, created Homeroom to manage local Claude and Codex sessions, and grew an AI platform from 967 to 1,235 passing tests overnight. It also rewrote 27 courses without checking in and failed on five projects.\n\n Sonnet 5.6 is the surprise winner for tactical, repeatable work. At half the price of Opus, it handled bug fixes, analytics, video cuts, and scaled five sample pages into 74 outreach pages. Claire expects to move many everyday workloads from Opus to Sonnet.\n\n Start both models at high effort, but manage them differently. Opus benefits from tight scope and explicit checkpoints, while Sonnet should first inventory existing components, research, and prior versions before writing anything. Medium effort consistently underperformed.\n\n Budgeted overnight runs work surprisingly well with Opus. Give it a hard time limit, spending cap, and evidence bar, such as opening a tested pull request and documenting what remains incomplete. With those constraints, Opus can manage long autonomous runs effectively.\n\n References produce better results than greenfield prompts. Opus delivered a strong ChatPRD redesign because it had a clear design system to follow, while Ninety North improved when grounded in Ari Dutilh s Small SF. Left entirely on its own, the model s taste becomes wildly inconsistent.\n\n One-shot holiday games are impressive prototypes, not finished products. Santa s Midnight Route, Ice and Dust Racing, Ninety North, and World of Wrapcraft show how far coding ability has come, especially for parents building better games for their kids. But Claire still considers them slop until experienced game designers add real craft.\n\n The best workflow remains multi-model. Claire trusts Gemini 4 Neon for product thinking, planning, and architecture, and GPT-6.3 Astra for 3D, video, images, and audio. Opus 5.6 and Sonnet 5.6 handle the heavy coding and tactical execution.\n\n If you re enjoying these episodes, reply and let me know what you d love to learn more about: AI workflows, hiring, growth, product strategy anything.\n Catch you next week,\nLenny\n P.S. Want every new episode delivered the moment it drops? Hit Follow on your favorite podcast app.",
+      "fetched_at": "2026-12-22T02:40:43Z"
+    },
     {
       "id": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
       "title": "My honest Opus 5.6 and Sonnet 5.6 review",
@@ -12555,55 +12572,6 @@
       "type": "blog",
       "raw_text": "1. Constance Reid, Hilbert . We should all be reading more mathematics these days, right? Because the field is on fire. Hilbert is not a bad place to start, and I found this book clear and biographical in a good way. It is less on the math and more closely tied to broader German history. Soon to come is Jeremy J. Gray, The Hilbert Challenge.\n\n 2. Ben Buchanan and Tantum Collins, The Bitter Struggle: Superintelligence, Superpowers, and the Fate of the World . This will become the standard source on the history of chip bans, the surrounding technological developments, and chip and AI policy under the Biden administration. Written by the people who were there.\n\n 3. Jeanna Smialek, The Invisible Hand of Maria Edgeworth: How a Nineteenth-Century Novelist Taught the World Economics . Maria Edgeworth was an Anglo-Irish writer and novelist, Castle Rackrent being my favorite book by her. This study of her work is excellent and much-needed.\n\n 4. Anton Jä g er Hyperpolitics: Extreme Politicization without Political Consequences . I am sorry, but this book just isn t very good. The title and subtitle are spot on, but the author just does not have enough accurate factual knowledge about the world.\n\n 5. Robert Alter, The Language of Fiction: The Craft of Writing and the Pleasures of Reading . A wonderful short take on why reading fiction is so worthwhile. As one might expect, Alter has exquisite taste. The last two pages of the work are marred by some not very good comments about LLMs, but overall this is excellent.\n\n There is Ed Conway, Trade World: The Ties that Bound Our Past and May Unravel Our Future .\n\n Owen Zidar and Eric Zwick, The Everywhere Millionaire: Who is Really Rich in America and How They Got There . Not a b.s. whiner sort of book, based on real data and written by real economists.\n\n Matthew Botvinick, AI & Political Freedom: The Risk to Democracy and How to Respond , contains plenty of analysis and social science. The author is now with Anthropic.\n\n And Branko Milanovic, The Great Global Transformation: The United States, China, and the Remaking of the World Economic Order . I find his concept of National Market Liberalism useful.\n\n The post What I ve been reading appeared first on Marginal REVOLUTION .",
       "fetched_at": "2026-09-23T04:46:06Z"
-    },
-    {
-      "id": "https://www.platformer.news/meta-muse-consumer-agents",
-      "title": "Muse is having a moment",
-      "link": "https://www.platformer.news/meta-muse-consumer-agents/",
-      "published": "2026-09-23T00:25:13Z",
-      "source": "Platformer",
-      "author": "Casey Newton",
-      "lang": "en",
-      "tags": [
-        "平台经济",
-        "科技商业"
-      ],
-      "type": "blog",
-      "raw_text": "Are consumer agents the future — or a mirage?",
-      "fetched_at": "2026-09-23T04:46:07Z"
-    },
-    {
-      "id": "https://tomtunguz.com/the-most-important-market-in-ai-is-the-middle",
-      "title": "The Most Important Market in AI is the Middle",
-      "link": "https://tomtunguz.com/the-most-important-market-in-ai-is-the-middle/",
-      "published": "2026-09-23T00:00:00Z",
-      "source": "Tomasz Tunguz",
-      "author": "Tomasz Tunguz",
-      "lang": "en",
-      "tags": [
-        "SaaS",
-        "数据分析"
-      ],
-      "type": "blog",
-      "raw_text": "Yesterday, Anthropic released a new model & cut its price. Ninety minutes later, OpenAI did the same.\n\n Most business AI use is the messy middle: multi-step workflows that need a smart enough model at a price a company can afford. It is the most important part of the market today, & it is where the competition is fiercest. The price cuts are the evidence.\n\n In June, Anthropic set the frontier price at $10 & $50 per million tokens with Fable 5. In July, OpenAI answered with GPT-5.6 Sol at $5 & $30, matching that capability at a third of the cost per task.\n\n The Opus line had never moved. Opus 4.5, 4, 4.8 & 5 all listed at $5 & $25 per million tokens. Yesterday&rsquo;s cut was the first.\n\n It is even more extreme at the low end. OpenAI cut Luna by 80% in July, then cut it another 50% yesterday.\n\n More than just closed source rivalry, open models deflate prices too. The generics on the AI grocery aisle run a majority of token volume on the gateways that publish data, at an 86% discount to the blended price of closed models.\n\n Large customers pursue even greater savings with fine tuning. Cursor&rsquo;s Composer 2 fine tuned Kimi K2.5, an open-weight base, cutting its overall cost 86% against its previous in-house model. Harvey did the same, cutting cost per cell 55% against Sonnet 5 while scoring higher than Fable 5.\n\n But the right tail of the market is thinner than almost anyone forecast. Anthropic&rsquo;s Fable 5.1, its most capable & most expensive model, commanded only 3.7% of gateway spending in its first twelve days. Its predecessor peaked at 13.2% when access was restored in July, then fell to 4.9% a month later when Opus 5 shipped at half the price. Among large corporate accounts, frontier models fell from 53% of token consumption in early August to 45% by September.\n\n Demand for intelligence is not a pyramid with a small, wealthy peak paying for everything beneath it. It is a normal distribution with a fat middle. The middle buys intelligence per dollar.\n\n Intelligence costs keep plummeting. What enterprises demand from AI does not change nearly as fast. So the tier that satisfies a fixed requirement keeps getting cheaper.\n\n As intelligence per dollar explodes, the distribution of tokens may shift to commodity. Whether that happens will determine the economics of the AI market.",
-      "fetched_at": "2026-09-23T21:30:42Z"
-    },
-    {
-      "id": "https://www.lennysnewsletter.com/p/opus-55-vs-gpt-6-sol-which-model",
-      "title": "Opus 5.5 vs. GPT-6 Sol: which model won my blind taste test?",
-      "link": "https://www.lennysnewsletter.com/p/opus-55-vs-gpt-6-sol-which-model",
-      "published": "2026-09-22T23:12:49Z",
-      "source": "Lenny's Newsletter",
-      "author": "Lenny Rachitsky",
-      "lang": "en",
-      "tags": [
-        "产品",
-        "增长",
-        "访谈"
-      ],
-      "type": "interview",
-      "raw_text": "Listen or watch on YouTube , Spotify , or Apple Podcasts \n\n I got up early to record an Opus 5.5 review. Then Anthropic and OpenAI dropped new models on the same morning, and I decided to do something I d never done before: take the How I AI bench live. I put GPT-6 Astra, GPT-6 Sol, Claude Opus 5.5, and more through the work I actually care about: emails, PRDs, frontend prototypes, backend work, long-running agents, SVGs, and video editing. I scored the outputs without knowing which model made them, so you get to watch me make predictions, change my mind, and reveal my own very inconsistent taste. Astra won my heart. Opus 5.5 won my week. Sol still has me split. There s a creative result I got completely wrong, an LLM judge that disagreed with me, and a return to Barbie Bench: the 3D fashion game that keeps reminding me how far we have to go. The hands are tragic. AGI has not arrived.\n \n What you ll learn: How I run the How I AI bench blind, and what gets an output a bad score before I even know which model made it \n\n Why Astra won my heart while Opus 5.5 might be overall strongest, especially for long-running agents and B2B frontend \n\n Where Sol still wins me over on clear writing, readable PRDs, and price \n\n The character SVG results that completely overturned my prediction about Anthropic \n\n What happened when I asked these models to edit video, and why I think skills explain part of the disappointment \n\n Why an LLM judge disagreed with my rankings, and what it was rewarding that I wasn t \n\n In this episode, we cover: ( 00:00 ) LIVE setup and new model launches\n ( 01:30 ) What s new in Opus 5.5, Sol, and Luna\n ( 04:11 ) Guardrails, personality, and speed\n ( 09:00 ) The How I AI bench and blind evaluation process\n ( 11:31 ) Email and personal-productivity results\n ( 13:50 ) Frontend prototype vibe checks\n ( 24:10 ) Backend, agent personality, and long-running tasks\n ( 28:25 ) SVG illustration test\n ( 29:48 ) AI video-editing results\n ( 30:43 ) Predictions before the reveal\n ( 31:20 ) Barbie Bench: the 3D fashion-game test\n ( 34:17 ) Results: Astra, Sol, and Opus 5.5\n ( 35:04 ) Writing clarity and creative surprises\n ( 36:51 ) Why the LLM judge disagreed with me\n ( 37:24 ) What each model is actually best for\n \n Tools referenced: Claude Opus 5.5: https://www.anthropic.com/claude-opus-5-5 \n GPT-6 Sol and Luna: https://openai.com/index/introducing-gpt-6-sol-and-luna/ \n Codex (OpenAI): https://openai.com/codex \n \n Where to find Claire Vo: ChatPRD: https://www.chatprd.ai/ \n Website: https://clairevo.com/ \n LinkedIn: https://www.linkedin.com/in/clairevo/ \n X: https://x.com/clairevo \n \n Production and marketing by https://penname.co/ . For inquiries about sponsoring the podcast, email jordan@penname.co.",
-      "fetched_at": "2026-09-23T04:46:08Z"
     }
   ]
 }
