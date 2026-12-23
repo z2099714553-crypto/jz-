@@ -112,49 +112,49 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-22 19:20 UTC*
+*更新于 2026-12-23 01:24 UTC*
 
 **[A Theory of Complexity Aversion](https://marginalrevolution.com/marginalrevolution/2026/12/a-theory-of-complexity-aversion.html?utm_source=rss&utm_medium=rss&utm_campaign=a-theory-of-complexity-aversion)**  
-`Tyler Cowen` · 刚刚  
+`Tyler Cowen` · 6 小时前  
 
 **[Sergey Levine – Will we unlock general-purpose robotics in 2027?](https://www.dwarkesh.com/p/sergey-levine-2)**  
-`Dwarkesh Patel` · 2 小时前  
+`Dwarkesh Patel` · 8 小时前  
 
 **[Tuesday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-600.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-600)**  
-`Tyler Cowen` · 2 小时前  
-
-**[Winter Break: December 22nd to January 4th](https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/)**  
-`Ben Thompson` · 4 小时前  
-
-**[Why AI is creating a boom of new artists \| Inside the next creator economy](https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new)**  
-`Lenny Rachitsky` · 5 小时前  
-
-**[Jeremy Stern on Art, Culture, and Politics in the Shadow of AI - [Invest Like the Best, EP.506]](https://colossus.com/episode/human-watermarks/)**  
-`Patrick O'Shaughnessy` · 6 小时前  
-
-**[Year In Review: The Knowledge Project](https://fs.blog/knowledge-project-podcast/2026-year-in-review/)**  
-`Shane Parrish` · 8 小时前  
-
-**[The Rise of Non-Employment Among Prime-Aged Men](https://marginalrevolution.com/marginalrevolution/2026/12/the-rise-of-non-employment-among-prime-aged-men.html?utm_source=rss&utm_medium=rss&utm_campaign=the-rise-of-non-employment-among-prime-aged-men)**  
 `Tyler Cowen` · 8 小时前  
 
+**[Winter Break: December 22nd to January 4th](https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/)**  
+`Ben Thompson` · 10 小时前  
+
+**[Why AI is creating a boom of new artists \| Inside the next creator economy](https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new)**  
+`Lenny Rachitsky` · 11 小时前  
+
+**[Jeremy Stern on Art, Culture, and Politics in the Shadow of AI - [Invest Like the Best, EP.506]](https://colossus.com/episode/human-watermarks/)**  
+`Patrick O'Shaughnessy` · 12 小时前  
+
+**[Year In Review: The Knowledge Project](https://fs.blog/knowledge-project-podcast/2026-year-in-review/)**  
+`Shane Parrish` · 14 小时前  
+
+**[The Rise of Non-Employment Among Prime-Aged Men](https://marginalrevolution.com/marginalrevolution/2026/12/the-rise-of-non-employment-among-prime-aged-men.html?utm_source=rss&utm_medium=rss&utm_campaign=the-rise-of-non-employment-among-prime-aged-men)**  
+`Tyler Cowen` · 14 小时前  
+
 **[20VC: The 2026 Startup Awards: Best Founder, Best Investor, Biggest Comeback & Biggest Surprise of the Year](https://thetwentyminutevc.libsyn.com/20vc-the-2026-startup-awards-best-founder-best-investor-biggest-comeback-biggest-surprise-of-the-year)**  
-`Harry Stebbings` · 12 小时前  
+`Harry Stebbings` · 18 小时前  
 
 **[*The Race for Rare Earths*](https://marginalrevolution.com/marginalrevolution/2026/12/the-race-for-rare-earths.html?utm_source=rss&utm_medium=rss&utm_campaign=the-race-for-rare-earths)**  
-`Tyler Cowen` · 13 小时前  
+`Tyler Cowen` · 19 小时前  
 
 **[What Comes After Quadrillion?](https://tomtunguz.com/state-of-ai-2026-office-hours-recap/)**  
-`Tomasz Tunguz` · 19 小时前  
+`Tomasz Tunguz` · 1 天前  
 
 **[🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste](https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review)**  
-`Lenny Rachitsky` · 22 小时前  
+`Lenny Rachitsky` · 1 天前  
 
 **[My honest Opus 5.6 and Sonnet 5.6 review](https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas)**  
-`Lenny Rachitsky` · 22 小时前  
+`Lenny Rachitsky` · 1 天前  
 
 **[Who Benefits from U.S. Permitting Reform?](https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-u-s-permitting-reform.html?utm_source=rss&utm_medium=rss&utm_campaign=who-benefits-from-u-s-permitting-reform)**  
-`Tyler Cowen` · 23 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[The Intelligence Chasm](https://www.generalist.com/p/the-intelligence-chasm)**  
 `Mario Gabriele` · 1 天前  
