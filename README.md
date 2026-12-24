@@ -112,28 +112,34 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-24 01:29 UTC*
+*更新于 2026-12-24 10:24 UTC*
+
+**[Economic Development and the Production of Eminent Individuals](https://marginalrevolution.com/marginalrevolution/2026/12/economic-development-and-the-production-of-eminent-individuals.html?utm_source=rss&utm_medium=rss&utm_campaign=economic-development-and-the-production-of-eminent-individuals)**  
+`Tyler Cowen` · 3 小时前  
+
+**[Conduct in U.S. Labor Markets](https://marginalrevolution.com/marginalrevolution/2026/12/conduct-in-u-s-labor-markets.html?utm_source=rss&utm_medium=rss&utm_campaign=conduct-in-u-s-labor-markets)**  
+`Tyler Cowen` · 4 小时前  
 
 **[The market is pricing AI for drug discovery](https://marginalrevolution.com/marginalrevolution/2026/12/the-market-is-pricing-ai-for-drug-discovery.html?utm_source=rss&utm_medium=rss&utm_campaign=the-market-is-pricing-ai-for-drug-discovery)**  
-`Tyler Cowen` · 5 小时前  
+`Tyler Cowen` · 14 小时前  
 
 **[Wednesday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-585.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-585)**  
-`Tyler Cowen` · 8 小时前  
-
-**[How Microsoft fixed Copilot, and why context beats smarter models \| Jacob Andreou (Microsoft)](https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why)**  
-`Lenny Rachitsky` · 12 小时前  
-
-**[Conversations with Tyler 2026 Retrospective](https://cowenconvos.libsyn.com/conversations-with-tyler-2026-retrospective)**  
-`Tyler Cowen` · 13 小时前  
-
-**[Australia fact of the day](https://marginalrevolution.com/marginalrevolution/2026/12/australia-fact-of-the-day-4.html?utm_source=rss&utm_medium=rss&utm_campaign=australia-fact-of-the-day-4)**  
 `Tyler Cowen` · 17 小时前  
 
+**[How Microsoft fixed Copilot, and why context beats smarter models \| Jacob Andreou (Microsoft)](https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why)**  
+`Lenny Rachitsky` · 21 小时前  
+
+**[Conversations with Tyler 2026 Retrospective](https://cowenconvos.libsyn.com/conversations-with-tyler-2026-retrospective)**  
+`Tyler Cowen` · 22 小时前  
+
+**[Australia fact of the day](https://marginalrevolution.com/marginalrevolution/2026/12/australia-fact-of-the-day-4.html?utm_source=rss&utm_medium=rss&utm_campaign=australia-fact-of-the-day-4)**  
+`Tyler Cowen` · 1 天前  
+
 **[Matt Clifford on where the food is good and why](https://marginalrevolution.com/marginalrevolution/2026/12/matt-clifford-on-where-the-food-is-good-and-why.html?utm_source=rss&utm_medium=rss&utm_campaign=matt-clifford-on-where-the-food-is-good-and-why)**  
-`Tyler Cowen` · 19 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[Clint Eastwood, RIP](https://marginalrevolution.com/marginalrevolution/2026/12/clint-eastwood-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=clint-eastwood-rip)**  
-`Tyler Cowen` · 23 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[A Theory of Complexity Aversion](https://marginalrevolution.com/marginalrevolution/2026/12/a-theory-of-complexity-aversion.html?utm_source=rss&utm_medium=rss&utm_campaign=a-theory-of-complexity-aversion)**  
 `Tyler Cowen` · 1 天前  
@@ -152,11 +158,5 @@ open docs/index.html
 
 **[Jeremy Stern on Art, Culture, and Politics in the Shadow of AI - [Invest Like the Best, EP.506]](https://colossus.com/episode/human-watermarks/)**  
 `Patrick O'Shaughnessy` · 1 天前  
-
-**[Year In Review: The Knowledge Project](https://fs.blog/knowledge-project-podcast/2026-year-in-review/)**  
-`Shane Parrish` · 1 天前  
-
-**[The Rise of Non-Employment Among Prime-Aged Men](https://marginalrevolution.com/marginalrevolution/2026/12/the-rise-of-non-employment-among-prime-aged-men.html?utm_source=rss&utm_medium=rss&utm_campaign=the-rise-of-non-employment-among-prime-aged-men)**  
-`Tyler Cowen` · 1 天前  
 
 <!-- POSTS:END -->
