@@ -112,25 +112,31 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-24 10:24 UTC*
+*更新于 2026-12-24 18:44 UTC*
+
+**[Thursday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-583.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-583)**  
+`Tyler Cowen` · 1 小时前  
+
+**[Santa: An Interesting Perspective](https://marginalrevolution.com/marginalrevolution/2026/12/santa-an-interesting-perspective.html?utm_source=rss&utm_medium=rss&utm_campaign=santa-an-interesting-perspective)**  
+`Tyler Cowen` · 6 小时前  
 
 **[Economic Development and the Production of Eminent Individuals](https://marginalrevolution.com/marginalrevolution/2026/12/economic-development-and-the-production-of-eminent-individuals.html?utm_source=rss&utm_medium=rss&utm_campaign=economic-development-and-the-production-of-eminent-individuals)**  
-`Tyler Cowen` · 3 小时前  
+`Tyler Cowen` · 11 小时前  
 
 **[Conduct in U.S. Labor Markets](https://marginalrevolution.com/marginalrevolution/2026/12/conduct-in-u-s-labor-markets.html?utm_source=rss&utm_medium=rss&utm_campaign=conduct-in-u-s-labor-markets)**  
-`Tyler Cowen` · 4 小时前  
+`Tyler Cowen` · 12 小时前  
 
 **[The market is pricing AI for drug discovery](https://marginalrevolution.com/marginalrevolution/2026/12/the-market-is-pricing-ai-for-drug-discovery.html?utm_source=rss&utm_medium=rss&utm_campaign=the-market-is-pricing-ai-for-drug-discovery)**  
-`Tyler Cowen` · 14 小时前  
+`Tyler Cowen` · 22 小时前  
 
 **[Wednesday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-585.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-585)**  
-`Tyler Cowen` · 17 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[How Microsoft fixed Copilot, and why context beats smarter models \| Jacob Andreou (Microsoft)](https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why)**  
-`Lenny Rachitsky` · 21 小时前  
+`Lenny Rachitsky` · 1 天前  
 
 **[Conversations with Tyler 2026 Retrospective](https://cowenconvos.libsyn.com/conversations-with-tyler-2026-retrospective)**  
-`Tyler Cowen` · 22 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[Australia fact of the day](https://marginalrevolution.com/marginalrevolution/2026/12/australia-fact-of-the-day-4.html?utm_source=rss&utm_medium=rss&utm_campaign=australia-fact-of-the-day-4)**  
 `Tyler Cowen` · 1 天前  
@@ -145,18 +151,12 @@ open docs/index.html
 `Tyler Cowen` · 1 天前  
 
 **[Sergey Levine – Will we unlock general-purpose robotics in 2027?](https://www.dwarkesh.com/p/sergey-levine-2)**  
-`Dwarkesh Patel` · 1 天前  
+`Dwarkesh Patel` · 2 天前  
 
 **[Tuesday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-600.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-600)**  
-`Tyler Cowen` · 1 天前  
+`Tyler Cowen` · 2 天前  
 
 **[Winter Break: December 22nd to January 4th](https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/)**  
-`Ben Thompson` · 1 天前  
-
-**[Why AI is creating a boom of new artists \| Inside the next creator economy](https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new)**  
-`Lenny Rachitsky` · 1 天前  
-
-**[Jeremy Stern on Art, Culture, and Politics in the Shadow of AI - [Invest Like the Best, EP.506]](https://colossus.com/episode/human-watermarks/)**  
-`Patrick O'Shaughnessy` · 1 天前  
+`Ben Thompson` · 2 天前  
 
 <!-- POSTS:END -->
