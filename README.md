@@ -112,28 +112,31 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-23 19:00 UTC*
+*更新于 2026-12-24 01:29 UTC*
+
+**[The market is pricing AI for drug discovery](https://marginalrevolution.com/marginalrevolution/2026/12/the-market-is-pricing-ai-for-drug-discovery.html?utm_source=rss&utm_medium=rss&utm_campaign=the-market-is-pricing-ai-for-drug-discovery)**  
+`Tyler Cowen` · 5 小时前  
 
 **[Wednesday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-585.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-585)**  
-`Tyler Cowen` · 2 小时前  
+`Tyler Cowen` · 8 小时前  
 
 **[How Microsoft fixed Copilot, and why context beats smarter models \| Jacob Andreou (Microsoft)](https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why)**  
-`Lenny Rachitsky` · 5 小时前  
+`Lenny Rachitsky` · 12 小时前  
 
 **[Conversations with Tyler 2026 Retrospective](https://cowenconvos.libsyn.com/conversations-with-tyler-2026-retrospective)**  
-`Tyler Cowen` · 6 小时前  
-
-**[Australia fact of the day](https://marginalrevolution.com/marginalrevolution/2026/12/australia-fact-of-the-day-4.html?utm_source=rss&utm_medium=rss&utm_campaign=australia-fact-of-the-day-4)**  
-`Tyler Cowen` · 10 小时前  
-
-**[Matt Clifford on where the food is good and why](https://marginalrevolution.com/marginalrevolution/2026/12/matt-clifford-on-where-the-food-is-good-and-why.html?utm_source=rss&utm_medium=rss&utm_campaign=matt-clifford-on-where-the-food-is-good-and-why)**  
 `Tyler Cowen` · 13 小时前  
 
+**[Australia fact of the day](https://marginalrevolution.com/marginalrevolution/2026/12/australia-fact-of-the-day-4.html?utm_source=rss&utm_medium=rss&utm_campaign=australia-fact-of-the-day-4)**  
+`Tyler Cowen` · 17 小时前  
+
+**[Matt Clifford on where the food is good and why](https://marginalrevolution.com/marginalrevolution/2026/12/matt-clifford-on-where-the-food-is-good-and-why.html?utm_source=rss&utm_medium=rss&utm_campaign=matt-clifford-on-where-the-food-is-good-and-why)**  
+`Tyler Cowen` · 19 小时前  
+
 **[Clint Eastwood, RIP](https://marginalrevolution.com/marginalrevolution/2026/12/clint-eastwood-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=clint-eastwood-rip)**  
-`Tyler Cowen` · 16 小时前  
+`Tyler Cowen` · 23 小时前  
 
 **[A Theory of Complexity Aversion](https://marginalrevolution.com/marginalrevolution/2026/12/a-theory-of-complexity-aversion.html?utm_source=rss&utm_medium=rss&utm_campaign=a-theory-of-complexity-aversion)**  
-`Tyler Cowen` · 23 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[Sergey Levine – Will we unlock general-purpose robotics in 2027?](https://www.dwarkesh.com/p/sergey-levine-2)**  
 `Dwarkesh Patel` · 1 天前  
@@ -155,8 +158,5 @@ open docs/index.html
 
 **[The Rise of Non-Employment Among Prime-Aged Men](https://marginalrevolution.com/marginalrevolution/2026/12/the-rise-of-non-employment-among-prime-aged-men.html?utm_source=rss&utm_medium=rss&utm_campaign=the-rise-of-non-employment-among-prime-aged-men)**  
 `Tyler Cowen` · 1 天前  
-
-**[20VC: The 2026 Startup Awards: Best Founder, Best Investor, Biggest Comeback & Biggest Surprise of the Year](https://thetwentyminutevc.libsyn.com/20vc-the-2026-startup-awards-best-founder-best-investor-biggest-comeback-biggest-surprise-of-the-year)**  
-`Harry Stebbings` · 1 天前  
 
 <!-- POSTS:END -->
