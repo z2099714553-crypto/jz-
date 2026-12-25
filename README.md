@@ -112,22 +112,25 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-25 01:21 UTC*
+*更新于 2026-12-25 10:34 UTC*
+
+**[Merry Christmas!](https://marginalrevolution.com/marginalrevolution/2026/12/merry-christmas-18.html?utm_source=rss&utm_medium=rss&utm_campaign=merry-christmas-18)**  
+`Tyler Cowen` · 4 小时前  
 
 **[科技爱好者周刊（第 425 期）：数学末日](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html)**  
-`阮一峰` · 刚刚  
+`阮一峰` · 10 小时前  
 
 **[Thursday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-583.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-583)**  
-`Tyler Cowen` · 8 小时前  
+`Tyler Cowen` · 17 小时前  
 
 **[Santa: An Interesting Perspective](https://marginalrevolution.com/marginalrevolution/2026/12/santa-an-interesting-perspective.html?utm_source=rss&utm_medium=rss&utm_campaign=santa-an-interesting-perspective)**  
-`Tyler Cowen` · 13 小时前  
+`Tyler Cowen` · 22 小时前  
 
 **[Economic Development and the Production of Eminent Individuals](https://marginalrevolution.com/marginalrevolution/2026/12/economic-development-and-the-production-of-eminent-individuals.html?utm_source=rss&utm_medium=rss&utm_campaign=economic-development-and-the-production-of-eminent-individuals)**  
-`Tyler Cowen` · 18 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[Conduct in U.S. Labor Markets](https://marginalrevolution.com/marginalrevolution/2026/12/conduct-in-u-s-labor-markets.html?utm_source=rss&utm_medium=rss&utm_campaign=conduct-in-u-s-labor-markets)**  
-`Tyler Cowen` · 19 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[The market is pricing AI for drug discovery](https://marginalrevolution.com/marginalrevolution/2026/12/the-market-is-pricing-ai-for-drug-discovery.html?utm_source=rss&utm_medium=rss&utm_campaign=the-market-is-pricing-ai-for-drug-discovery)**  
 `Tyler Cowen` · 1 天前  
@@ -142,21 +145,18 @@ open docs/index.html
 `Tyler Cowen` · 1 天前  
 
 **[Australia fact of the day](https://marginalrevolution.com/marginalrevolution/2026/12/australia-fact-of-the-day-4.html?utm_source=rss&utm_medium=rss&utm_campaign=australia-fact-of-the-day-4)**  
-`Tyler Cowen` · 1 天前  
+`Tyler Cowen` · 2 天前  
 
 **[Matt Clifford on where the food is good and why](https://marginalrevolution.com/marginalrevolution/2026/12/matt-clifford-on-where-the-food-is-good-and-why.html?utm_source=rss&utm_medium=rss&utm_campaign=matt-clifford-on-where-the-food-is-good-and-why)**  
-`Tyler Cowen` · 1 天前  
+`Tyler Cowen` · 2 天前  
 
 **[Clint Eastwood, RIP](https://marginalrevolution.com/marginalrevolution/2026/12/clint-eastwood-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=clint-eastwood-rip)**  
-`Tyler Cowen` · 1 天前  
+`Tyler Cowen` · 2 天前  
 
 **[A Theory of Complexity Aversion](https://marginalrevolution.com/marginalrevolution/2026/12/a-theory-of-complexity-aversion.html?utm_source=rss&utm_medium=rss&utm_campaign=a-theory-of-complexity-aversion)**  
 `Tyler Cowen` · 2 天前  
 
 **[Sergey Levine – Will we unlock general-purpose robotics in 2027?](https://www.dwarkesh.com/p/sergey-levine-2)**  
 `Dwarkesh Patel` · 2 天前  
-
-**[Tuesday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-600.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-600)**  
-`Tyler Cowen` · 2 天前  
 
 <!-- POSTS:END -->
