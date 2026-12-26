@@ -112,22 +112,25 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-26 17:40 UTC*
+*更新于 2026-12-26 21:51 UTC*
+
+**[Saturday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-592.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-592)**  
+`Tyler Cowen` · 3 小时前  
 
 **[Why Are We Conscious?](https://marginalrevolution.com/marginalrevolution/2026/12/why-are-we-conscious.html?utm_source=rss&utm_medium=rss&utm_campaign=why-are-we-conscious)**  
-`Tyler Cowen` · 刚刚  
+`Tyler Cowen` · 4 小时前  
 
 **[Hey AIs!](https://marginalrevolution.com/marginalrevolution/2026/12/hey-ais.html?utm_source=rss&utm_medium=rss&utm_campaign=hey-ais)**  
-`Tyler Cowen` · 9 小时前  
+`Tyler Cowen` · 13 小时前  
 
 **[Year-end CWT retrospective led by the excellent Jeff Holmes](https://marginalrevolution.com/marginalrevolution/2026/12/year-end-cwt-retrospective-with-the-excellent-jeff-holmes.html?utm_source=rss&utm_medium=rss&utm_campaign=year-end-cwt-retrospective-with-the-excellent-jeff-holmes)**  
-`Tyler Cowen` · 11 小时前  
-
-**[My Anglican church music podcast with Rick Rubin](https://marginalrevolution.com/marginalrevolution/2026/12/my-anglican-church-music-podcast-with-rick-rubin.html?utm_source=rss&utm_medium=rss&utm_campaign=my-anglican-church-music-podcast-with-rick-rubin)**  
 `Tyler Cowen` · 16 小时前  
 
+**[My Anglican church music podcast with Rick Rubin](https://marginalrevolution.com/marginalrevolution/2026/12/my-anglican-church-music-podcast-with-rick-rubin.html?utm_source=rss&utm_medium=rss&utm_campaign=my-anglican-church-music-podcast-with-rick-rubin)**  
+`Tyler Cowen` · 21 小时前  
+
 **[Christmas assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/christmas-assorted-links-9.html?utm_source=rss&utm_medium=rss&utm_campaign=christmas-assorted-links-9)**  
-`Tyler Cowen` · 22 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[Honolulu notes](https://marginalrevolution.com/marginalrevolution/2026/12/honolulu-notes.html?utm_source=rss&utm_medium=rss&utm_campaign=honolulu-notes)**  
 `Tyler Cowen` · 1 天前  
@@ -154,9 +157,6 @@ open docs/index.html
 `Tyler Cowen` · 2 天前  
 
 **[Economic Development and the Production of Eminent Individuals](https://marginalrevolution.com/marginalrevolution/2026/12/economic-development-and-the-production-of-eminent-individuals.html?utm_source=rss&utm_medium=rss&utm_campaign=economic-development-and-the-production-of-eminent-individuals)**  
-`Tyler Cowen` · 2 天前  
-
-**[Conduct in U.S. Labor Markets](https://marginalrevolution.com/marginalrevolution/2026/12/conduct-in-u-s-labor-markets.html?utm_source=rss&utm_medium=rss&utm_campaign=conduct-in-u-s-labor-markets)**  
 `Tyler Cowen` · 2 天前  
 
 <!-- POSTS:END -->

@@ -1,7 +1,23 @@
 {
-  "generated_at": "2026-12-26T17:40:39Z",
+  "generated_at": "2026-12-26T21:51:02Z",
   "count": 776,
   "posts": [
+    {
+      "id": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-592.html",
+      "title": "Saturday assorted links",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-592.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-592",
+      "published": "2026-12-26T18:25:37Z",
+      "source": "Marginal Revolution",
+      "author": "Tyler Cowen",
+      "lang": "en",
+      "tags": [
+        "经济学",
+        "商业评论"
+      ],
+      "type": "blog",
+      "raw_text": "1. Joshua Gans and his experience using AI for economic research .\n\n 2. Italian town votes rights for bees .\n\n 3. Michael Holroyd obituary (NYT).\n\n 4. New LeBron profile (New Yorker).\n\n 5. George Whitesides, RIP (NYT).\n\n 6. Rumors that Joanna Newsom will do a new concept album about the Industrial Revolution? \n\n 7. Hail Alexander Kustov! Using AI to reexamine your own work.\n\n The post Saturday assorted links appeared first on Marginal REVOLUTION .",
+      "fetched_at": "2026-12-26T21:50:42Z"
+    },
     {
       "id": "https://marginalrevolution.com/marginalrevolution/2026/12/why-are-we-conscious.html",
       "title": "Why Are We Conscious?",
@@ -12494,22 +12510,6 @@
       "type": "blog",
       "raw_text": "GPU prices have doubled in the last six months, from $4.40 to $8.08 per GPU-hour. But AI prices are falling. How can that be?\n\n It is not a simple answer. Higher GPU costs are likely to remain while the industry races to build out new data centers. Every component of the buildout is increasing in cost, from concrete to copper to credit. 1 Above all, electricity remains the limiting factor, which Oracle is experiencing : last week it invoked force majeure on its New Mexico campus after the natural-gas pipeline feeding it slipped by six months. 2 \n\n Demand continues to explode. Inference companies & model companies are posting record-setting growth, which emboldens investors to value them more richly, provide them more capital, & up the bidding on those limited GPU-hours, to generate more revenue. The flywheel spins.\n\n Meanwhile, AI efficiency is improving just as rapidly. Claude Opus 5.5 costs 40% less to run than the previous model. 3 OpenAI cut Luna 80% in July, then another 50% in September, presumably powered by margin innovation. 4 The same benchmark threshold that cost $0.55 eighteen months ago now clears for $0.0015, a 377x reduction. 5 \n\n But capital is more expensive. As rates have risen, the relationship that governed tech multiples has come undone. The 10-year Treasury has been the strongest historical predictor of tech valuations : higher rates, lower multiples. Over the full history the correlation runs −0.50. Over the last two years it has flipped to +0.39. 6 Rates climbed from 3.63% to 5.18% while the NASDAQ rose roughly 78%. The market is no longer repricing tech on the cost of money. It is betting the growth math works out.\n\n Today, the capital markets are fueling this torrid growth, betting the math works out positively. The metric that will ultimately matter is gross profit dollars per GPU-hour. 7 As GPU costs increase, are efficiency gains outpacing them? Microsoft says it generates 90% more tokens per GPU year over year, concentrated in its smaller models. 8 If that pace continues, the two curves are at least running neck & neck.\n\n So for now, the industry seems to be holding both forces in balance.\n\n Concrete, Silicon, & Leverage \n\n Oracle cites force majeure on data center \n\n Claude Opus 5.5 is built for coding sessions that use more context \n\n GPT-5.6 \n\n The Plunging Price of Thought \n\n FRED DGS10 vs NASDAQ Composite, 1971–2026. \n\n Revenue per Megawatt & The AI Model Factory \n\n $555B of Cloud Spend",
       "fetched_at": "2026-09-28T21:14:39Z"
-    },
-    {
-      "id": "https://marginalrevolution.com/marginalrevolution/2026/09/ai-in-science.html",
-      "title": "AI in science",
-      "link": "https://marginalrevolution.com/marginalrevolution/2026/09/ai-in-science.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-in-science",
-      "published": "2026-09-27T19:03:12Z",
-      "source": "Marginal Revolution",
-      "author": "Tyler Cowen",
-      "lang": "en",
-      "tags": [
-        "经济学",
-        "商业评论"
-      ],
-      "type": "blog",
-      "raw_text": "Scientific progress is a key driver of economic growth and prosperity. There is great excitement- but also concerns- about the impacts of AI on science, but so far little data. We provide early insights on this from three data sources: a sample of 15 million Gemini interactions, an inventory of over 2,600 specialized AI models across disciplines, and a survey of over 600 scientists. We map these data to a new taxonomy of scientific tasks to study how scientists are using AI. Four main findings emerge. First, we find broad adoption and coverage: scientists use AI more than most other occupations. Specialized AI models have broad disciplinary coverage and are highly cited. Nearly half of the scientists surveyed report using some form of AI every day. Second, we document evidence that LLMs (proxied through Gemini usage) and specialized models act as complements—LLMs are used for general analysis, coding, and manuscript preparation, while specialized models provide domain-specific predictions, data generation and classification. Third, scientists report large productivity gains from using AI: a saving of nearly 7 hours per week, time which is primarily re-invested in more research. Finally, we show that AI is already changing the scientific process. As some stages of scientific research become easier, bottlenecks shift downstream. Scientists report an increased backlog of untested hypotheses and substantial demand for output verification. Our findings suggest that AI holds significant potential to increase scientific productivity. However, as with other sectors, its ultimate impact will be governed by complex task interdependencies and investment into the elimination of emerging bottlenecks.\n \n That is from a new paper by Mihai Codreanu, et.al.\n\n The post AI in science appeared first on Marginal REVOLUTION .",
-      "fetched_at": "2026-09-27T21:21:46Z"
     }
   ]
 }
