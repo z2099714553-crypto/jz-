@@ -112,25 +112,31 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-25 18:43 UTC*
+*更新于 2026-12-26 01:11 UTC*
 
-**[Honolulu notes](https://marginalrevolution.com/marginalrevolution/2026/12/honolulu-notes.html?utm_source=rss&utm_medium=rss&utm_campaign=honolulu-notes)**  
-`Tyler Cowen` · 1 小时前  
+**[My Anglican church music podcast with Rick Rubin](https://marginalrevolution.com/marginalrevolution/2026/12/my-anglican-church-music-podcast-with-rick-rubin.html?utm_source=rss&utm_medium=rss&utm_campaign=my-anglican-church-music-podcast-with-rick-rubin)**  
+`Tyler Cowen` · 刚刚  
 
-**[Net Interest 2026 Year in Review](https://www.netinterest.co/p/net-interest-2026-year-in-review)**  
-`Marc Rubinstein` · 2 小时前  
-
-**[Weekly Dose of Optimism #225](https://www.notboring.co/p/weekly-dose-of-optimism-225)**  
-`Packy McCormick` · 5 小时前  
-
-**[Merry Puzzle Christmas!](https://marginalrevolution.com/marginalrevolution/2026/12/merry-puzzle-christmas.html?utm_source=rss&utm_medium=rss&utm_campaign=merry-puzzle-christmas)**  
+**[Christmas assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/christmas-assorted-links-9.html?utm_source=rss&utm_medium=rss&utm_campaign=christmas-assorted-links-9)**  
 `Tyler Cowen` · 6 小时前  
 
-**[Merry Christmas!](https://marginalrevolution.com/marginalrevolution/2026/12/merry-christmas-18.html?utm_source=rss&utm_medium=rss&utm_campaign=merry-christmas-18)**  
+**[Honolulu notes](https://marginalrevolution.com/marginalrevolution/2026/12/honolulu-notes.html?utm_source=rss&utm_medium=rss&utm_campaign=honolulu-notes)**  
+`Tyler Cowen` · 8 小时前  
+
+**[Net Interest 2026 Year in Review](https://www.netinterest.co/p/net-interest-2026-year-in-review)**  
+`Marc Rubinstein` · 9 小时前  
+
+**[Weekly Dose of Optimism #225](https://www.notboring.co/p/weekly-dose-of-optimism-225)**  
+`Packy McCormick` · 11 小时前  
+
+**[Merry Puzzle Christmas!](https://marginalrevolution.com/marginalrevolution/2026/12/merry-puzzle-christmas.html?utm_source=rss&utm_medium=rss&utm_campaign=merry-puzzle-christmas)**  
 `Tyler Cowen` · 12 小时前  
 
+**[Merry Christmas!](https://marginalrevolution.com/marginalrevolution/2026/12/merry-christmas-18.html?utm_source=rss&utm_medium=rss&utm_campaign=merry-christmas-18)**  
+`Tyler Cowen` · 19 小时前  
+
 **[科技爱好者周刊（第 425 期）：数学末日](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html)**  
-`阮一峰` · 18 小时前  
+`阮一峰` · 1 天前  
 
 **[Thursday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-583.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-583)**  
 `Tyler Cowen` · 1 天前  
@@ -145,18 +151,12 @@ open docs/index.html
 `Tyler Cowen` · 1 天前  
 
 **[The market is pricing AI for drug discovery](https://marginalrevolution.com/marginalrevolution/2026/12/the-market-is-pricing-ai-for-drug-discovery.html?utm_source=rss&utm_medium=rss&utm_campaign=the-market-is-pricing-ai-for-drug-discovery)**  
-`Tyler Cowen` · 1 天前  
+`Tyler Cowen` · 2 天前  
 
 **[Wednesday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-585.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-585)**  
 `Tyler Cowen` · 2 天前  
 
 **[How Microsoft fixed Copilot, and why context beats smarter models \| Jacob Andreou (Microsoft)](https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why)**  
 `Lenny Rachitsky` · 2 天前  
-
-**[Conversations with Tyler 2026 Retrospective](https://cowenconvos.libsyn.com/conversations-with-tyler-2026-retrospective)**  
-`Tyler Cowen` · 2 天前  
-
-**[Australia fact of the day](https://marginalrevolution.com/marginalrevolution/2026/12/australia-fact-of-the-day-4.html?utm_source=rss&utm_medium=rss&utm_campaign=australia-fact-of-the-day-4)**  
-`Tyler Cowen` · 2 天前  
 
 <!-- POSTS:END -->
