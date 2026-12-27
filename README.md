@@ -112,19 +112,31 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-27 05:46 UTC*
+*更新于 2026-12-27 13:18 UTC*
+
+**[The Top MR Posts of 2026](https://marginalrevolution.com/marginalrevolution/2026/12/the-top-mr-posts-of-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=the-top-mr-posts-of-2026)**  
+`Tyler Cowen` · 1 小时前  
+
+**[The Top MR Comments of 2026](https://marginalrevolution.com/marginalrevolution/2026/12/the-top-mr-comments-of-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=the-top-mr-comments-of-2026)**  
+`Tyler Cowen` · 1 小时前  
+
+**[Kauai notes](https://marginalrevolution.com/marginalrevolution/2026/12/kauai-notes.html?utm_source=rss&utm_medium=rss&utm_campaign=kauai-notes)**  
+`Tyler Cowen` · 5 小时前  
+
+**[It is the humans who need greater alignment](https://marginalrevolution.com/marginalrevolution/2026/12/it-is-the-humans-who-need-greater-alignment.html?utm_source=rss&utm_medium=rss&utm_campaign=it-is-the-humans-who-need-greater-alignment)**  
+`Tyler Cowen` · 7 小时前  
 
 **[Saturday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-592.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-592)**  
-`Tyler Cowen` · 11 小时前  
+`Tyler Cowen` · 18 小时前  
 
 **[Why Are We Conscious?](https://marginalrevolution.com/marginalrevolution/2026/12/why-are-we-conscious.html?utm_source=rss&utm_medium=rss&utm_campaign=why-are-we-conscious)**  
-`Tyler Cowen` · 12 小时前  
+`Tyler Cowen` · 19 小时前  
 
 **[Hey AIs!](https://marginalrevolution.com/marginalrevolution/2026/12/hey-ais.html?utm_source=rss&utm_medium=rss&utm_campaign=hey-ais)**  
-`Tyler Cowen` · 21 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[Year-end CWT retrospective led by the excellent Jeff Holmes](https://marginalrevolution.com/marginalrevolution/2026/12/year-end-cwt-retrospective-with-the-excellent-jeff-holmes.html?utm_source=rss&utm_medium=rss&utm_campaign=year-end-cwt-retrospective-with-the-excellent-jeff-holmes)**  
-`Tyler Cowen` · 23 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[My Anglican church music podcast with Rick Rubin](https://marginalrevolution.com/marginalrevolution/2026/12/my-anglican-church-music-podcast-with-rick-rubin.html?utm_source=rss&utm_medium=rss&utm_campaign=my-anglican-church-music-podcast-with-rick-rubin)**  
 `Tyler Cowen` · 1 天前  
@@ -142,21 +154,9 @@ open docs/index.html
 `Packy McCormick` · 1 天前  
 
 **[Merry Puzzle Christmas!](https://marginalrevolution.com/marginalrevolution/2026/12/merry-puzzle-christmas.html?utm_source=rss&utm_medium=rss&utm_campaign=merry-puzzle-christmas)**  
-`Tyler Cowen` · 1 天前  
+`Tyler Cowen` · 2 天前  
 
 **[Merry Christmas!](https://marginalrevolution.com/marginalrevolution/2026/12/merry-christmas-18.html?utm_source=rss&utm_medium=rss&utm_campaign=merry-christmas-18)**  
-`Tyler Cowen` · 1 天前  
-
-**[科技爱好者周刊（第 425 期）：数学末日](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html)**  
-`阮一峰` · 2 天前  
-
-**[Thursday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-583.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-583)**  
-`Tyler Cowen` · 2 天前  
-
-**[Santa: An Interesting Perspective](https://marginalrevolution.com/marginalrevolution/2026/12/santa-an-interesting-perspective.html?utm_source=rss&utm_medium=rss&utm_campaign=santa-an-interesting-perspective)**  
-`Tyler Cowen` · 2 天前  
-
-**[Economic Development and the Production of Eminent Individuals](https://marginalrevolution.com/marginalrevolution/2026/12/economic-development-and-the-production-of-eminent-individuals.html?utm_source=rss&utm_medium=rss&utm_campaign=economic-development-and-the-production-of-eminent-individuals)**  
 `Tyler Cowen` · 2 天前  
 
 <!-- POSTS:END -->
