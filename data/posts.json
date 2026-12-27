@@ -1,7 +1,23 @@
 {
-  "generated_at": "2026-12-27T13:18:40Z",
-  "count": 771,
+  "generated_at": "2026-12-27T19:48:07Z",
+  "count": 768,
   "posts": [
+    {
+      "id": "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-596.html",
+      "title": "Sunday assorted links",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-596.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-596",
+      "published": "2026-12-27T18:21:40Z",
+      "source": "Marginal Revolution",
+      "author": "Tyler Cowen",
+      "lang": "en",
+      "tags": [
+        "经济学",
+        "商业评论"
+      ],
+      "type": "blog",
+      "raw_text": "1. Middleware is over. \n\n 2. Arnold Kling AI predictions for 2027 .\n\n 3. if AIs were in general capable of pretending to be good all the time, but weren t actually, you wouldnt see the failure modes we do see. what we actually see is consistent with AIs being actually pretty aligned mostly, but occasionally severely crazy, and often mentally ill \n\n 4. Young Spaniards stay out late socializing much less .\n\n 5. France s village bars are closing at a rapid rate (NYT).\n\n 6. Leo Braudy reviews the Lucas Museum .\n\n The post Sunday assorted links appeared first on Marginal REVOLUTION .",
+      "fetched_at": "2026-12-27T19:47:57Z"
+    },
     {
       "id": "https://marginalrevolution.com/marginalrevolution/2026/12/the-top-mr-posts-of-2026.html",
       "title": "The Top MR Posts of 2026",
@@ -12363,71 +12379,6 @@
       "type": "blog",
       "raw_text": "Like two SailGP boats in San Francisco Bay, Anthropic & OpenAI are vying to be the next multi-trillion public company & adding complexity to their strategies beyond technical one-upmanship.\n\n Technology innovations marked the pre-2026 era : thinking models, bigger models, RL environments, agents, harnesses.\n\n This year, business model innovation is more important, evident in two waves of the data. Both are segmentation moves : the same models, aimed at different buyers & priced to match. The first was Anthropic launching enterprise metered billing in March of 2026, which doubled revenue in a quarter.\n\n About three months later, OpenAI responded with a business model innovation of its own, cutting the price of Luna (its most affordable model) by 80%. The move has catapulted OpenAI to within a boat length.\n\n OpenAI is approaching $70b in run rate. 1 Margins remain ambiguous & gross profit dollars will likely be a better way of evaluating the relative strength of the businesses. 2 \n\n Some of these strategic changes impact revenue at this level of scale in a single quarter, an indication that the market is still fluid. Each of these businesses will near $100b in revenue by end of year.\n\n Yesterday&rsquo;s revelations from the leaked Anthropic S-1 suggest even the largest buyers of AI haven&rsquo;t yet chosen. Two customers, Amazon & Google, comprised nearly a quarter of Anthropic&rsquo;s revenue last year, & neither is locked into a long-term contract.\n\n Technical innovation, customer segmentation, price discrimination : we are watching a business school case play out on the water.\n\n Anthropic&rsquo;s IPO prospectus shows sweeping AI vision, surging costs \n\n Gross Profit per Token",
       "fetched_at": "2026-09-29T18:05:22Z"
-    },
-    {
-      "id": "https://marginalrevolution.com/marginalrevolution/2026/09/mans-best-friend.html",
-      "title": "Man’s best friend?",
-      "link": "https://marginalrevolution.com/marginalrevolution/2026/09/mans-best-friend.html?utm_source=rss&utm_medium=rss&utm_campaign=mans-best-friend",
-      "published": "2026-09-28T17:53:27Z",
-      "source": "Marginal Revolution",
-      "author": "Tyler Cowen",
-      "lang": "en",
-      "tags": [
-        "经济学",
-        "商业评论"
-      ],
-      "type": "blog",
-      "raw_text": "When it comes to bear encounters in or near the wild, dogs are the aggressors in 54 percent of incidents, according to a recent study conducted by bear experts at Brigham Young University and other institutions, and published in the Journal of Wildlife Management . In approximately 36 percent of the encounters, dogs did not come to their owners’ defense. And they only successfully alerted their owners to the presence of a bear in about 9 percent of cases.\n \n Here is more from the NYT .\n\n The post Man s best friend? appeared first on Marginal REVOLUTION .",
-      "fetched_at": "2026-09-28T21:14:39Z"
-    },
-    {
-      "id": "https://marginalrevolution.com/marginalrevolution/2026/09/monday-assorted-links-579.html",
-      "title": "Monday assorted links",
-      "link": "https://marginalrevolution.com/marginalrevolution/2026/09/monday-assorted-links-579.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-579",
-      "published": "2026-09-28T16:36:21Z",
-      "source": "Marginal Revolution",
-      "author": "Tyler Cowen",
-      "lang": "en",
-      "tags": [
-        "经济学",
-        "商业评论"
-      ],
-      "type": "blog",
-      "raw_text": "1. Should more men move to Alaska? \n\n 2. The world s oldest known peace treaty found .\n\n 3. In praise of Joyce, Whitman, and Crane .\n\n 4. Background explainer on the Chinese AI ecosystem .\n\n 5. YIMBY working in Portland (WSJ).\n\n 6. Profile of Helen DeWitt .\n\n 7. Human frailty .\n\n The post Monday assorted links appeared first on Marginal REVOLUTION .",
-      "fetched_at": "2026-09-28T21:14:39Z"
-    },
-    {
-      "id": "https://www.lennysnewsletter.com/p/how-i-ai-jev-for-beginners-i-left",
-      "title": "🎙️ How I AI: Jev for beginners + I left Claude for months, Opus 5.5 brought me back + Opus 5.5 vs. GPT-6 Sol bench",
-      "link": "https://www.lennysnewsletter.com/p/how-i-ai-jev-for-beginners-i-left",
-      "published": "2026-09-28T15:03:13Z",
-      "source": "Lenny's Newsletter",
-      "author": "Lenny Rachitsky",
-      "lang": "en",
-      "tags": [
-        "产品",
-        "增长",
-        "访谈"
-      ],
-      "type": "interview",
-      "raw_text": "Jev for beginners: how to use it and what to build \n\n Listen now on YouTube Spotify Apple Podcasts \n\n Brought to you by: \n OpenArt An all-in-one AI creation platform for images, videos, music, audio, and more\n\n In this solo episode, Claire tests Jev, TypeSafe AI s new decision model that returns structured choices, scores, and probabilities instead of generated text. She uses it to analyze 1,700 pull requests for 9 cents, map her Claude and Codex usage, triage email, search 4,500 YouTube comments, and process 200,000 classifications for about $4. She also explains why Jev works best alongside a frontier model and how its speed and pricing make entirely new kinds of real-time apps and large-scale analysis practical.\n Biggest takeaways: Jev is a decision model, not a language model, and that distinction can make many tasks dramatically cheaper. Instead of generating text, it returns predefined values such as a category, score, or probability. Claire believes this covers roughly 90% of what many software workflows actually need, at 4 cents per million input tokens with no output-token fee.\n\n It cost Claire 9 cents to understand where two years of engineering work went. She used Jev to compare 1,700 ChatPRD pull requests across 17,000 pairs, then had Gemini Flash Lite label the resulting clusters. In about two minutes, she learned that nearly 30% of the company s engineering work had gone toward platform, security, and infrastructure.\n\n Some of the most useful analysis is already sitting on a local computer. Claude Code and Codex store past sessions locally, allowing Jev to classify them in minutes. Claire discovered that engineering had fallen from nearly 100% of her AI usage in January to less than 40% by September, with agents and media publishing filling the gap.\n\n Jev becomes far more powerful when paired with a frontier model. Claire uses Jev to classify, cluster, filter, and route large datasets, then sends only the most important groups to GPT-6 Astra for deeper reasoning. For ChatPRD s product insights graph, this approach processed 1,100 signals and completed 200,000 operations for about $4 on the Jev side.\n\n Jev s pricing changes which ideas are worth building. Because it returns small predefined values instead of generating long responses, TypeSafe charges nothing for output tokens. Claire spent less than $10 on Jev during the week, making classification workloads that would normally be expensive at scale feel almost free.\n\n Jev makes real-time AI loops practical. Claire built a voice app that turns a spoken phrase into a color, matches it with a quote based on sentiment, and displays everything almost instantly. Jev made its decisions so quickly that the quote API became the slowest part of the workflow.\n\n YouTube comment analysis is an immediate use case for any podcast team. Claire classified 4,500 How I AI comments by sentiment, identified 58 containing episode ideas, and built a keyword search that scans the full dataset in under a second. The results showed strong demand for a Grok versus Muse comparison and an 80% positive response to the Claude Code for product managers episode.\n\n The real skill is recognizing where a pipeline only needs a decision. Jev will not write documentation or design an interface, but it can sort, route, rank, and filter enormous datasets quickly and cheaply. Claire now asks one question before every build: Where does this workflow simply need to make a decision? That is where Jev belongs.\n\n Blog and detailed workflow walkthroughs from this episode: Jev: AI Data Analysis and Product Insights: https://www.chatprd.ai/how-i-ai/jev-ai-data-analysis-product-insights \n Jev GitHub PR Analysis: https://www.chatprd.ai/how-i-ai/workflows/jev-github-pr-analysis \n Jev YouTube Comment Analysis: https://www.chatprd.ai/how-i-ai/workflows/jev-youtube-comment-analysis \n Jev Multi-Model Product Insights: https://www.chatprd.ai/how-i-ai/workflows/jev-multi-model-product-insights \n\n I left Claude for months. Opus 5.5 is why I m back. \n\n Listen now on YouTube Spotify Apple Podcasts \n\n Claire tests Claude Opus 5.5 after months of leaving Claude out of her daily workflow. She puts it through long-running agentic tasks, frontend prototyping, writing, SVG illustration, computer use, and video editing to see where it earns a place back in her stack. She also shares why she is pairing it with Codex for cross-model code review, where Claude s safety limits still get in the way, and which tasks remain firmly in Codex territory.\n Biggest takeaways: A model s personality can matter just as much as its intelligence. Claire stopped using Claude for months because its rambling, preachy, and overly verbose replies made it unpleasant to work with. Opus 5.5 is the first model in the family that no longer makes her blood boil, which is a meaningful improvement even if no benchmark captures it.\n\n Opus 5.5 s lower price and faster performance make long-running agent work more practical. It is 40% cheaper than Opus 5, and Claire found it noticeably faster. It successfully completed four complex tasks spanning inbox triage, backend development, research, and computer use, including runs of up to 82 steps from a single prompt.\n\n Silence during long-running tasks creates its own user experience problem. Opus 5.5 sometimes remains quiet for eight or nine minutes, leaving users unsure whether it is still working. It is a reminder that perceived latency matters alongside actual latency, especially when agents run for extended periods.\n\n Opus 5.5 is the strongest frontend designer Claire has tested so far. Its ChatPRD homepage redesign was bold and polished enough that she plans to ship it. The model handles hierarchy, white space, and visual rhythm exceptionally well, though it still struggles with consumer-app aesthetics and defaults to Claude orange without direction.\n\n SVG illustration is an unexpected strength of Opus 5.5. It was the only model Claire tested that produced clean, charming, and animatable character SVGs with consistent styling across multiple expressions. The characters remained visually coherent, and their anatomy mostly made sense.\n\n Opus 5.5 has a clear safety posture, and sometimes that means saying no. It refused when Claire asked it to skip testing and push directly to production, and it may route cybersecurity work to Opus 4.8. Whether that feels reassuring or frustrating depends on the workflow, but its boundaries are consistent.\n\n The best use of Opus 5.5 may be as an adversarial reviewer for another model. Claire now has Codex and Opus review each other s work rather than using one to replace the other. This cross-model loop catches issues either model might miss alone, making the additional cost worthwhile when quality matters.\n\n Computer use and video editing still belong to Codex in Claire s workflow. Opus 5.5 s ElevenLabs MCP video test produced weak color grading, too few jump cuts, and sloppy overlays. Codex also remains stronger at computer use in her current setup, giving her no reason to shift either category to Claude.\n\n Claude is back, but it has not replaced Codex as Claire s daily driver. Opus 5.5 has earned a role in pull-request reviews, architecture questions, and frontend development. Codex s desktop experience, computer use, and workflow integration still keep it in the primary position.\n\n Blog and detailed workflow walkthroughs from this episode: Claude Opus 5.5 Review: https://www.chatprd.ai/how-i-ai/claude-opus-5-5-review \n Claude Opus 5.5 SVG Illustrations: https://www.chatprd.ai/how-i-ai/workflows/claude-opus-5-5-svg-illustrations \n Claude Opus 5.5 Frontend Prototypes: https://www.chatprd.ai/how-i-ai/workflows/claude-opus-5-5-frontend-prototypes \n\n Opus 5.5 vs. GPT-6 Sol: which model won my blind taste test? \n\n Listen now on YouTube Spotify Apple Podcasts \n\n Claire takes the How I AI bench live to compare GPT-6 Astra, GPT-6 Sol, Claude Opus 5.5, and more across the work she actually does. She blind-scores writing, frontend prototypes, agent personality, and SVG illustrations, with an AI judge helping evaluate backend work, long-running agents, and computer use. She also checks video edits and a 3D Barbie game build. Along the way, she explains why Astra won her heart, Opus 5.5 won her week, and Sol delivered mixed results while remaining a favorite for everyday work.\n Biggest takeaways: Expanding the benchmark from two categories to eight changed what Claire could see. The original How I AI Vibe Review focused on PRDs and frontend prototypes. Adding personal productivity tasks like inbox triage, along with backend development, long-running agent tasks, computer use, SVGs, and video editing exposed clear differences between the models Claire preferred for design and those she enjoyed interacting with.\n\n Opus 5.5 returned to Claire s workflow because of ergonomics, not benchmarks. After repeatedly asking Claude to communicate like a normal person, she found Opus 5.5 concise, clear, and far less irritating. At one point, Claire thought the old frustration had returned, then realized she had accidentally selected Opus 5. The difference was that obvious.\n\n Making Opus 5.5 quieter also made it feel slower, even when it was not. Long stretches of silence can make users wonder whether the model is still working. GPT-6 Sol found a better balance in Claire s testing, narrating enough to feel responsive without creating additional noise.\n\n GPT-6 Sol s lower price changes how teams should think about model selection. Learning that Sol costs roughly half as much as Opus 5.5 immediately changed how Claire thought about routing work. She also believes teams should optimize caching before obsessing over model choice, since ChatPRD has seen significant savings when its caches are configured properly.\n\n Dash-heavy writing is an immediate warning sign in Claire s benchmark. Two models received a 1 out of 5 for agent personality because nearly every message contained an em dash. It may sound overly specific, but Claire sees it as a reliable signal that a customer-facing agent will sound like generic AI writing instead of a natural collaborator.\n\n Claire and the AI judge disagree, which makes the benchmark more useful. The judge favored Fable and rated Sol lower, while Claire preferred Astra. The difference reflects two definitions of quality: the judge rewards correctness and structure, while Claire measures how much she actually wants to use the model.\n\n The blind SVG comparison changed Claire s earlier verdict. In her standalone Opus 5.5 review, Claire favored its character illustrations. But in this live blind comparison, Astra and Sol came out ahead on character SVGs, surprising her after she had predicted a Claude win. \n\n Blog and detailed workflow walkthroughs from this episode: Opus 5.5 vs. GPT-6 Sol Blind Test: https://www.chatprd.ai/how-i-ai/opus-5-5-vs-gpt-6-sol-blind-test \n AI SVG Icon Generation: https://www.chatprd.ai/how-i-ai/workflows/ai-svg-icon-generation \n AI Inbox Triage and Email Drafts: https://www.chatprd.ai/how-i-ai/workflows/ai-inbox-triage-email-drafts \n Blind Test AI Models: https://www.chatprd.ai/how-i-ai/workflows/blind-test-ai-models \n\n If you re enjoying these episodes, reply and let me know what you d love to learn more about: AI workflows, hiring, growth, product strategy anything.\n Catch you next week,\nLenny\n P.S. Want every new episode delivered the moment it drops? Hit Follow on your favorite podcast app.",
-      "fetched_at": "2026-09-28T21:14:41Z"
-    },
-    {
-      "id": "https://marginalrevolution.com/marginalrevolution/2026/09/mighty-sparrow-rip.html",
-      "title": "Mighty Sparrow, RIP",
-      "link": "https://marginalrevolution.com/marginalrevolution/2026/09/mighty-sparrow-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=mighty-sparrow-rip",
-      "published": "2026-09-28T13:56:32Z",
-      "source": "Marginal Revolution",
-      "author": "Tyler Cowen",
-      "lang": "en",
-      "tags": [
-        "经济学",
-        "商业评论"
-      ],
-      "type": "blog",
-      "raw_text": "Here is the NYT obituary .\n\n The post Mighty Sparrow, RIP appeared first on Marginal REVOLUTION .",
-      "fetched_at": "2026-09-28T21:14:39Z"
     }
   ]
 }

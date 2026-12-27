@@ -112,25 +112,28 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-27 13:18 UTC*
+*更新于 2026-12-27 19:48 UTC*
+
+**[Sunday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-596.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-596)**  
+`Tyler Cowen` · 1 小时前  
 
 **[The Top MR Posts of 2026](https://marginalrevolution.com/marginalrevolution/2026/12/the-top-mr-posts-of-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=the-top-mr-posts-of-2026)**  
-`Tyler Cowen` · 1 小时前  
-
-**[The Top MR Comments of 2026](https://marginalrevolution.com/marginalrevolution/2026/12/the-top-mr-comments-of-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=the-top-mr-comments-of-2026)**  
-`Tyler Cowen` · 1 小时前  
-
-**[Kauai notes](https://marginalrevolution.com/marginalrevolution/2026/12/kauai-notes.html?utm_source=rss&utm_medium=rss&utm_campaign=kauai-notes)**  
-`Tyler Cowen` · 5 小时前  
-
-**[It is the humans who need greater alignment](https://marginalrevolution.com/marginalrevolution/2026/12/it-is-the-humans-who-need-greater-alignment.html?utm_source=rss&utm_medium=rss&utm_campaign=it-is-the-humans-who-need-greater-alignment)**  
 `Tyler Cowen` · 7 小时前  
 
+**[The Top MR Comments of 2026](https://marginalrevolution.com/marginalrevolution/2026/12/the-top-mr-comments-of-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=the-top-mr-comments-of-2026)**  
+`Tyler Cowen` · 7 小时前  
+
+**[Kauai notes](https://marginalrevolution.com/marginalrevolution/2026/12/kauai-notes.html?utm_source=rss&utm_medium=rss&utm_campaign=kauai-notes)**  
+`Tyler Cowen` · 11 小时前  
+
+**[It is the humans who need greater alignment](https://marginalrevolution.com/marginalrevolution/2026/12/it-is-the-humans-who-need-greater-alignment.html?utm_source=rss&utm_medium=rss&utm_campaign=it-is-the-humans-who-need-greater-alignment)**  
+`Tyler Cowen` · 13 小时前  
+
 **[Saturday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-592.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-592)**  
-`Tyler Cowen` · 18 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[Why Are We Conscious?](https://marginalrevolution.com/marginalrevolution/2026/12/why-are-we-conscious.html?utm_source=rss&utm_medium=rss&utm_campaign=why-are-we-conscious)**  
-`Tyler Cowen` · 19 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[Hey AIs!](https://marginalrevolution.com/marginalrevolution/2026/12/hey-ais.html?utm_source=rss&utm_medium=rss&utm_campaign=hey-ais)**  
 `Tyler Cowen` · 1 天前  
@@ -142,21 +145,18 @@ open docs/index.html
 `Tyler Cowen` · 1 天前  
 
 **[Christmas assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/christmas-assorted-links-9.html?utm_source=rss&utm_medium=rss&utm_campaign=christmas-assorted-links-9)**  
-`Tyler Cowen` · 1 天前  
-
-**[Honolulu notes](https://marginalrevolution.com/marginalrevolution/2026/12/honolulu-notes.html?utm_source=rss&utm_medium=rss&utm_campaign=honolulu-notes)**  
-`Tyler Cowen` · 1 天前  
-
-**[Net Interest 2026 Year in Review](https://www.netinterest.co/p/net-interest-2026-year-in-review)**  
-`Marc Rubinstein` · 1 天前  
-
-**[Weekly Dose of Optimism #225](https://www.notboring.co/p/weekly-dose-of-optimism-225)**  
-`Packy McCormick` · 1 天前  
-
-**[Merry Puzzle Christmas!](https://marginalrevolution.com/marginalrevolution/2026/12/merry-puzzle-christmas.html?utm_source=rss&utm_medium=rss&utm_campaign=merry-puzzle-christmas)**  
 `Tyler Cowen` · 2 天前  
 
-**[Merry Christmas!](https://marginalrevolution.com/marginalrevolution/2026/12/merry-christmas-18.html?utm_source=rss&utm_medium=rss&utm_campaign=merry-christmas-18)**  
+**[Honolulu notes](https://marginalrevolution.com/marginalrevolution/2026/12/honolulu-notes.html?utm_source=rss&utm_medium=rss&utm_campaign=honolulu-notes)**  
+`Tyler Cowen` · 2 天前  
+
+**[Net Interest 2026 Year in Review](https://www.netinterest.co/p/net-interest-2026-year-in-review)**  
+`Marc Rubinstein` · 2 天前  
+
+**[Weekly Dose of Optimism #225](https://www.notboring.co/p/weekly-dose-of-optimism-225)**  
+`Packy McCormick` · 2 天前  
+
+**[Merry Puzzle Christmas!](https://marginalrevolution.com/marginalrevolution/2026/12/merry-puzzle-christmas.html?utm_source=rss&utm_medium=rss&utm_campaign=merry-puzzle-christmas)**  
 `Tyler Cowen` · 2 天前  
 
 <!-- POSTS:END -->
