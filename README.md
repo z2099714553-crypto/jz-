@@ -112,25 +112,37 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-28 11:31 UTC*
+*更新于 2026-12-28 22:29 UTC*
+
+**[Monday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-592.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-592)**  
+`Tyler Cowen` · 4 小时前  
+
+**[🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook](https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on)**  
+`Lenny Rachitsky` · 6 小时前  
+
+**[Inside Loom’s AI playbook: Codex, Cursor, and tiny teams](https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor)**  
+`Lenny Rachitsky` · 9 小时前  
+
+**[Why AI Permitting Isn’t Speeding Up Construction (Yet)](https://marginalrevolution.com/marginalrevolution/2026/12/why-ai-permitting-isnt-speeding-up-construction-yet.html?utm_source=rss&utm_medium=rss&utm_campaign=why-ai-permitting-isnt-speeding-up-construction-yet)**  
+`Tyler Cowen` · 10 小时前  
 
 **[Teortaxes rant on AI](https://marginalrevolution.com/marginalrevolution/2026/12/teortaxes-rant-on-ai.html?utm_source=rss&utm_medium=rss&utm_campaign=teortaxes-rant-on-ai)**  
-`Tyler Cowen` · 3 小时前  
+`Tyler Cowen` · 14 小时前  
 
 **[20VC: 2027 Predictions: Biggest Acquisition of 2027 \| Will IPO Floodgates Open \| Which Mag 7 Stock To Buy vs Short \| Which Major Tech CEO Will Lose Their Job in 2027](https://thetwentyminutevc.libsyn.com/20vc-2027-predictions-biggest-acquisition-of-2027-will-ipo-floodgates-open-which-mag-7-stock-to-buy-vs-short-which-major-tech-ceo-will-lose-their-job-in-2027)**  
-`Harry Stebbings` · 4 小时前  
+`Harry Stebbings` · 15 小时前  
 
 **[Chinese guy tries to summarize why Elon might think we live in a simulation](https://marginalrevolution.com/marginalrevolution/2026/12/chinese-guy-tries-to-summarize-why-elon-might-think-we-live-in-a-simulation.html?utm_source=rss&utm_medium=rss&utm_campaign=chinese-guy-tries-to-summarize-why-elon-might-think-we-live-in-a-simulation)**  
-`Tyler Cowen` · 5 小时前  
+`Tyler Cowen` · 16 小时前  
 
 **[Sunday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-596.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-596)**  
-`Tyler Cowen` · 17 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[The Top MR Posts of 2026](https://marginalrevolution.com/marginalrevolution/2026/12/the-top-mr-posts-of-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=the-top-mr-posts-of-2026)**  
-`Tyler Cowen` · 23 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[The Top MR Comments of 2026](https://marginalrevolution.com/marginalrevolution/2026/12/the-top-mr-comments-of-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=the-top-mr-comments-of-2026)**  
-`Tyler Cowen` · 23 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[Kauai notes](https://marginalrevolution.com/marginalrevolution/2026/12/kauai-notes.html?utm_source=rss&utm_medium=rss&utm_campaign=kauai-notes)**  
 `Tyler Cowen` · 1 天前  
@@ -138,25 +150,13 @@ open docs/index.html
 **[It is the humans who need greater alignment](https://marginalrevolution.com/marginalrevolution/2026/12/it-is-the-humans-who-need-greater-alignment.html?utm_source=rss&utm_medium=rss&utm_campaign=it-is-the-humans-who-need-greater-alignment)**  
 `Tyler Cowen` · 1 天前  
 
+**[A Billion Tokens in a Backpack](https://tomtunguz.com/tokenmaxxing-local-first/)**  
+`Tomasz Tunguz` · 1 天前  
+
 **[Saturday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-592.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-592)**  
-`Tyler Cowen` · 1 天前  
+`Tyler Cowen` · 2 天前  
 
 **[Why Are We Conscious?](https://marginalrevolution.com/marginalrevolution/2026/12/why-are-we-conscious.html?utm_source=rss&utm_medium=rss&utm_campaign=why-are-we-conscious)**  
-`Tyler Cowen` · 1 天前  
-
-**[Hey AIs!](https://marginalrevolution.com/marginalrevolution/2026/12/hey-ais.html?utm_source=rss&utm_medium=rss&utm_campaign=hey-ais)**  
-`Tyler Cowen` · 2 天前  
-
-**[Year-end CWT retrospective led by the excellent Jeff Holmes](https://marginalrevolution.com/marginalrevolution/2026/12/year-end-cwt-retrospective-with-the-excellent-jeff-holmes.html?utm_source=rss&utm_medium=rss&utm_campaign=year-end-cwt-retrospective-with-the-excellent-jeff-holmes)**  
-`Tyler Cowen` · 2 天前  
-
-**[My Anglican church music podcast with Rick Rubin](https://marginalrevolution.com/marginalrevolution/2026/12/my-anglican-church-music-podcast-with-rick-rubin.html?utm_source=rss&utm_medium=rss&utm_campaign=my-anglican-church-music-podcast-with-rick-rubin)**  
-`Tyler Cowen` · 2 天前  
-
-**[Christmas assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/christmas-assorted-links-9.html?utm_source=rss&utm_medium=rss&utm_campaign=christmas-assorted-links-9)**  
-`Tyler Cowen` · 2 天前  
-
-**[Honolulu notes](https://marginalrevolution.com/marginalrevolution/2026/12/honolulu-notes.html?utm_source=rss&utm_medium=rss&utm_campaign=honolulu-notes)**  
 `Tyler Cowen` · 2 天前  
 
 <!-- POSTS:END -->
