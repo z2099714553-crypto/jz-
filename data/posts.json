@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T19:48:07Z",
-  "count": 768,
+  "generated_at": "2026-12-28T01:06:17Z",
+  "count": 766,
   "posts": [
     {
       "id": "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-596.html",
@@ -12347,38 +12347,6 @@
       "type": "blog",
       "raw_text": "We measure how artificial intelligence (AI) affects the economy through its impact on software engineering productivity. We use information from financial markets to develop a forward-looking measure that is available in real time. We estimate the sensitivity of each firm’s stock return to an AI stock market index, and how this sensitivity depends on the share of firm payroll in software engineering. We use a model to map this cross-sectional relationship into software engineering productivity gains. From November 2022 to December 2025, AI increased the market’s expected present value of software engineering productivity by the equivalent of a permanent 32.6% productivity increase. The corresponding effect on the level of GDP is 3.6% in the baseline and 6.5% when higher software engineering productivity also raises R&D productivity. By mid-2026, amid rapid progress in coding agents, the effect of AI on productivity and GDP had more than doubled relative to the end of 2025.\n \n That is a new NBER working paper by Alex Blumenfeld , Jonathon Hazell , Chen Lian & Andreas Schaab . This is also a simple way of showing that markets do indeed price in the effects of AI. \n\n The post The Macroeconomic Effect of AI through software engineering appeared first on Marginal REVOLUTION .",
       "fetched_at": "2026-09-29T09:50:51Z"
-    },
-    {
-      "id": "https://www.platformer.news/open-ai-model-release-canceled",
-      "title": "Following: OpenAI taps the brakes",
-      "link": "https://www.platformer.news/open-ai-model-release-canceled/",
-      "published": "2026-09-29T00:16:11Z",
-      "source": "Platformer",
-      "author": "Casey Newton",
-      "lang": "en",
-      "tags": [
-        "平台经济",
-        "科技商业"
-      ],
-      "type": "blog",
-      "raw_text": "On the eve of the company's developer conference, it cancels a new model over safety fears",
-      "fetched_at": "2026-09-29T01:01:21Z"
-    },
-    {
-      "id": "https://tomtunguz.com/anthropic-repriced-the-enterprise",
-      "title": "Segmentation Drives Market Share Wins in AI",
-      "link": "https://tomtunguz.com/anthropic-repriced-the-enterprise/",
-      "published": "2026-09-29T00:00:00Z",
-      "source": "Tomasz Tunguz",
-      "author": "Tomasz Tunguz",
-      "lang": "en",
-      "tags": [
-        "SaaS",
-        "数据分析"
-      ],
-      "type": "blog",
-      "raw_text": "Like two SailGP boats in San Francisco Bay, Anthropic & OpenAI are vying to be the next multi-trillion public company & adding complexity to their strategies beyond technical one-upmanship.\n\n Technology innovations marked the pre-2026 era : thinking models, bigger models, RL environments, agents, harnesses.\n\n This year, business model innovation is more important, evident in two waves of the data. Both are segmentation moves : the same models, aimed at different buyers & priced to match. The first was Anthropic launching enterprise metered billing in March of 2026, which doubled revenue in a quarter.\n\n About three months later, OpenAI responded with a business model innovation of its own, cutting the price of Luna (its most affordable model) by 80%. The move has catapulted OpenAI to within a boat length.\n\n OpenAI is approaching $70b in run rate. 1 Margins remain ambiguous & gross profit dollars will likely be a better way of evaluating the relative strength of the businesses. 2 \n\n Some of these strategic changes impact revenue at this level of scale in a single quarter, an indication that the market is still fluid. Each of these businesses will near $100b in revenue by end of year.\n\n Yesterday&rsquo;s revelations from the leaked Anthropic S-1 suggest even the largest buyers of AI haven&rsquo;t yet chosen. Two customers, Amazon & Google, comprised nearly a quarter of Anthropic&rsquo;s revenue last year, & neither is locked into a long-term contract.\n\n Technical innovation, customer segmentation, price discrimination : we are watching a business school case play out on the water.\n\n Anthropic&rsquo;s IPO prospectus shows sweeping AI vision, surging costs \n\n Gross Profit per Token",
-      "fetched_at": "2026-09-29T18:05:22Z"
     }
   ]
 }
