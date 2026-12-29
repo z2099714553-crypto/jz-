@@ -112,22 +112,28 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-29 17:16 UTC*
+*更新于 2026-12-29 23:39 UTC*
+
+**[Private equity markets in everything](https://marginalrevolution.com/marginalrevolution/2026/12/private-equity-markets-in-everything.html?utm_source=rss&utm_medium=rss&utm_campaign=private-equity-markets-in-everything)**  
+`Tyler Cowen` · 4 小时前  
+
+**[Tuesday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-601.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-601)**  
+`Tyler Cowen` · 6 小时前  
 
 **[Max Levchin on the PayPal Mafia, Building Affirm, and AI's Blind Spot - [Invest Like the Best, EP.507]](https://colossus.com/episode/return-on-ideas/)**  
-`Patrick O'Shaughnessy` · 4 小时前  
+`Patrick O'Shaughnessy` · 10 小时前  
 
 **[AI and the Pipeline of Experts](https://marginalrevolution.com/marginalrevolution/2026/12/ai-and-the-pipeline-of-experts.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-and-the-pipeline-of-experts)**  
-`Tyler Cowen` · 9 小时前  
+`Tyler Cowen` · 15 小时前  
 
 **[How economists will be reemployed](https://marginalrevolution.com/marginalrevolution/2026/12/how-economists-will-be-reemployed.html?utm_source=rss&utm_medium=rss&utm_campaign=how-economists-will-be-reemployed)**  
-`Tyler Cowen` · 11 小时前  
+`Tyler Cowen` · 18 小时前  
 
 **[Top 10 Posts of 2026](https://tomtunguz.com/top-10-posts-2026/)**  
-`Tomasz Tunguz` · 17 小时前  
+`Tomasz Tunguz` · 23 小时前  
 
 **[Monday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-592.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-592)**  
-`Tyler Cowen` · 23 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook](https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on)**  
 `Lenny Rachitsky` · 1 天前  
@@ -148,15 +154,9 @@ open docs/index.html
 `Tyler Cowen` · 1 天前  
 
 **[Sunday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-596.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-596)**  
-`Tyler Cowen` · 1 天前  
+`Tyler Cowen` · 2 天前  
 
 **[The Top MR Posts of 2026](https://marginalrevolution.com/marginalrevolution/2026/12/the-top-mr-posts-of-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=the-top-mr-posts-of-2026)**  
-`Tyler Cowen` · 2 天前  
-
-**[The Top MR Comments of 2026](https://marginalrevolution.com/marginalrevolution/2026/12/the-top-mr-comments-of-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=the-top-mr-comments-of-2026)**  
-`Tyler Cowen` · 2 天前  
-
-**[Kauai notes](https://marginalrevolution.com/marginalrevolution/2026/12/kauai-notes.html?utm_source=rss&utm_medium=rss&utm_campaign=kauai-notes)**  
 `Tyler Cowen` · 2 天前  
 
 <!-- POSTS:END -->
