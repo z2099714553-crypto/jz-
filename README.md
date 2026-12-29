@@ -112,25 +112,34 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-29 07:08 UTC*
+*更新于 2026-12-29 17:16 UTC*
+
+**[Max Levchin on the PayPal Mafia, Building Affirm, and AI's Blind Spot - [Invest Like the Best, EP.507]](https://colossus.com/episode/return-on-ideas/)**  
+`Patrick O'Shaughnessy` · 4 小时前  
+
+**[AI and the Pipeline of Experts](https://marginalrevolution.com/marginalrevolution/2026/12/ai-and-the-pipeline-of-experts.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-and-the-pipeline-of-experts)**  
+`Tyler Cowen` · 9 小时前  
 
 **[How economists will be reemployed](https://marginalrevolution.com/marginalrevolution/2026/12/how-economists-will-be-reemployed.html?utm_source=rss&utm_medium=rss&utm_campaign=how-economists-will-be-reemployed)**  
-`Tyler Cowen` · 1 小时前  
+`Tyler Cowen` · 11 小时前  
+
+**[Top 10 Posts of 2026](https://tomtunguz.com/top-10-posts-2026/)**  
+`Tomasz Tunguz` · 17 小时前  
 
 **[Monday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-592.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-592)**  
-`Tyler Cowen` · 13 小时前  
+`Tyler Cowen` · 23 小时前  
 
 **[🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook](https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on)**  
-`Lenny Rachitsky` · 15 小时前  
+`Lenny Rachitsky` · 1 天前  
 
 **[Inside Loom’s AI playbook: Codex, Cursor, and tiny teams](https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor)**  
-`Lenny Rachitsky` · 18 小时前  
+`Lenny Rachitsky` · 1 天前  
 
 **[Why AI Permitting Isn’t Speeding Up Construction (Yet)](https://marginalrevolution.com/marginalrevolution/2026/12/why-ai-permitting-isnt-speeding-up-construction-yet.html?utm_source=rss&utm_medium=rss&utm_campaign=why-ai-permitting-isnt-speeding-up-construction-yet)**  
-`Tyler Cowen` · 18 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[Teortaxes rant on AI](https://marginalrevolution.com/marginalrevolution/2026/12/teortaxes-rant-on-ai.html?utm_source=rss&utm_medium=rss&utm_campaign=teortaxes-rant-on-ai)**  
-`Tyler Cowen` · 23 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[20VC: 2027 Predictions: Biggest Acquisition of 2027 \| Will IPO Floodgates Open \| Which Mag 7 Stock To Buy vs Short \| Which Major Tech CEO Will Lose Their Job in 2027](https://thetwentyminutevc.libsyn.com/20vc-2027-predictions-biggest-acquisition-of-2027-will-ipo-floodgates-open-which-mag-7-stock-to-buy-vs-short-which-major-tech-ceo-will-lose-their-job-in-2027)**  
 `Harry Stebbings` · 1 天前  
@@ -142,21 +151,12 @@ open docs/index.html
 `Tyler Cowen` · 1 天前  
 
 **[The Top MR Posts of 2026](https://marginalrevolution.com/marginalrevolution/2026/12/the-top-mr-posts-of-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=the-top-mr-posts-of-2026)**  
-`Tyler Cowen` · 1 天前  
-
-**[The Top MR Comments of 2026](https://marginalrevolution.com/marginalrevolution/2026/12/the-top-mr-comments-of-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=the-top-mr-comments-of-2026)**  
-`Tyler Cowen` · 1 天前  
-
-**[Kauai notes](https://marginalrevolution.com/marginalrevolution/2026/12/kauai-notes.html?utm_source=rss&utm_medium=rss&utm_campaign=kauai-notes)**  
-`Tyler Cowen` · 1 天前  
-
-**[It is the humans who need greater alignment](https://marginalrevolution.com/marginalrevolution/2026/12/it-is-the-humans-who-need-greater-alignment.html?utm_source=rss&utm_medium=rss&utm_campaign=it-is-the-humans-who-need-greater-alignment)**  
 `Tyler Cowen` · 2 天前  
 
-**[A Billion Tokens in a Backpack](https://tomtunguz.com/tokenmaxxing-local-first/)**  
-`Tomasz Tunguz` · 2 天前  
+**[The Top MR Comments of 2026](https://marginalrevolution.com/marginalrevolution/2026/12/the-top-mr-comments-of-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=the-top-mr-comments-of-2026)**  
+`Tyler Cowen` · 2 天前  
 
-**[Saturday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-592.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-592)**  
+**[Kauai notes](https://marginalrevolution.com/marginalrevolution/2026/12/kauai-notes.html?utm_source=rss&utm_medium=rss&utm_campaign=kauai-notes)**  
 `Tyler Cowen` · 2 天前  
 
 <!-- POSTS:END -->

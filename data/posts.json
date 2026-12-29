@@ -1,7 +1,40 @@
 {
-  "generated_at": "2026-12-29T07:08:52Z",
-  "count": 762,
+  "generated_at": "2026-12-29T17:16:36Z",
+  "count": 759,
   "posts": [
+    {
+      "id": "https://colossus.com/episode/return-on-ideas",
+      "title": "Max Levchin on the PayPal Mafia, Building Affirm, and AI's Blind Spot - [Invest Like the Best, EP.507]",
+      "link": "https://colossus.com/episode/return-on-ideas/",
+      "published": "2026-12-29T13:00:00Z",
+      "source": "Invest Like the Best",
+      "author": "Patrick O'Shaughnessy",
+      "lang": "en",
+      "tags": [
+        "深度访谈",
+        "投资",
+        "公司分析"
+      ],
+      "type": "interview",
+      "raw_text": "Max Levchin is the CEO of Affirm, which he founded to build a more honest financial product. A bank executive warned him it wouldn't work, but 15 years later, Affirm has issued about $200 billion in loans and still hasn't charged a late fee.\n\n He got the idea from his credit score, which was still suffering from payments he'd missed as a teenager, years after the sale of PayPal had made him wealthy. When he looked into why, he saw a lending industry betting against its customers, and he's been trying to fix it ever since.\n\n By his own math, he should've started two more companies by now, but he keeps finding new ideas to get excited about at Affirm. The ones too risky or too weird for everyone else go to a dozen volunteer engineers he calls the company's Navy SEALs.\n\n Max says he only knows one trick for inspiring others to take that kind of risk, and it goes back to why PayPal loved hiring people who already planned to leave and start a company. We also get into what holds most would-be founders back, and why he thinks AI could change that.\n\n Please enjoy my conversation with Max Levchin.\n\n For the full show notes, transcript, and links to mentioned content, check out the episode page ⁠⁠⁠⁠⁠⁠ here ⁠⁠⁠⁠⁠⁠ .\n\n ----- \n\n Become a Colossus member to get our quarterly print magazine and private audio experience, including exclusive profiles and early access to select episodes. Subscribe at ⁠⁠⁠⁠⁠⁠ ⁠colossus.com/subscribe⁠ ⁠⁠⁠⁠⁠⁠ .\n\n ----- \n\n ⁠⁠⁠⁠⁠⁠ ⁠Ramp’s⁠ ⁠⁠⁠⁠⁠⁠ mission is to help companies manage their spend in a way that reduces expenses and frees up time for teams to work on more valuable projects. Go to ⁠⁠⁠⁠⁠⁠ ⁠⁠ramp.com/invest⁠⁠ ⁠⁠⁠⁠⁠⁠ to sign up for free. \n\n ----- \n\n Trusted by thousands of businesses, ⁠⁠⁠⁠⁠⁠ ⁠Vanta⁠ ⁠⁠⁠⁠⁠⁠ continuously monitors your security posture and streamlines audits so you can win enterprise deals and build customer trust without the traditional overhead. Invest Like the Best listeners get a special offer of $1,000 off Vanta when you go to ⁠⁠⁠⁠⁠⁠ ⁠vanta.com/invest⁠ ⁠⁠⁠⁠⁠⁠ . \n\n ----- \n\n ⁠⁠⁠⁠⁠⁠ WorkOS⁠ ⁠⁠⁠⁠⁠⁠ is the infrastructure B2B and AI-native companies use to sell to enterprise. It covers everything enterprise security requires: SSO, SCIM, RBAC, Audit Logs, AI governance, and more. Trusted by 2,000+ fast-growing companies, including OpenAI, Anthropic, Cursor, and Vercel. \n\n ----- \n\n ⁠⁠⁠⁠⁠⁠ Rogo ⁠⁠⁠⁠⁠⁠ is the AI platform for finance. They're building agents for Wall Street that are trained to understand how bankers and investors actually do work: from diligence and modeling, to turning analysis into deliverables. To learn more, visit ⁠⁠⁠⁠⁠⁠ rogo.ai/invest ⁠⁠⁠⁠⁠⁠ . \n\n ----- \n\n ⁠⁠⁠⁠⁠⁠ ⁠Ridgeline⁠ ⁠⁠⁠⁠⁠⁠ has built a complete, real-time, modern operating system for investment managers. It handles trading, portfolio management, compliance, customer reporting, and much more through an all-in-one real-time cloud platform. Visit ⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ridgeline.ai⁠ ⁠⁠⁠⁠⁠⁠ . \n\n ----- \n\n Timestamps: \n\n (00:02:08) The Future of Technical Talent\n\n (00:08:46) Filling the Gaps in Human Knowledge\n\n (00:13:34) A Blueprint for Essential Industries\n\n (00:18:27) AI and the Dignity of Work\n\n (00:20:11) Can Entrepreneurship Be Taught?\n\n (00:22:46) How the Founder's Job Is Changing\n\n (00:26:04) Max's Personal AI Benchmark\n\n (00:33:40) What Forged the PayPal Mafia\n\n (00:36:47) Building Affirm's Culture\n\n (00:39:55) A Lender Without Late Fees\n\n (00:45:24) What's Still Broken in Finance\n\n (00:51:49) What Drives Growth at Scale\n\n (00:55:16) The SEAL Team Inside Affirm\n\n (01:01:46) Making Room for Deep Work\n\n (01:04:14) A Family Education in Grit\n\n (01:08:07) The Next Era of Entrepreneurship\n\n (01:10:37) The Kindness That Led to Affirm",
+      "fetched_at": "2026-12-29T17:16:33Z"
+    },
+    {
+      "id": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-and-the-pipeline-of-experts.html",
+      "title": "AI and the Pipeline of Experts",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-and-the-pipeline-of-experts.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-and-the-pipeline-of-experts",
+      "published": "2026-12-29T07:49:29Z",
+      "source": "Marginal Revolution",
+      "author": "Tyler Cowen",
+      "lang": "en",
+      "tags": [
+        "经济学",
+        "商业评论"
+      ],
+      "type": "blog",
+      "raw_text": "A common concern is that artificial intelligence displaces the junior work through which young workers become experts. We show that, in a model of vintage human capital in which experience is specific to a technology and acquired only by doing junior work, and in which AI changes where the young learn rather than how much, cheaper AI does not erode the value of experience: it raises it. The reason is that AI is a technology of mature vintages. Old technologies pay the highest junior wages, because the skills acquired in them are worth less, so they use AI most intensively. Cheaper AI therefore keeps old technologies in use longer, steepens careers, and raises the lifetime earnings of every worker. This holds as long as experience is not too substitutable for junior work, and fails if it is as substitutable as AI. A single statistic, AI spending relative to labor income by technology, governs these effects. When AI is nearly free and experience is essential, the young train almost exclusively in the newest technology.\n \n That is from a new NBER working paper by Fernando E. Alvarez , Francisco J. Buera & Nicholas Trachter . \n\n The post AI and the Pipeline of Experts appeared first on Marginal REVOLUTION .",
+      "fetched_at": "2026-12-29T17:16:24Z"
+    },
     {
       "id": "https://marginalrevolution.com/marginalrevolution/2026/12/how-economists-will-be-reemployed.html",
       "title": "How economists will be reemployed",
@@ -17,6 +50,22 @@
       "type": "blog",
       "raw_text": "Michael Nicholson is betting the next U.S. college basketball star is living unnoticed in one of Africa’s sprawling refugee camps or bustling cities.\n\n The 52-year-old from basketball-crazed Kentucky has pivoted sharply since President Trump and Elon Musk’s DOGE shake-up put him out of a job last year.\n\n Instead of working as an economist for the now-defunct U.S. Agency for International Development, Nicholson is scouring hard-to-reach corners of Africa for its tall, talented and overlooked \n\n Nicholson hired several former USAID staff and brought in an American basketball coach, Corey Gaines, to help build a roster of African talent.\n\n Here is more from Caroline Kimeu at the WSJ , via Michael Rosenwald .\n\n The post How economists will be reemployed appeared first on Marginal REVOLUTION .",
       "fetched_at": "2026-12-29T07:08:41Z"
+    },
+    {
+      "id": "https://tomtunguz.com/top-10-posts-2026",
+      "title": "Top 10 Posts of 2026",
+      "link": "https://tomtunguz.com/top-10-posts-2026/",
+      "published": "2026-12-29T00:00:00Z",
+      "source": "Tomasz Tunguz",
+      "author": "Tomasz Tunguz",
+      "lang": "en",
+      "tags": [
+        "SaaS",
+        "数据分析"
+      ],
+      "type": "blog",
+      "raw_text": "Read on tomtunguz.com &rarr; \n\n While Anthropic committed $895.4b to long-term compute in its S-1/A, the right agent harness cut the cost of the same coding answer by 71%. This was 2026&rsquo;s central paradox : can software capture margin while the compute underneath it doubles in price?\n\n The top 10 posts of 2026 examined some of these topics :\n\n How do category leaders trade at nearly 4x peers in a depressed SaaS market? What happens to engineering when a single team merges 31,000 pull requests in a quarter? Where does gross margin actually sit from the power plant to the agent? 2026 forced every founder to answer those questions with unit economics.\n\n A Winner in Every Category : Public software multiples sit at historic lows, yet one leader in nearly every category commands a massive premium : CrowdStrike at 3.9x the Security median (34.4x forward revenue), Cloudflare at 3.4x Infrastructure (32.6x) & Shopify at 8.1x Commerce (11.3x). Each has carved out a durable AI path.\n\n Engineering at Machine Speed : Dan Shiebler, Co-Founder & CTO at Artemis Security, explains how his team merges more than 31,000 pull requests in a single quarter & ships most feature requests in under 24 hours. Every engineer runs 4 to 8 coding agents in parallel, using evaluation pipelines to hold quality steady.\n\n What Kind of Factory Will You Build? : Before AI we wrote software line by line ; after AI the best teams build factories running the same four-step loop : context, agent, trace & curator. The last two steps compound, turning every run into data that rewrites the specs for the next run across engineering, marketing & sales.\n\n Previously Unmanufacturable : Software&rsquo;s hidden cost is learning its grammar. By making English the universal API, AI lets a non-technical founder direct CAD software to produce a garment once previously unmanufacturable. The product manager&rsquo;s job shifts from designing screens to building well-documented harnesses for agents.\n\n Who Captures the Most Margin in AI? : Public filings trace the AI gross profit waterfall from the power plant to the agent in dollars per watt per year. At a 40% application margin, applications (40%), neoclouds (28% before depreciation) & inference vendors (24%) capture 92% of the pool, while rising compute prices push vertical integration across layers.\n\n Sales in the Age of AI : Bardia Shahali, VP of Sales at Granola, breaks down how AI-era sales teams run leaner, ramp faster & handle larger quotas than traditional SaaS benchmarks. Drawing on experience at Fireworks AI & Granola, he outlines how go-to-market changes when the product spreads on its own.\n\n The Harness Margin Opportunity : A UC Berkeley study found the harness sets the price of an answer, cutting the cost of the same task by 71% with no loss of accuracy. Two startups bidding on the same $250k contract earn 38% or 75% gross margins depending on the harness around the model, & the cheaper one pays back sales costs in half the time.\n\n The Financial Engineering Essential for AI in 2027 : Anthropic&rsquo;s Form S-1/A reveals $5.0b of short-term burst compute at $7 to $13 per GPU-hour, pushing blended GPU-hour costs up 82% in two quarters & flipping Q2&rsquo;s $974m operating profit into a $567m Q3 loss. In 2027, the winners will match customer contract duration to underlying compute leases.\n\n AI Harness&rsquo; ARR Multiples : Harvey, Legora & Sierra each crossed $100m in ARR within nine months of one another, & the market priced them at 50x, 56x & 100x revenue. Growth rate does not explain the gap : five years after 2021, private AI harnesses are back near 100x ARR, with growth underneath roughly 3x faster.\n\n Anthropic S-1 Analysis : How 7 Key Metrics Stack Up : Anthropic filed the largest IPO yet : $16.3b in first-half 2026 revenue (14x YoY), 40% derived 2025 gross margin, $974m Q2 operating profit & approximately 900% net revenue retention against $637b of compute commitments.\n\n I&rsquo;m grateful for your readership & engagement throughout 2026. Thank you.",
+      "fetched_at": "2026-12-29T17:16:24Z"
     },
     {
       "id": "https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-592.html",
@@ -12186,104 +12235,6 @@
       "type": "blog",
       "raw_text": "Police in Singapore have charged a man who is accused of posting an AI-generated image of a saltwater crocodile in a popular reservoir.\n\n Ye Lin was charged with communicating a false message and obstructing the course of justice for allegedly deleting the picture and the application he used.\n\n The fake image caused public concern, authorities allege. The national water agency suspended its work at the city-state s largest reservoir for two days last month after receiving information that a crocodile had been spotted.\n\n Here is the full story , via Kyle.\n\n The post The polity that is Singapore appeared first on Marginal REVOLUTION .",
       "fetched_at": "2026-09-30T20:01:54Z"
-    },
-    {
-      "id": "https://marginalrevolution.com/marginalrevolution/2026/09/wednesday-assorted-links-573.html",
-      "title": "Wednesday assorted links",
-      "link": "https://marginalrevolution.com/marginalrevolution/2026/09/wednesday-assorted-links-573.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-573",
-      "published": "2026-09-30T15:49:34Z",
-      "source": "Marginal Revolution",
-      "author": "Tyler Cowen",
-      "lang": "en",
-      "tags": [
-        "经济学",
-        "商业评论"
-      ],
-      "type": "blog",
-      "raw_text": "1. It seems there is no evidence for the concept of a fertility rebound .\n\n 2. We will tell children nasty stories, but mostly only show them positive images .\n\n 3. Deregulation in Idaho .\n\n 4. Weather risk is reflected in Florida home prices .\n\n 5. Have we discovered where Aristotle taught Alexander the Great? \n\n 6. How to keep an agent swarm on track? \n\n 7. What the mathematicians want .\n\n The post Wednesday assorted links appeared first on Marginal REVOLUTION .",
-      "fetched_at": "2026-09-30T20:01:54Z"
-    },
-    {
-      "id": "https://www.lennysnewsletter.com/p/openai-dev-day-2026-the-releases",
-      "title": "OpenAI Dev Day 2026: The releases that actually matter",
-      "link": "https://www.lennysnewsletter.com/p/openai-dev-day-2026-the-releases",
-      "published": "2026-09-30T14:45:15Z",
-      "source": "Lenny's Newsletter",
-      "author": "Lenny Rachitsky",
-      "lang": "en",
-      "tags": [
-        "产品",
-        "增长",
-        "访谈"
-      ],
-      "type": "interview",
-      "raw_text": "I spent the day at OpenAI s DevDay in San Francisco, and I have good news and bad news: OpenAI released a lot of stuff.\n\nIn this episode, I break down the announcements worth paying attention to - and show you what happened when I tested some of them early. We ll meet my Dot, explore why Spaces and Sites could matter for how teams work, and get into the model and API updates I m most excited about as a developer.\n\nI use the Decisions API to find podcast thumbnails where nobody looks awkward, build a collaborative sketchpad with Astra ultrafast, and let my kids redesign a 3D world in real time. That last experiment cost about $97. My wallet has thoughts.\n\nThese are my early impressions: what s promising, what still feels rough, and what I think you should try first.\n Listen or watch on YouTube , Spotify , or Apple Podcasts \n\n What you ll learn: What OpenAI s Dots can do, how I ve been using mine, and why I m waiting to give a full verdict\n\n Why Spaces might be one of the most underhyped announcements for collaboration between humans and agents\n\n How Sites with connectors and plugins could help teams share internal tools with the right data permissions\n\n Where GPT-6.1 Sol fits in my model stack and why speed and cost matter\n\n What vision adds to the Decisions API, including my thumbnail-selection and hot dog demos\n\n What Astra ultrafast makes possible for interactive AI apps, from collaborative drawing to a changing 3D game\n\n Where the speed feels magical, where the experience still needs work, and what it costs\n\n In this episode, we cover: ( 00:00 ) OpenAI DevDay recap and pressing the Codex reset button\n ( 00:58 ) Dots: early impressions and rough edges\n ( 06:57 ) Spaces: working with humans and agents\n ( 10:37 ) Sites, connectors, and sharing internal tools\n ( 13:06 ) Models and platform: GPT-6.1 Sol\n ( 14:36 ) Decisions API: fast decisions with vision\n ( 15:27 ) Finding better podcast thumbnails with AI\n ( 16:29 ) Hot dog or not hot dog?\n ( 17:17 ) Astra ultrafast: speed, pricing, and possibilities\n ( 18:50 ) The Other Pencil: drawing alongside AI\n ( 19:45 ) Little Starship: a 3D world you can change with a prompt\n ( 21:24 ) The $97 AI game and what it makes possible\n ( 22:25 ) Agents API, computer use, plugins, and plan updates\n ( 23:03 ) What I d try first\n \n Tools referenced: ChatGPT: Dots, Spaces, and Sites: https://chatgpt.com/ \n Codex: https://openai.com/codex/ \n OpenAI API GPT-6.1 Sol, Decisions API, and Astra ultrafast: https://platform.openai.com/ \n Jev: https://typesafe.ai/ \n \n Other references: OpenAI DevDay 2026: https://devday.openai.com/ \n \n Where to find Claire Vo: ChatPRD: https://www.chatprd.ai/ \n Website: https://clairevo.com/ \n LinkedIn: https://www.linkedin.com/in/clairevo/ \n X: https://x.com/clairevo \n \n Production and marketing by https://penname.co/ . For inquiries about sponsoring the podcast, email jordan@penname.co.",
-      "fetched_at": "2026-09-30T20:01:55Z"
-    },
-    {
-      "id": "https://www.lennysnewsletter.com/p/jev-8-real-use-cases-for-the-fastest",
-      "title": "Jev: 8 real use cases for the fastest, cheapest model I’ve ever used | John Lindquist",
-      "link": "https://www.lennysnewsletter.com/p/jev-8-real-use-cases-for-the-fastest",
-      "published": "2026-09-30T12:04:27Z",
-      "source": "Lenny's Newsletter",
-      "author": "Lenny Rachitsky",
-      "lang": "en",
-      "tags": [
-        "产品",
-        "增长",
-        "访谈"
-      ],
-      "type": "interview",
-      "raw_text": "John Lindquist created egghead.io, a developer education platform used by hundreds of thousands of working engineers. These days he s building mega.dev, a hands-on program specifically for developers who want to do real work with AI agents, not just prototype them.\n Listen or watch on YouTube , Spotify , or Apple Podcasts \n\n What you ll learn: Why Jev is a decision engine, not a chatbot, and what that distinction actually changes about how you build\n\n How John built a real-time voice to-do app that classifies and executes commands with no visible pause\n\n The data deduplication pattern that merges messy records in milliseconds using confidence scores\n\n Why Jev works best as a router, and how a single text input can navigate users deep into an app\n\n What a chess match between Jev and a low-reasoning LLM reveals about speed, cost, and when to use which\n\n The multi-step classification pattern John reaches for when one Jev pass isn t enough\n\n Where Jev falls short, and when you should still reach for a full generative model\n\n Brought to you by: Vanta Automate compliance and simplify security\n \n In this episode, we cover: ( 00:00 ) John Lindquist returns for Jev week\n ( 04:32 ) What Jev actually outputs\n ( 06:15 ) Demo: real-time voice to-do app\n ( 08:17 ) How sequential Jev calls chain together\n ( 10:38 ) Demo: plain English to function name (grocery cart)\n ( 11:50 ) Demo: data deduplication and record merging\n ( 13:45 ) Confidence scores and multi-model validation\n ( 15:06 ) Demo: Jev as a multi-level app router\n ( 18:23 ) Architecting around Jev\n ( 19:35 ) Demo: Jev vs. traditional LLM at chess (speed and cost benchmarks)\n ( 24:29 ) DOM interactions as a decision set, not an infinite canvas\n ( 28:21 ) Demo: Wikipedia path to philosophy route mapper\n ( 30:28 ) Demo: multi-agent coordination and collision avoidance\n ( 33:36 ) Demo: real-time presentation coach\n ( 36:56 ) Quick recap\n ( 39:54 ) Lightning round and final thoughts\n \n Tools referenced: Jev (TypeSafe AI decision model): https://typesafe.ai/blog/introducing-system-one-models-and-jev \n Vercel AI Gateway: https://vercel.com/docs/ai-gateway \n OpenRouter: https://openrouter.ai \n Opus 5.5 (mentioned in context of iterative demo building): https://www.anthropic.com/claude-opus-5-5 \n \n Where to find John Lindquist: LinkedIn: linkedin.com/in/john-lindquist-84230766 \n X: https://x.com/johnlindquist \n Mega.dev: https://mega.dev/ \n Egghead.io: https://egghead.io/ \n \n Where to find Claire Vo: ChatPRD: https://www.chatprd.ai/ \n Website: https://clairevo.com/ \n LinkedIn: https://www.linkedin.com/in/clairevo/ \n X: https://x.com/clairevo \n \n Production and marketing by https://penname.co/ . For inquiries about sponsoring the podcast, email jordan@penname.co.",
-      "fetched_at": "2026-09-30T12:35:56Z"
-    },
-    {
-      "id": "https://cowenconvos.libsyn.com/luis-garicano-on-spain-europe-and-the-future-of-work",
-      "title": "Luis Garicano on Spain, Europe, and the Future of Work",
-      "link": "https://cowenconvos.libsyn.com/luis-garicano-on-spain-europe-and-the-future-of-work",
-      "published": "2026-09-30T12:02:00Z",
-      "source": "Conversations with Tyler",
-      "author": "Tyler Cowen",
-      "lang": "en",
-      "tags": [
-        "深度访谈",
-        "经济学"
-      ],
-      "type": "interview",
-      "raw_text": "Luis Garicano has one of the more unusual résumés in economics: trained at the University of Chicago Booth School under Gary Becker, Kevin Murphy, and Sherwin Rosen, he left academia for a stint as a member of the European Parliament before returning to research, now at the London School of Economics for a second time. His new book, Messy Jobs , co-authored with Jin Li and Yanhui Wu, argues that AI won't cause mass unemployment for a surprising reason: it will make jobs messier, not simpler, and messiness is precisely what AI struggles with.\n Tyler and Luis start their conversation with Spain — housing, NIMBYism, and the productivity crisis; Spanish literature and why the Civil War still looms so large; and what Chicago taught Luis about party discipline in European politics. Then to the EU's unanimity problem, capital markets, and Denmark's flexicurity model; a round of overrated-versus-underrated on Rosalía, Penélope Cruz, and Sgt. Pepper's; and finally into Messy Jobs — why retraining programs fail, whether AI's leisure dividend has arrived, and whether Spain could ever achieve AI sovereignty.\n Read a transcript enhanced with helpful links, or watch the full video on YouTube.\n Recorded July 28th, 2026. \n Other ways to connect\n Follow us on X and Instagram \n Follow Tyler on X\n Follow Luis on X\n Sign up for our newsletter \n Join our Discord \n Email us: cowenconvos@mercatus.gmu.edu \n Learn more about Conversations with Tyler and other Mercatus Center podcasts here .\n Timestamps:\n 00:00:00 - Intro\n 00:01:05 - On Spain's housing and political paralysis\n 00:11:08 - On Spanish literature and the Civil War\n 00:16:52 - On Basque and Catalan public finance\n 00:18:59 - On party discipline and political selection\n 00:22:03 - On the EU's unanimity problem\n 00:28:47 - On flexicurity and European labor rigidity\n 00:30:24 - Overrated vs. underrated\n 00:33:12 - On the future of Spanish language\n 00:35:01 - On why AI won't cause mass unemployment\n 00:48:38 - On what's next\n 00:50:11 - Outro",
-      "fetched_at": "2026-09-30T12:36:02Z"
-    },
-    {
-      "id": "https://marginalrevolution.com/marginalrevolution/2026/09/trump-administration-limits-predatory-lending-in-education.html",
-      "title": "Trump Administration Limits Predatory Lending in Education",
-      "link": "https://marginalrevolution.com/marginalrevolution/2026/09/trump-administration-limits-predatory-lending-in-education.html?utm_source=rss&utm_medium=rss&utm_campaign=trump-administration-limits-predatory-lending-in-education",
-      "published": "2026-09-30T11:17:27Z",
-      "source": "Marginal Revolution",
-      "author": "Tyler Cowen",
-      "lang": "en",
-      "tags": [
-        "经济学",
-        "商业评论"
-      ],
-      "type": "blog",
-      "raw_text": "The New Republic writes President Trump is banning students majoring in degrees that don’t make enough money from taking out college loans. Yes, but do note that no student is banned from any major and the lending rule is mild. Undergraduate programs must show:\n\n that their graduates earn more than the typical high school diploma holder [and] graduate programs will be required to demonstrate that their graduates earn more than the typical bachelor s degree holder . (emphasis added).\n \n Think about how low that bar is. The comparison group for an undergraduate program is working adults aged 25-34 with nothing more than a high school diploma. A college program that can t beat that has almost certainly made its students worse off. For graduate programs the bar is the lowest of several bachelor s benchmarks, including bachelor s holders in the same field. A master s in social work need only beat people with a bachelor s in social work. A program must also fail in two out of three years before it loses loan eligibility. The Department estimates that about 5% of programs will fail in the first year.\n\n I mocked the term predatory lending when it first became common in the financial crisis but in this case predatory lending fits the bill because the real borrower isn t the individual student. Under income-driven repayment, the taxpayer is a forced co-signer, and it s the taxpayer who gets predated.\n\n Most expansions of the student loan program have been motivated by the picture of an enterprising student who works hard and wants to major in mechanical engineering or nursing but because of their poor circumstances they can t afford college. Credit constraints, asymmetric information, you can t collateralize human capital, said the economists. Nice theory, what s the practice?\n\n The economists wanted loans for good investments and insurance against bad luck but the economists can t swing the vote and once the government is lending, colleges want more tuition money and students want more forgiveness. The result is a subsidy for programs whose graduates are never likely to repay. As Looney and Yannelis document :\n\n Starting in the late 1990s, policymakers weakened regulations that had constrained institutions from enrolling aid-dependent students. This led to rising enrollment of relatively disadvantaged students, but primarily at poor-performing, low-value institutions whose students systematically failed to complete a degree, struggled to repay their loans, defaulted at high rates, and foundered in the job market. As these new borrowers experienced similarly poor outcomes, their loans piled up, loan performance deteriorated, and with it the finances of the federal program.\n \n Indeed, the program worked in reverse of what was promised. The biggest subsidies went to programs whose graduates were least able to repay, rather than programs with the strongest case for public support. As I wrote earlier :\n\n Looney does a back of the envelope calculation and estimates that typical graduates in Mechanical Engineering will on average get a 0% subsidy but graduates in Music will get a 96% subsidy, in Drama a 99% subsidy and Masseuses a 100% subsidy on average. This of course is exactly the wrong approach. If we are going to subsidize, we should subsidize degrees with plausible positive spillovers not masseuses.\n \n The courts later blocked Biden s Save plan but the problem is built into income-driven repayment. If music, drama and masseuses are promised a 95%+ subsidy who is paying? The taxpayers. Moreover, it s even worse than this because the very existence of these loans incentivizes the creation of expensive, useless programs . It s not just the drama colleges, however. Not surprisingly, the law schools have proven adept at using Public Service Loan Forgiveness (PSLF) to rip off the taxpayer . The school raises tuition, then covers the student s small income-driven payments for ten years, and the taxpayer forgives the rest . In short, protecting students from the cost of failure rewards colleges for producing it.\n\n Fortunately, the same bill limiting loans ended Grad PLUS loans and capped graduate borrowing. You can see the logic: if taxpayers are going to insure the loans, they need some say over which programs qualify and how much is borrowed. I don t like giving government that power, but this is the Mises Higgs intervention ratchet in action: subsidize the loans, absorb the losses, then regulate the programs to limit the losses.\n\n My ideal program would get the government out of the student loan business altogether but until then this is a good first step at limiting one of the most expensive and wasteful programs of the federal government.\n\n The post Trump Administration Limits Predatory Lending in Education appeared first on Marginal REVOLUTION .",
-      "fetched_at": "2026-09-30T12:35:55Z"
-    },
-    {
-      "id": "https://stratechery.com/2026/openai-dev-day-dot-and-openais-product-transition-sign-in-with-chatgpt",
-      "title": "OpenAI Dev Day, Dot and OpenAI’s Product Transition, Sign In With ChatGPT",
-      "link": "https://stratechery.com/2026/openai-dev-day-dot-and-openais-product-transition-sign-in-with-chatgpt/",
-      "published": "2026-09-30T10:00:00Z",
-      "source": "Stratechery",
-      "author": "Ben Thompson",
-      "lang": "en",
-      "tags": [
-        "战略",
-        "科技商业"
-      ],
-      "type": "blog",
-      "raw_text": "OpenAI's Dev Day showcased a product that is, frankly, pretty confusing. However, there is more vision here than it might seem.",
-      "fetched_at": "2026-09-30T12:35:55Z"
     }
   ]
 }
