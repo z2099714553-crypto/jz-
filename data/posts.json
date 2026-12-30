@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-30T17:00:34Z",
-  "count": 759,
+  "generated_at": "2026-12-30T23:38:58Z",
+  "count": 760,
   "posts": [
+    {
+      "id": "https://marginalrevolution.com/marginalrevolution/2026/12/ev-arts-patronage-tranche-update.html",
+      "title": "EV Arts Patronage Tranche update",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/ev-arts-patronage-tranche-update.html?utm_source=rss&utm_medium=rss&utm_campaign=ev-arts-patronage-tranche-update",
+      "published": "2026-12-30T22:04:42Z",
+      "source": "Marginal Revolution",
+      "author": "Tyler Cowen",
+      "lang": "en",
+      "tags": [
+        "经济学",
+        "商业评论"
+      ],
+      "type": "blog",
+      "raw_text": "This tranche started with the original award to Helen DeWitt . We have now made several other awards for a range of projects. Here is a complete list. With thanks to Patrick Collison for supporting this tranche.\n\n Ned Johnson, San Francisco, for Tilden , a literary magazine bringing back serialized fiction for the 21st century.\n\n Celine Ngyen, New York, for her Substack personal canon and art/design pedagogy and AI.\n\n Anna Arno , Krakow, to support research for a book about Adam Zagajewski and to fund translations of her earlier work.\n\n Kyle Berlin and Augusta Sagnelli, Paris, for Souvenir magazine and an associated publishing enterprise.\n\n Isabelle Jalmestig Moreno , Stockholm, for a book about men who wanted to become fathers when their partners chose abortion.\n\n Jessica Hunt-Yates, New York, to write a book novel about the Danes and the Anglo Saxons modeled on Yojimbo and Njál s Saga.\n\n Helen DeWitt , Berlin/Vermont, for her next novel.\n\n I thank those at Mercatus who helped with this!\n\n The post EV Arts Patronage Tranche update appeared first on Marginal REVOLUTION .",
+      "fetched_at": "2026-12-30T23:38:40Z"
+    },
+    {
+      "id": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-586.html",
+      "title": "Wednesday assorted links",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-586.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-586",
+      "published": "2026-12-30T17:34:10Z",
+      "source": "Marginal Revolution",
+      "author": "Tyler Cowen",
+      "lang": "en",
+      "tags": [
+        "经济学",
+        "商业评论"
+      ],
+      "type": "blog",
+      "raw_text": "1. Inside the mind of a DeepSeek engineer .\n\n 2. Aleatory music, the early version .\n\n 3. Chinese conquests and the spread of seclusion .\n\n 4. AI learning at Ohio State (WSJ).\n\n 5. Arun Rao best books list .\n\n 6. Robert Fripp and wife play Nirvana .\n\n 7. The minute a parent asks but do the courses transfer? states fold and tamp down innovation, because transferability is more important than innovation. A course + AI may be (should be) radically different than a course without. State rules prohibit these differences. Link here .\n\n 8. Africa in review 2026 .\n\n 9. AI will make us more human .\n\n The post Wednesday assorted links appeared first on Marginal REVOLUTION .",
+      "fetched_at": "2026-12-30T23:38:40Z"
+    },
     {
       "id": "https://marginalrevolution.com/marginalrevolution/2026/12/what-should-i-ask-ashlee-vance.html",
       "title": "What should I ask Ashlee Vance?",
@@ -12218,22 +12250,6 @@
       "type": "blog",
       "raw_text": "Do we grow software or do we design it?\n\n Vibe-coding is growing software. Start with the germ of the idea. Iterate on it. Let&rsquo;s try this. Poke the petri dish with a bit of glucose ; oh, that didn&rsquo;t work. Maybe some thymol blue to see if the colony is alive? Time to start again.\n\n The most sophisticated vibe-coders test with 4-5 different petri dishes in parallel & pick the one whose bacteria have evolved optimally.\n\n Designed software in the AI era is state machine design : flow charts that work. First, the email comes in. Three options : archive, add to the CRM, or escalate to a person. If adding to the CRM, determine the company&rsquo;s stage.\n\n When co-designing a state machine with AI, ask for the flowchart. The AI willingly shares schematics. Lay out every fork in a table with the right outcome. The holes jump out immediately. Plus, formal verification proves the software will work as intended.\n\n Boris explains why. 1 \n\n Growing software is organic. We can just program! State-machines are mechanical, industrial, & rigid : great for core systems that must work.\n\n Software engineering has many philosophies : test-driven development, 2 pair programming, 3 move fast & break things. 4 In this new era, we add two more.\n\n Boris Cherny on formally verifying the Claude Agent SDK with Lean & TLA+. \n\n Test-Driven Development (TDD), popularized by Kent Beck in &lsquo;Test-Driven Development: By Example&rsquo; (2002), dictates writing automated test cases before writing the minimal production code necessary to pass them. \n\n Pair programming, a core practice of Extreme Programming (XP), pairs two developers at one workstation : one &lsquo;driver&rsquo; typing code while the other &rsquo;navigator&rsquo; reviews and plans strategic direction in real time. \n\n &lsquo;Move fast and break things&rsquo; was Facebook&rsquo;s early internal motto, celebrated by Mark Zuckerberg as a mandate to accept collateral bugs as the acceptable cost of developer velocity, later replaced in 2014 by &lsquo;Move fast with stable infra.&rsquo;",
       "fetched_at": "2026-10-02T17:52:53Z"
-    },
-    {
-      "id": "https://marginalrevolution.com/marginalrevolution/2026/10/alvin-roth-to-the-rescue-the-polity-that-is-singapore.html",
-      "title": "Alvin Roth to the rescue, the polity that is Singapore",
-      "link": "https://marginalrevolution.com/marginalrevolution/2026/10/alvin-roth-to-the-rescue-the-polity-that-is-singapore.html?utm_source=rss&utm_medium=rss&utm_campaign=alvin-roth-to-the-rescue-the-polity-that-is-singapore",
-      "published": "2026-10-01T18:26:45Z",
-      "source": "Marginal Revolution",
-      "author": "Tyler Cowen",
-      "lang": "en",
-      "tags": [
-        "经济学",
-        "商业评论"
-      ],
-      "type": "blog",
-      "raw_text": "Singapore has launched a dating platform, the latest social-engineering experiment by the city-state’s government to tackle its fast-declining fertility rate.\n\n The initiative, known as FirstDate, opened under a pilot scheme this month for public sector employees aged 21-35 and uses a Nobel Economics Prize-winning matchmaking algorithm. An additional tool suggests date activities and allows users — who receive only one match at a time — to rate their experience in a survey.\n\n The platform is the product of the annual hackathon held by the Singapore government’s technology agency earlier this year.\n\n “FirstDate started with a question among a group of GovTech officers: does having more potential matches necessarily make it easier to find a suitable match?” the website said.\n\n The app, which joins a crowded field of dating apps as well as more bespoke matchmaking services, is Singapore’s latest effort to reverse its falling birth rate, which has made the city-state one of the world’s fastest-ageing countries.\n \n Here is more from Owen Walker at the FT .\n\n The post Alvin Roth to the rescue, the polity that is Singapore appeared first on Marginal REVOLUTION .",
-      "fetched_at": "2026-10-02T00:48:03Z"
     }
   ]
 }
