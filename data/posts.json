@@ -1,7 +1,23 @@
 {
-  "generated_at": "2026-12-29T23:39:46Z",
-  "count": 761,
+  "generated_at": "2026-12-30T06:29:13Z",
+  "count": 760,
   "posts": [
+    {
+      "id": "https://marginalrevolution.com/marginalrevolution/2026/12/come-to-armenia.html",
+      "title": "Come to Armenia",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/come-to-armenia.html?utm_source=rss&utm_medium=rss&utm_campaign=come-to-armenia",
+      "published": "2026-12-30T05:32:30Z",
+      "source": "Marginal Revolution",
+      "author": "Tyler Cowen",
+      "lang": "en",
+      "tags": [
+        "经济学",
+        "商业评论"
+      ],
+      "type": "blog",
+      "raw_text": "That is the title of a food piece I have in Works in Progress . The title says it all, here is one good excerpt:\n\n Some of the special properties of Armenian food are evident in the countryside. You can see plenty of vendors, usually older women, offering sweet sujukh , namely walnuts packed in jellied fruit, my favorite option being the apricot for the encasement.\n\n Dried fruit is a specialty more generally. We stopped at one roadside stand and ordered a tray of dried apricots, figs, persimmons, peaches, plums, apples, and again the walnuts in fruit jelly. The vendor was delighted enough to serve us that he refused to accept payment for the food. If nothing else, Armenia is not over-touristed by Westerners, though you will see and hear many Russians. In any case, the foods are not at all ruined or corrupted by fly-by-night tourist demand.\n\n You might be unimpressed by the notion of a large plate of dried fruit. If so, I would simply note you probably have not visited Armenia yet. If you go to GUM, the central food market, you will see what is perhaps the world’s most glorious display of dried (and fresh) fruits in all combinations, including large wrapped platters and baskets.\n\n The cheese platters are another attraction. A typical sampling might involve lori , sheep milk cheese, chechil string cheese, shor with herbs, and chanakh , a crumbly, brined cow’s milk cheese. You mix these with lavash bread and sausage.\n\n Walnuts you see often, paired with fruits, cheeses, and breads. Fresh honey as a sweetener is common.\n\n So much of Armenian food is based around raw ingredients. Everything is fresh, and the tomatoes, eggplant, peppers, and lentils are especially noteworthy. For vegetarians, it is easy to put together a full meal here. Consider ghapama – pumpkin filled with rice, dried fruit, nuts and honey. Sadly, it is a winter dish, and I missed it.\n \n Definitely recommended, and yes you all should visit. Now is a great time to go, full peace, the country is very safe, and no major obstacles to a good visit.\n\n The post Come to Armenia appeared first on Marginal REVOLUTION .",
+      "fetched_at": "2026-12-30T06:29:03Z"
+    },
     {
       "id": "https://marginalrevolution.com/marginalrevolution/2026/12/private-equity-markets-in-everything.html",
       "title": "Private equity markets in everything",
@@ -12235,38 +12251,6 @@
       "type": "interview",
       "raw_text": "AGENDA: \n 00:00 Highlights: Jack Altman Joins The Trio\n 05:00 Anthropic's S-1 Leaks: $8B Operating Loss and $518B in Compute Commitments\n 10:00 Instinct Raises $1B at a $10B Valuation to Take On Meta\n 25:00 AMD Buys Fei-Fei Li's World Labs for $8.2B\n 39:00 Meta Poaches MongoDB's CEO as Shares Plunge 20%\n 43:00 AI Startup Seeks $10B Valuation Just One Week After Seed\n 47:00 Modal Hits $15B Valuation as Baseten Eyes $26B\n 54:00 OpenAI Reopens Its $200 Plan—and Halves What You Get\n 57:00 Oura Pulls IPO After Targeting a $16B Valuation\n 01:03:00 Nubank Eyes $8–12B Monzo Takeover\n 01:08:00 Bessemer Raises $5.75B as NFX Switches to Its Own Capital\n 01:14:00 Anthropic Founders Move to Lock In 50.1% Voting Control",
       "fetched_at": "2026-10-01T10:09:36Z"
-    },
-    {
-      "id": "https://marginalrevolution.com/marginalrevolution/2026/10/the-top-private-sector-employers-of-economics-graduates.html",
-      "title": "The top private sector employers of economics graduates",
-      "link": "https://marginalrevolution.com/marginalrevolution/2026/10/the-top-private-sector-employers-of-economics-graduates.html?utm_source=rss&utm_medium=rss&utm_campaign=the-top-private-sector-employers-of-economics-graduates",
-      "published": "2026-10-01T06:23:03Z",
-      "source": "Marginal Revolution",
-      "author": "Tyler Cowen",
-      "lang": "en",
-      "tags": [
-        "经济学",
-        "商业评论"
-      ],
-      "type": "blog",
-      "raw_text": "Here is the link .\n\n The post The top private sector employers of economics graduates appeared first on Marginal REVOLUTION .",
-      "fetched_at": "2026-10-01T10:09:21Z"
-    },
-    {
-      "id": "https://marginalrevolution.com/marginalrevolution/2026/10/merging-llms-and-economics-research.html",
-      "title": "Merging LLMs and economics research",
-      "link": "https://marginalrevolution.com/marginalrevolution/2026/10/merging-llms-and-economics-research.html?utm_source=rss&utm_medium=rss&utm_campaign=merging-llms-and-economics-research",
-      "published": "2026-10-01T04:31:10Z",
-      "source": "Marginal Revolution",
-      "author": "Tyler Cowen",
-      "lang": "en",
-      "tags": [
-        "经济学",
-        "商业评论"
-      ],
-      "type": "blog",
-      "raw_text": "We introduce an open-source workflow that enables an LLM to reproduce, improve, and extend an economics article using the article’s published replication package. First, the workflow attempts to reproduce the original calculations, checks for discrepancies with published findings, and performs automated sensitivity analysis. Across 4,452 published replication packages for five economics journals, the workflow flags discrepancies in 3,460 articles or their appendices. Second, the workflow improves the original calculations by using a different implementation or algorithm. In 496 articles, the workflow is able to reduce a calculation’s computation time, at similar or greater accuracy, by more than a factor of 10. Third, the workflow extends the original analysis. In 923 articles, the workflow develops an extension that does not appear in the original article and that is aligned with the original article’s goals and assumptions.\n \n That is from a new paper by Matthew Schwartz , Isaiah Andrews & Jesse M. Shapiro . At some point, in some cases, the paper will just fade into the backround \n\n The post Merging LLMs and economics research appeared first on Marginal REVOLUTION .",
-      "fetched_at": "2026-10-01T10:09:21Z"
     }
   ]
 }

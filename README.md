@@ -112,25 +112,28 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-29 23:39 UTC*
+*更新于 2026-12-30 06:29 UTC*
+
+**[Come to Armenia](https://marginalrevolution.com/marginalrevolution/2026/12/come-to-armenia.html?utm_source=rss&utm_medium=rss&utm_campaign=come-to-armenia)**  
+`Tyler Cowen` · 刚刚  
 
 **[Private equity markets in everything](https://marginalrevolution.com/marginalrevolution/2026/12/private-equity-markets-in-everything.html?utm_source=rss&utm_medium=rss&utm_campaign=private-equity-markets-in-everything)**  
-`Tyler Cowen` · 4 小时前  
+`Tyler Cowen` · 11 小时前  
 
 **[Tuesday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-601.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-601)**  
-`Tyler Cowen` · 6 小时前  
+`Tyler Cowen` · 13 小时前  
 
 **[Max Levchin on the PayPal Mafia, Building Affirm, and AI's Blind Spot - [Invest Like the Best, EP.507]](https://colossus.com/episode/return-on-ideas/)**  
-`Patrick O'Shaughnessy` · 10 小时前  
+`Patrick O'Shaughnessy` · 17 小时前  
 
 **[AI and the Pipeline of Experts](https://marginalrevolution.com/marginalrevolution/2026/12/ai-and-the-pipeline-of-experts.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-and-the-pipeline-of-experts)**  
-`Tyler Cowen` · 15 小时前  
+`Tyler Cowen` · 22 小时前  
 
 **[How economists will be reemployed](https://marginalrevolution.com/marginalrevolution/2026/12/how-economists-will-be-reemployed.html?utm_source=rss&utm_medium=rss&utm_campaign=how-economists-will-be-reemployed)**  
-`Tyler Cowen` · 18 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[Top 10 Posts of 2026](https://tomtunguz.com/top-10-posts-2026/)**  
-`Tomasz Tunguz` · 23 小时前  
+`Tomasz Tunguz` · 1 天前  
 
 **[Monday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-592.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-592)**  
 `Tyler Cowen` · 1 天前  
@@ -151,12 +154,9 @@ open docs/index.html
 `Harry Stebbings` · 1 天前  
 
 **[Chinese guy tries to summarize why Elon might think we live in a simulation](https://marginalrevolution.com/marginalrevolution/2026/12/chinese-guy-tries-to-summarize-why-elon-might-think-we-live-in-a-simulation.html?utm_source=rss&utm_medium=rss&utm_campaign=chinese-guy-tries-to-summarize-why-elon-might-think-we-live-in-a-simulation)**  
-`Tyler Cowen` · 1 天前  
-
-**[Sunday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-596.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-596)**  
 `Tyler Cowen` · 2 天前  
 
-**[The Top MR Posts of 2026](https://marginalrevolution.com/marginalrevolution/2026/12/the-top-mr-posts-of-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=the-top-mr-posts-of-2026)**  
+**[Sunday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-596.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-596)**  
 `Tyler Cowen` · 2 天前  
 
 <!-- POSTS:END -->
