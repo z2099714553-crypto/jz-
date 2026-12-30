@@ -112,22 +112,34 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-30 06:29 UTC*
+*更新于 2026-12-30 17:00 UTC*
 
-**[Come to Armenia](https://marginalrevolution.com/marginalrevolution/2026/12/come-to-armenia.html?utm_source=rss&utm_medium=rss&utm_campaign=come-to-armenia)**  
+**[What should I ask Ashlee Vance?](https://marginalrevolution.com/marginalrevolution/2026/12/what-should-i-ask-ashlee-vance.html?utm_source=rss&utm_medium=rss&utm_campaign=what-should-i-ask-ashlee-vance)**  
 `Tyler Cowen` · 刚刚  
 
-**[Private equity markets in everything](https://marginalrevolution.com/marginalrevolution/2026/12/private-equity-markets-in-everything.html?utm_source=rss&utm_medium=rss&utm_campaign=private-equity-markets-in-everything)**  
+**[AI is Coming for Economics in 2027 (feat Alex Tabarrok)](https://marginalrevolution.com/marginalrevolution/2026/12/ai-is-coming-for-economics-in-2027-feat-alex-tabarrok.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-is-coming-for-economics-in-2027-feat-alex-tabarrok)**  
+`Tyler Cowen` · 4 小时前  
+
+**[What to Expect in 2027](https://marginalrevolution.com/marginalrevolution/2026/12/what-to-expect-in-2027.html?utm_source=rss&utm_medium=rss&utm_campaign=what-to-expect-in-2027)**  
+`Tyler Cowen` · 9 小时前  
+
+**[Come to Armenia](https://marginalrevolution.com/marginalrevolution/2026/12/come-to-armenia.html?utm_source=rss&utm_medium=rss&utm_campaign=come-to-armenia)**  
 `Tyler Cowen` · 11 小时前  
 
+**[Shrink or Switch](https://tomtunguz.com/base-rates-for-ndr-in-2027/)**  
+`Tomasz Tunguz` · 17 小时前  
+
+**[Private equity markets in everything](https://marginalrevolution.com/marginalrevolution/2026/12/private-equity-markets-in-everything.html?utm_source=rss&utm_medium=rss&utm_campaign=private-equity-markets-in-everything)**  
+`Tyler Cowen` · 21 小时前  
+
 **[Tuesday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-601.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-601)**  
-`Tyler Cowen` · 13 小时前  
+`Tyler Cowen` · 23 小时前  
 
 **[Max Levchin on the PayPal Mafia, Building Affirm, and AI's Blind Spot - [Invest Like the Best, EP.507]](https://colossus.com/episode/return-on-ideas/)**  
-`Patrick O'Shaughnessy` · 17 小时前  
+`Patrick O'Shaughnessy` · 1 天前  
 
 **[AI and the Pipeline of Experts](https://marginalrevolution.com/marginalrevolution/2026/12/ai-and-the-pipeline-of-experts.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-and-the-pipeline-of-experts)**  
-`Tyler Cowen` · 22 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[How economists will be reemployed](https://marginalrevolution.com/marginalrevolution/2026/12/how-economists-will-be-reemployed.html?utm_source=rss&utm_medium=rss&utm_campaign=how-economists-will-be-reemployed)**  
 `Tyler Cowen` · 1 天前  
@@ -139,24 +151,12 @@ open docs/index.html
 `Tyler Cowen` · 1 天前  
 
 **[🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook](https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on)**  
-`Lenny Rachitsky` · 1 天前  
+`Lenny Rachitsky` · 2 天前  
 
 **[Inside Loom’s AI playbook: Codex, Cursor, and tiny teams](https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor)**  
-`Lenny Rachitsky` · 1 天前  
+`Lenny Rachitsky` · 2 天前  
 
 **[Why AI Permitting Isn’t Speeding Up Construction (Yet)](https://marginalrevolution.com/marginalrevolution/2026/12/why-ai-permitting-isnt-speeding-up-construction-yet.html?utm_source=rss&utm_medium=rss&utm_campaign=why-ai-permitting-isnt-speeding-up-construction-yet)**  
-`Tyler Cowen` · 1 天前  
-
-**[Teortaxes rant on AI](https://marginalrevolution.com/marginalrevolution/2026/12/teortaxes-rant-on-ai.html?utm_source=rss&utm_medium=rss&utm_campaign=teortaxes-rant-on-ai)**  
-`Tyler Cowen` · 1 天前  
-
-**[20VC: 2027 Predictions: Biggest Acquisition of 2027 \| Will IPO Floodgates Open \| Which Mag 7 Stock To Buy vs Short \| Which Major Tech CEO Will Lose Their Job in 2027](https://thetwentyminutevc.libsyn.com/20vc-2027-predictions-biggest-acquisition-of-2027-will-ipo-floodgates-open-which-mag-7-stock-to-buy-vs-short-which-major-tech-ceo-will-lose-their-job-in-2027)**  
-`Harry Stebbings` · 1 天前  
-
-**[Chinese guy tries to summarize why Elon might think we live in a simulation](https://marginalrevolution.com/marginalrevolution/2026/12/chinese-guy-tries-to-summarize-why-elon-might-think-we-live-in-a-simulation.html?utm_source=rss&utm_medium=rss&utm_campaign=chinese-guy-tries-to-summarize-why-elon-might-think-we-live-in-a-simulation)**  
-`Tyler Cowen` · 2 天前  
-
-**[Sunday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-596.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-596)**  
 `Tyler Cowen` · 2 天前  
 
 <!-- POSTS:END -->
