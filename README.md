@@ -112,28 +112,31 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-30 23:38 UTC*
+*更新于 2026-12-31 06:23 UTC*
+
+**[Arthur Jafa and Tyler Cowen in conversation](https://marginalrevolution.com/marginalrevolution/2026/12/arthur-jafa-and-tyler-cowen-in-conversation.html?utm_source=rss&utm_medium=rss&utm_campaign=arthur-jafa-and-tyler-cowen-in-conversation)**  
+`Tyler Cowen` · 刚刚  
 
 **[EV Arts Patronage Tranche update](https://marginalrevolution.com/marginalrevolution/2026/12/ev-arts-patronage-tranche-update.html?utm_source=rss&utm_medium=rss&utm_campaign=ev-arts-patronage-tranche-update)**  
-`Tyler Cowen` · 1 小时前  
+`Tyler Cowen` · 8 小时前  
 
 **[Wednesday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-586.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-586)**  
-`Tyler Cowen` · 6 小时前  
+`Tyler Cowen` · 12 小时前  
 
 **[What should I ask Ashlee Vance?](https://marginalrevolution.com/marginalrevolution/2026/12/what-should-i-ask-ashlee-vance.html?utm_source=rss&utm_medium=rss&utm_campaign=what-should-i-ask-ashlee-vance)**  
-`Tyler Cowen` · 7 小时前  
+`Tyler Cowen` · 13 小时前  
 
 **[AI is Coming for Economics in 2027 (feat Alex Tabarrok)](https://marginalrevolution.com/marginalrevolution/2026/12/ai-is-coming-for-economics-in-2027-feat-alex-tabarrok.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-is-coming-for-economics-in-2027-feat-alex-tabarrok)**  
-`Tyler Cowen` · 11 小时前  
-
-**[What to Expect in 2027](https://marginalrevolution.com/marginalrevolution/2026/12/what-to-expect-in-2027.html?utm_source=rss&utm_medium=rss&utm_campaign=what-to-expect-in-2027)**  
-`Tyler Cowen` · 16 小时前  
-
-**[Come to Armenia](https://marginalrevolution.com/marginalrevolution/2026/12/come-to-armenia.html?utm_source=rss&utm_medium=rss&utm_campaign=come-to-armenia)**  
 `Tyler Cowen` · 18 小时前  
 
+**[What to Expect in 2027](https://marginalrevolution.com/marginalrevolution/2026/12/what-to-expect-in-2027.html?utm_source=rss&utm_medium=rss&utm_campaign=what-to-expect-in-2027)**  
+`Tyler Cowen` · 23 小时前  
+
+**[Come to Armenia](https://marginalrevolution.com/marginalrevolution/2026/12/come-to-armenia.html?utm_source=rss&utm_medium=rss&utm_campaign=come-to-armenia)**  
+`Tyler Cowen` · 1 天前  
+
 **[Shrink or Switch](https://tomtunguz.com/base-rates-for-ndr-in-2027/)**  
-`Tomasz Tunguz` · 23 小时前  
+`Tomasz Tunguz` · 1 天前  
 
 **[Private equity markets in everything](https://marginalrevolution.com/marginalrevolution/2026/12/private-equity-markets-in-everything.html?utm_source=rss&utm_medium=rss&utm_campaign=private-equity-markets-in-everything)**  
 `Tyler Cowen` · 1 天前  
@@ -148,15 +151,12 @@ open docs/index.html
 `Tyler Cowen` · 1 天前  
 
 **[How economists will be reemployed](https://marginalrevolution.com/marginalrevolution/2026/12/how-economists-will-be-reemployed.html?utm_source=rss&utm_medium=rss&utm_campaign=how-economists-will-be-reemployed)**  
-`Tyler Cowen` · 1 天前  
+`Tyler Cowen` · 2 天前  
 
 **[Top 10 Posts of 2026](https://tomtunguz.com/top-10-posts-2026/)**  
-`Tomasz Tunguz` · 1 天前  
+`Tomasz Tunguz` · 2 天前  
 
 **[Monday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-592.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-592)**  
 `Tyler Cowen` · 2 天前  
-
-**[🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook](https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on)**  
-`Lenny Rachitsky` · 2 天前  
 
 <!-- POSTS:END -->
