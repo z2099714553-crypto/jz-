@@ -112,25 +112,37 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-31 06:23 UTC*
+*更新于 2026-12-31 17:13 UTC*
 
-**[Arthur Jafa and Tyler Cowen in conversation](https://marginalrevolution.com/marginalrevolution/2026/12/arthur-jafa-and-tyler-cowen-in-conversation.html?utm_source=rss&utm_medium=rss&utm_campaign=arthur-jafa-and-tyler-cowen-in-conversation)**  
+**[Thursday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-584.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-584)**  
 `Tyler Cowen` · 刚刚  
 
-**[EV Arts Patronage Tranche update](https://marginalrevolution.com/marginalrevolution/2026/12/ev-arts-patronage-tranche-update.html?utm_source=rss&utm_medium=rss&utm_campaign=ev-arts-patronage-tranche-update)**  
+**[Christmas fact of the day](https://marginalrevolution.com/marginalrevolution/2026/12/christmas-fact-of-the-day.html?utm_source=rss&utm_medium=rss&utm_campaign=christmas-fact-of-the-day)**  
+`Tyler Cowen` · 4 小时前  
+
+**[Myths, Morals, and Movies](https://marginalrevolution.com/marginalrevolution/2026/12/myths-morals-and-movies.html?utm_source=rss&utm_medium=rss&utm_campaign=myths-morals-and-movies)**  
 `Tyler Cowen` · 8 小时前  
 
+**[Arthur Jafa and Tyler Cowen in conversation](https://marginalrevolution.com/marginalrevolution/2026/12/arthur-jafa-and-tyler-cowen-in-conversation.html?utm_source=rss&utm_medium=rss&utm_campaign=arthur-jafa-and-tyler-cowen-in-conversation)**  
+`Tyler Cowen` · 10 小时前  
+
+**[My Favorite Books of 2026](https://tomtunguz.com/top-10-books-2026/)**  
+`Tomasz Tunguz` · 17 小时前  
+
+**[EV Arts Patronage Tranche update](https://marginalrevolution.com/marginalrevolution/2026/12/ev-arts-patronage-tranche-update.html?utm_source=rss&utm_medium=rss&utm_campaign=ev-arts-patronage-tranche-update)**  
+`Tyler Cowen` · 19 小时前  
+
 **[Wednesday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-586.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-586)**  
-`Tyler Cowen` · 12 小时前  
+`Tyler Cowen` · 23 小时前  
 
 **[What should I ask Ashlee Vance?](https://marginalrevolution.com/marginalrevolution/2026/12/what-should-i-ask-ashlee-vance.html?utm_source=rss&utm_medium=rss&utm_campaign=what-should-i-ask-ashlee-vance)**  
-`Tyler Cowen` · 13 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[AI is Coming for Economics in 2027 (feat Alex Tabarrok)](https://marginalrevolution.com/marginalrevolution/2026/12/ai-is-coming-for-economics-in-2027-feat-alex-tabarrok.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-is-coming-for-economics-in-2027-feat-alex-tabarrok)**  
-`Tyler Cowen` · 18 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[What to Expect in 2027](https://marginalrevolution.com/marginalrevolution/2026/12/what-to-expect-in-2027.html?utm_source=rss&utm_medium=rss&utm_campaign=what-to-expect-in-2027)**  
-`Tyler Cowen` · 23 小时前  
+`Tyler Cowen` · 1 天前  
 
 **[Come to Armenia](https://marginalrevolution.com/marginalrevolution/2026/12/come-to-armenia.html?utm_source=rss&utm_medium=rss&utm_campaign=come-to-armenia)**  
 `Tyler Cowen` · 1 天前  
@@ -145,18 +157,6 @@ open docs/index.html
 `Tyler Cowen` · 1 天前  
 
 **[Max Levchin on the PayPal Mafia, Building Affirm, and AI's Blind Spot - [Invest Like the Best, EP.507]](https://colossus.com/episode/return-on-ideas/)**  
-`Patrick O'Shaughnessy` · 1 天前  
-
-**[AI and the Pipeline of Experts](https://marginalrevolution.com/marginalrevolution/2026/12/ai-and-the-pipeline-of-experts.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-and-the-pipeline-of-experts)**  
-`Tyler Cowen` · 1 天前  
-
-**[How economists will be reemployed](https://marginalrevolution.com/marginalrevolution/2026/12/how-economists-will-be-reemployed.html?utm_source=rss&utm_medium=rss&utm_campaign=how-economists-will-be-reemployed)**  
-`Tyler Cowen` · 2 天前  
-
-**[Top 10 Posts of 2026](https://tomtunguz.com/top-10-posts-2026/)**  
-`Tomasz Tunguz` · 2 天前  
-
-**[Monday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-592.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-592)**  
-`Tyler Cowen` · 2 天前  
+`Patrick O'Shaughnessy` · 2 天前  
 
 <!-- POSTS:END -->
