@@ -112,22 +112,28 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2026-12-31 23:37 UTC*
+*更新于 2027-01-01 06:56 UTC*
 
-**[Thursday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-584.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-584)**  
+**[What will 2027 be like?](https://marginalrevolution.com/marginalrevolution/2027/01/what-will-2027-be-like.html?utm_source=rss&utm_medium=rss&utm_campaign=what-will-2027-be-like)**  
+`Tyler Cowen` · 1 小时前  
+
+**[2026 math and physics news?](https://marginalrevolution.com/marginalrevolution/2026/12/2026-math-and-physics-news.html?utm_source=rss&utm_medium=rss&utm_campaign=2026-math-and-physics-news)**  
 `Tyler Cowen` · 6 小时前  
 
+**[Thursday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-584.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-584)**  
+`Tyler Cowen` · 14 小时前  
+
 **[Christmas fact of the day](https://marginalrevolution.com/marginalrevolution/2026/12/christmas-fact-of-the-day.html?utm_source=rss&utm_medium=rss&utm_campaign=christmas-fact-of-the-day)**  
-`Tyler Cowen` · 10 小时前  
-
-**[Myths, Morals, and Movies](https://marginalrevolution.com/marginalrevolution/2026/12/myths-morals-and-movies.html?utm_source=rss&utm_medium=rss&utm_campaign=myths-morals-and-movies)**  
-`Tyler Cowen` · 15 小时前  
-
-**[Arthur Jafa and Tyler Cowen in conversation](https://marginalrevolution.com/marginalrevolution/2026/12/arthur-jafa-and-tyler-cowen-in-conversation.html?utm_source=rss&utm_medium=rss&utm_campaign=arthur-jafa-and-tyler-cowen-in-conversation)**  
 `Tyler Cowen` · 17 小时前  
 
+**[Myths, Morals, and Movies](https://marginalrevolution.com/marginalrevolution/2026/12/myths-morals-and-movies.html?utm_source=rss&utm_medium=rss&utm_campaign=myths-morals-and-movies)**  
+`Tyler Cowen` · 22 小时前  
+
+**[Arthur Jafa and Tyler Cowen in conversation](https://marginalrevolution.com/marginalrevolution/2026/12/arthur-jafa-and-tyler-cowen-in-conversation.html?utm_source=rss&utm_medium=rss&utm_campaign=arthur-jafa-and-tyler-cowen-in-conversation)**  
+`Tyler Cowen` · 1 天前  
+
 **[My Favorite Books of 2026](https://tomtunguz.com/top-10-books-2026/)**  
-`Tomasz Tunguz` · 23 小时前  
+`Tomasz Tunguz` · 1 天前  
 
 **[EV Arts Patronage Tranche update](https://marginalrevolution.com/marginalrevolution/2026/12/ev-arts-patronage-tranche-update.html?utm_source=rss&utm_medium=rss&utm_campaign=ev-arts-patronage-tranche-update)**  
 `Tyler Cowen` · 1 天前  
@@ -145,18 +151,12 @@ open docs/index.html
 `Tyler Cowen` · 1 天前  
 
 **[Come to Armenia](https://marginalrevolution.com/marginalrevolution/2026/12/come-to-armenia.html?utm_source=rss&utm_medium=rss&utm_campaign=come-to-armenia)**  
-`Tyler Cowen` · 1 天前  
+`Tyler Cowen` · 2 天前  
 
 **[Shrink or Switch](https://tomtunguz.com/base-rates-for-ndr-in-2027/)**  
-`Tomasz Tunguz` · 1 天前  
+`Tomasz Tunguz` · 2 天前  
 
 **[Private equity markets in everything](https://marginalrevolution.com/marginalrevolution/2026/12/private-equity-markets-in-everything.html?utm_source=rss&utm_medium=rss&utm_campaign=private-equity-markets-in-everything)**  
 `Tyler Cowen` · 2 天前  
-
-**[Tuesday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-601.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-601)**  
-`Tyler Cowen` · 2 天前  
-
-**[Max Levchin on the PayPal Mafia, Building Affirm, and AI's Blind Spot - [Invest Like the Best, EP.507]](https://colossus.com/episode/return-on-ideas/)**  
-`Patrick O'Shaughnessy` · 2 天前  
 
 <!-- POSTS:END -->
