@@ -1,7 +1,39 @@
 {
-  "generated_at": "2027-01-01T23:39:03Z",
-  "count": 758,
+  "generated_at": "2027-01-02T06:18:31Z",
+  "count": 759,
   "posts": [
+    {
+      "id": "https://marginalrevolution.com/marginalrevolution/2027/01/will-mathematical-economics-theory-just-die.html",
+      "title": "Will mathematical economics (“theory”) just die?",
+      "link": "https://marginalrevolution.com/marginalrevolution/2027/01/will-mathematical-economics-theory-just-die.html?utm_source=rss&utm_medium=rss&utm_campaign=will-mathematical-economics-theory-just-die",
+      "published": "2027-01-02T05:32:16Z",
+      "source": "Marginal Revolution",
+      "author": "Tyler Cowen",
+      "lang": "en",
+      "tags": [
+        "经济学",
+        "商业评论"
+      ],
+      "type": "blog",
+      "raw_text": "My impression is yes. With AI, we now have the ability to solve a large number of problems in math, and presumably in economic theory as well. But is there any outstanding problem in theory that people really care about? What is our theorem comparable to that of looking for a good approach to quantum gravity? What is our Riemann hypothesis?\n\n I do not know of it.\n\n In the meantime, people who do theory typically have very high IQs. So they will be pulled away to other kinds of investigation, or the young will not enter theory as a field to begin with.\n\n At some point, centaurs working with the AIs will produce a few hundred important papers in mathematical economics. And I do not think many people will really care. I do not expect they will much influence how empirical economics is done either.\n\n And then people will stop paying attention.\n\n The new math theory, if one can call it that, will be the one-shot solutions that AI gives you and they will be very effective when you ask it please model this measurement problem for me. \n\n But it will be a series of quality one-offs, to be read by other AIs, and not a humans are conscious of it field of endeavor the way theory used to be.\n\n So I think math theory in economics will just end. Except as an AI to AI kind of thing. It already has been on the decline for several decades.\n\n And there you go.\n\n The post Will mathematical economics ( theory ) just die? appeared first on Marginal REVOLUTION .",
+      "fetched_at": "2027-01-02T06:18:15Z"
+    },
+    {
+      "id": "https://marginalrevolution.com/marginalrevolution/2027/01/stewart-brand-rip.html",
+      "title": "Stewart Brand, RIP",
+      "link": "https://marginalrevolution.com/marginalrevolution/2027/01/stewart-brand-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=stewart-brand-rip",
+      "published": "2027-01-02T02:53:50Z",
+      "source": "Marginal Revolution",
+      "author": "Tyler Cowen",
+      "lang": "en",
+      "tags": [
+        "经济学",
+        "商业评论"
+      ],
+      "type": "blog",
+      "raw_text": "Here is the NYT obituary . Here is my earlier CWT with the great Stewart Brand .\n\n The post Stewart Brand, RIP appeared first on Marginal REVOLUTION .",
+      "fetched_at": "2027-01-02T06:18:15Z"
+    },
     {
       "id": "https://marginalrevolution.com/marginalrevolution/2027/01/dan-wangs-yearly-letter.html",
       "title": "Dan Wang’s yearly letter",
@@ -12201,22 +12233,6 @@
       "type": "blog",
       "raw_text": "Americans rarely marry outside their race or class group, a pattern with well-documented implications for inequality and intergenerational mobility. Limited exposure may partly explain these low intergroup marriage rates. We instrument for exposure using variation in childhood neighborhoods based on whether other race and class groups had more opposite-sex children of similar age. Exposure increases interclass (high- and low-parent income) marriage but has no detectable effect on interracial (White and Black) marriage. A spatial marriage model predicts that residential segregation—one of many forms of exposure—accounts for more than one-third of marital sorting by class but less than 5 percent by race.\n \n That paper is from the most recent AER, by Benjamin Goldman, Jamie Gracie, and Sonya R. Porter.\n\n The post Marital sorting by class and race appeared first on Marginal REVOLUTION .",
       "fetched_at": "2026-10-04T12:22:56Z"
-    },
-    {
-      "id": "https://marginalrevolution.com/marginalrevolution/2026/10/do-the-elderly-prefer-robotic-care.html",
-      "title": "Do the elderly prefer robotic care?",
-      "link": "https://marginalrevolution.com/marginalrevolution/2026/10/do-the-elderly-prefer-robotic-care.html?utm_source=rss&utm_medium=rss&utm_campaign=do-the-elderly-prefer-robotic-care",
-      "published": "2026-10-04T05:17:41Z",
-      "source": "Marginal Revolution",
-      "author": "Tyler Cowen",
-      "lang": "en",
-      "tags": [
-        "经济学",
-        "商业评论"
-      ],
-      "type": "blog",
-      "raw_text": "The Japanese elderly, to be clear:\n\n Population aging and shortages of long-term care workers have increased interest in care-giving robots and information and communication technology (ICT). This paper provides novel large-scale evidence on older individuals’ perceptions of such technologies, drawing on a custom-designed internet survey of 4,314 Japanese individuals aged 55 to 75. Respondents choose between two otherwise identical nursing homes: one in which all care is provided by human caregivers, and one in which robots and ICT are used to provide a substantial share of care in one randomly assigned domain (communication, monitoring, or mobility assistance), while other care remains human-provided. A majority of respondents (65 percent) prefer nursing homes where robots and ICT are used. Acceptance differs substantially across care domains: It is highest for mobility assistance, intermediate for monitoring, and lowest for communication. The average willingness to pay (WTP) for a nursing home where robots and ICT provide a substantial share of care is sizable, at 8 percent above the typical nursing home fee. Prior awareness of caregiving robots is positively associated with both acceptance and WTP, pointing to the potential role of information in shaping older individuals’ preferences. Acceptance and WTP are also strongly associated with sentiments toward robots and ICT expressed in attitude questions, providing support for the internal consistency of survey responses. A back-of-the-envelope calculation offers suggestive evidence that the benefits of introducing robots and ICT can be much larger than the costs, in particular for mobility-aid robots.\n \n From a recent paper by Bertrand Achou, et.al.\n\n The post Do the elderly prefer robotic care? appeared first on Marginal REVOLUTION .",
-      "fetched_at": "2026-10-04T05:54:21Z"
     }
   ]
 }

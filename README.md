@@ -112,34 +112,40 @@ open docs/index.html
 ## 最新文章
 
 <!-- POSTS:START -->
-*更新于 2027-01-01 23:39 UTC*
+*更新于 2027-01-02 06:18 UTC*
 
-**[Dan Wang’s yearly letter](https://marginalrevolution.com/marginalrevolution/2027/01/dan-wangs-yearly-letter.html?utm_source=rss&utm_medium=rss&utm_campaign=dan-wangs-yearly-letter)**  
+**[Will mathematical economics (“theory”) just die?](https://marginalrevolution.com/marginalrevolution/2027/01/will-mathematical-economics-theory-just-die.html?utm_source=rss&utm_medium=rss&utm_campaign=will-mathematical-economics-theory-just-die)**  
+`Tyler Cowen` · 刚刚  
+
+**[Stewart Brand, RIP](https://marginalrevolution.com/marginalrevolution/2027/01/stewart-brand-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=stewart-brand-rip)**  
 `Tyler Cowen` · 3 小时前  
 
+**[Dan Wang’s yearly letter](https://marginalrevolution.com/marginalrevolution/2027/01/dan-wangs-yearly-letter.html?utm_source=rss&utm_medium=rss&utm_campaign=dan-wangs-yearly-letter)**  
+`Tyler Cowen` · 10 小时前  
+
 **[Self-Selection and the Diminishing Returns from Research](https://marginalrevolution.com/marginalrevolution/2027/01/self-selection-and-the-diminishing-returns-from-research.html?utm_source=rss&utm_medium=rss&utm_campaign=self-selection-and-the-diminishing-returns-from-research)**  
-`Tyler Cowen` · 4 小时前  
-
-**[Friday assorted links](https://marginalrevolution.com/marginalrevolution/2027/01/friday-assorted-links-605.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-605)**  
-`Tyler Cowen` · 7 小时前  
-
-**[Net Interest Survey](https://www.netinterest.co/p/net-interest-survey)**  
-`Marc Rubinstein` · 8 小时前  
-
-**[Weekly Dose of Optimism #226](https://www.notboring.co/p/weekly-dose-of-optimism-226)**  
-`Packy McCormick` · 9 小时前  
-
-**[Bringing in the New Year with a Boom!](https://marginalrevolution.com/marginalrevolution/2027/01/bringing-in-the-new-year-with-a-boom.html?utm_source=rss&utm_medium=rss&utm_campaign=bringing-in-the-new-year-with-a-boom)**  
 `Tyler Cowen` · 11 小时前  
 
-**[Using AI to dissect UAP videos](https://marginalrevolution.com/marginalrevolution/2027/01/using-ai-to-dissect-uap-videos.html?utm_source=rss&utm_medium=rss&utm_campaign=using-ai-to-dissect-uap-videos)**  
-`Tyler Cowen` · 15 小时前  
+**[Friday assorted links](https://marginalrevolution.com/marginalrevolution/2027/01/friday-assorted-links-605.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-605)**  
+`Tyler Cowen` · 13 小时前  
 
-**[What will 2027 be like?](https://marginalrevolution.com/marginalrevolution/2027/01/what-will-2027-be-like.html?utm_source=rss&utm_medium=rss&utm_campaign=what-will-2027-be-like)**  
+**[Net Interest Survey](https://www.netinterest.co/p/net-interest-survey)**  
+`Marc Rubinstein` · 15 小时前  
+
+**[Weekly Dose of Optimism #226](https://www.notboring.co/p/weekly-dose-of-optimism-226)**  
+`Packy McCormick` · 16 小时前  
+
+**[Bringing in the New Year with a Boom!](https://marginalrevolution.com/marginalrevolution/2027/01/bringing-in-the-new-year-with-a-boom.html?utm_source=rss&utm_medium=rss&utm_campaign=bringing-in-the-new-year-with-a-boom)**  
 `Tyler Cowen` · 18 小时前  
 
-**[2026 math and physics news?](https://marginalrevolution.com/marginalrevolution/2026/12/2026-math-and-physics-news.html?utm_source=rss&utm_medium=rss&utm_campaign=2026-math-and-physics-news)**  
+**[Using AI to dissect UAP videos](https://marginalrevolution.com/marginalrevolution/2027/01/using-ai-to-dissect-uap-videos.html?utm_source=rss&utm_medium=rss&utm_campaign=using-ai-to-dissect-uap-videos)**  
 `Tyler Cowen` · 22 小时前  
+
+**[What will 2027 be like?](https://marginalrevolution.com/marginalrevolution/2027/01/what-will-2027-be-like.html?utm_source=rss&utm_medium=rss&utm_campaign=what-will-2027-be-like)**  
+`Tyler Cowen` · 1 天前  
+
+**[2026 math and physics news?](https://marginalrevolution.com/marginalrevolution/2026/12/2026-math-and-physics-news.html?utm_source=rss&utm_medium=rss&utm_campaign=2026-math-and-physics-news)**  
+`Tyler Cowen` · 1 天前  
 
 **[Thursday assorted links](https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-584.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-584)**  
 `Tyler Cowen` · 1 天前  
@@ -151,12 +157,6 @@ open docs/index.html
 `Tyler Cowen` · 1 天前  
 
 **[Arthur Jafa and Tyler Cowen in conversation](https://marginalrevolution.com/marginalrevolution/2026/12/arthur-jafa-and-tyler-cowen-in-conversation.html?utm_source=rss&utm_medium=rss&utm_campaign=arthur-jafa-and-tyler-cowen-in-conversation)**  
-`Tyler Cowen` · 1 天前  
-
-**[My Favorite Books of 2026](https://tomtunguz.com/top-10-books-2026/)**  
-`Tomasz Tunguz` · 1 天前  
-
-**[EV Arts Patronage Tranche update](https://marginalrevolution.com/marginalrevolution/2026/12/ev-arts-patronage-tranche-update.html?utm_source=rss&utm_medium=rss&utm_campaign=ev-arts-patronage-tranche-update)**  
 `Tyler Cowen` · 2 天前  
 
 <!-- POSTS:END -->
